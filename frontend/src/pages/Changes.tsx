@@ -1,19 +1,52 @@
-import React, { useState } from 'react';
-import { mockChanges } from '../data/changes';
+import React, { useState, useEffect } from 'react';
+import { fetchAllChanges, fetchSuppliers } from '../data/api';
 import { ChangeCard } from '../components/changes/ChangeCard';
 import { ChangeTimeline } from '../components/changes/ChangeTimeline';
-import { List, GitCommit } from 'lucide-react';
+import { List, GitCommit, Loader } from 'lucide-react';
+import { ChangeEvent, Supplier } from '../types';
 import './Changes.css';
 
 export const Changes: React.FC = () => {
+  const [allChanges, setAllChanges] = useState<ChangeEvent[]>([]);
+  const [suppliers, setSuppliers] = useState<Supplier[]>([]);
+  const [loading, setLoading] = useState(true);
+
   const [activeTab, setActiveTab] = useState<'new' | 'changed' | 'resolved'>('changed');
   const [viewMode, setViewMode] = useState<'list' | 'timeline'>('list');
 
-  const newCount = mockChanges.filter(c => c.type === 'new').length;
-  const changedCount = mockChanges.filter(c => c.type === 'changed').length;
-  const resolvedCount = mockChanges.filter(c => c.type === 'resolved').length;
+  useEffect(() => {
+    let mounted = true;
+    Promise.all([fetchAllChanges(), fetchSuppliers()]).then(([changes, sups]) => {
+      if (!mounted) return;
+      setAllChanges(changes);
+      setSuppliers(sups);
+      setLoading(false);
+    }).catch(err => {
+      if (!mounted) return;
+      console.error('Error fetching changes:', err);
+      setLoading(false);
+    });
+    return () => { mounted = false; };
+  }, []);
 
-  const filtered = mockChanges.filter(c => c.type === activeTab)
+  // Build a supplier name lookup map
+  const supplierNameMap: Record<string, string> = {};
+  suppliers.forEach(s => { supplierNameMap[s.id] = s.name; });
+
+  if (loading) {
+    return (
+      <div style={{ padding: '40px', textAlign: 'center', color: 'var(--color-text-secondary)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px' }}>
+        <Loader className="spin" size={24} />
+        <span>Loading change events...</span>
+      </div>
+    );
+  }
+
+  const newCount = allChanges.filter(c => c.type === 'new').length;
+  const changedCount = allChanges.filter(c => c.type === 'changed').length;
+  const resolvedCount = allChanges.filter(c => c.type === 'resolved').length;
+
+  const filtered = allChanges.filter(c => c.type === activeTab)
     .sort((a, b) => new Date(b.detectedAt).getTime() - new Date(a.detectedAt).getTime());
 
   return (
@@ -49,7 +82,7 @@ export const Changes: React.FC = () => {
         ) : (
           viewMode === 'list' ? (
             <div className="cp-grid">
-              {filtered.map(c => <ChangeCard key={c.id} change={c} />)}
+              {filtered.map(c => <ChangeCard key={c.id} change={c} supplierName={supplierNameMap[c.supplierId]} />)}
             </div>
           ) : (
             <div className="cp-timeline-wrapper">

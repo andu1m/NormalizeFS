@@ -1,12 +1,12 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { mockSuppliers } from '../data/suppliers';
 import { fetchSuppliers } from '../data/api';
 import { SupplierCard } from '../components/suppliers/SupplierCard';
 import { SupplierRow } from '../components/suppliers/SupplierRow';
 import { FilterBar } from '../components/suppliers/FilterBar';
 import { EmptyState } from '../components/common/EmptyState';
 import { Supplier } from '../types';
+import { Loader } from 'lucide-react';
 
 const CATEGORY_LABELS: Record<string, string> = {
   'it_software': 'IT / Software',
@@ -49,16 +49,12 @@ export const Suppliers: React.FC = () => {
     let mounted = true;
     fetchSuppliers().then(data => {
       if (!mounted) return;
-      if (data && data.length > 0) {
-        setSuppliersData(data);
-      } else {
-        setSuppliersData(mockSuppliers);
-      }
+      setSuppliersData(data || []);
       setLoading(false);
     }).catch(err => {
       if (!mounted) return;
-      console.error('Error fetching suppliers, falling back to mock data.', err);
-      setSuppliersData(mockSuppliers);
+      console.error('Error fetching suppliers:', err);
+      setSuppliersData([]);
       setLoading(false);
     });
     return () => { mounted = false; };
@@ -127,8 +123,9 @@ export const Suppliers: React.FC = () => {
 
   if (loading) {
     return (
-      <div style={{ padding: '40px', textAlign: 'center', color: 'var(--color-text-secondary)' }}>
-        Loading suppliers...
+      <div style={{ padding: '40px', textAlign: 'center', color: 'var(--color-text-secondary)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px' }}>
+        <Loader className="spin" size={24} />
+        <span>Loading suppliers from pipeline...</span>
       </div>
     );
   }

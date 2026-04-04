@@ -1,11 +1,20 @@
-streamlit>=1.32
+# Core
 pandas>=2.2
 openpyxl>=3.1
-plotly>=5.20
-anthropic>=0.25
 requests>=2.31
-pytest>=9.0
+python-dotenv>=1.0
+python-dateutil>=2.9
+
+# Financial data
+yfinance>=0.2.36
+
+# API server
 fastapi>=0.110
 uvicorn>=0.29
 pydantic>=2.6
-python-dotenv>=1.0
+
+# Visualization (optional, for Plotly charts)
+plotly>=5.20
+
+# Testing
+pytest>=9.0

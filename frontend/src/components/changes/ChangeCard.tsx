@@ -1,23 +1,22 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ChangeEvent } from '../../types';
-import { getSupplierById } from '../../data/suppliers';
 import { Badge } from '../common/Badge';
 import './ChangeCard.css';
 
 interface ChangeCardProps {
   change: ChangeEvent;
+  supplierName?: string;
 }
 
-export const ChangeCard: React.FC<ChangeCardProps> = ({ change }) => {
+export const ChangeCard: React.FC<ChangeCardProps> = ({ change, supplierName }) => {
   const navigate = useNavigate();
-  const supplier = getSupplierById(change.supplierId);
 
   return (
     <div className="cc-card">
       <div className="cc-header">
         <span className="cc-supplier" onClick={() => navigate(`/suppliers/${change.supplierId}`)}>
-          {supplier ? supplier.name : 'Unknown Supplier'}
+          {supplierName || change.supplierId}
         </span>
         <span className="cc-date">{new Date(change.detectedAt).toLocaleDateString()}</span>
       </div>

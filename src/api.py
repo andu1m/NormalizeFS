@@ -1,5 +1,13 @@
 """
 FastAPI server — serves SupplierReport data to the React frontend.
+
+Endpoints:
+  GET  /api/suppliers          — all supplier reports
+  GET  /api/suppliers/{id}     — single supplier report
+  POST /api/suppliers/refresh  — re-run full pipeline
+  GET  /api/signals            — all signals (date-sorted)
+  GET  /api/changes            — all change events (date-sorted)
+  GET  /api/health             — status check
 """
 import os
 from fastapi import FastAPI, HTTPException
@@ -14,7 +22,7 @@ load_dotenv()
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",
     description="Backend API for the P&G Procurement Dashboard",
-    version="1.0.0",
+    version="2.0.0",
 )
 
 # CORS — allow the React dev server
@@ -34,12 +42,9 @@ _cached_reports: list[SupplierReport] = []
 async def startup():
     """Run the pipeline once on startup to populate the cache."""
     global _cached_reports
-    gnews_key = os.getenv("GNEWS_API_KEY")
-    td_key = os.getenv("TWELVEDATA_API_KEY")
-
     print("[API] Running initial pipeline...")
     try:
-        _cached_reports = run_pipeline(gnews_api_key=gnews_key, twelvedata_api_key=td_key)
+        _cached_reports = run_pipeline()
         print(f"[API] Pipeline complete. {len(_cached_reports)} suppliers loaded.")
     except Exception as e:
         print(f"[API] Pipeline error: {e}")
@@ -65,11 +70,8 @@ async def get_supplier(supplier_id: str):
 async def refresh_suppliers():
     """Re-run the full pipeline and refresh all cached data."""
     global _cached_reports
-    gnews_key = os.getenv("GNEWS_API_KEY")
-    td_key = os.getenv("TWELVEDATA_API_KEY")
-
     print("[API] Refreshing pipeline...")
-    _cached_reports = run_pipeline(gnews_api_key=gnews_key, twelvedata_api_key=td_key)
+    _cached_reports = run_pipeline()
     print(f"[API] Refresh complete. {len(_cached_reports)} suppliers loaded.")
     return _cached_reports
 
@@ -80,7 +82,6 @@ async def get_all_signals():
     all_signals = []
     for report in _cached_reports:
         all_signals.extend([s.model_dump() for s in report.signals])
-    # Sort by date descending
     all_signals.sort(key=lambda s: s.get("date", ""), reverse=True)
     return all_signals
 
@@ -100,8 +101,7 @@ async def health_check():
     return {
         "status": "ok",
         "suppliers_loaded": len(_cached_reports),
-        "has_gnews_key": bool(os.getenv("GNEWS_API_KEY")),
-        "has_twelvedata_key": bool(os.getenv("TWELVEDATA_API_KEY")),
+        "has_openrouter_key": bool(os.getenv("OPENROUTER_API_KEY")),
     }
 
 

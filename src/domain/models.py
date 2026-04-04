@@ -1,10 +1,14 @@
 """
 Domain models matching the exact JSON contract the React frontend expects.
 Uses Pydantic for validation and serialization.
+
+Score semantics:
+  - score: 0.0 = no risk detected, 1.0 = critical risk
+  - confidence: 0.0 = no data available, 1.0 = fully verified from multiple high-credibility sources
+  - trend: direction of score movement compared to last snapshot (>10% delta)
 """
 from pydantic import BaseModel, Field
 from typing import Optional, Literal
-from enum import Enum
 
 
 class RiskDimension(BaseModel):
@@ -17,12 +21,13 @@ class RiskDimension(BaseModel):
 class RiskProfile(BaseModel):
     overall: float = Field(ge=0.0, le=1.0)
     overallLabel: Literal["low", "medium", "high", "critical"] = "low"
-    financial: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
-    operational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
-    reputational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
-    compliance: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
-    geopolitical: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
-    cyber: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.5))
+    overallConfidence: float = Field(ge=0.0, le=1.0, default=0.0, description="Weighted aggregate of dimension confidences")
+    financial: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
+    operational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
+    reputational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
+    compliance: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
+    geopolitical: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
+    cyber: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
 
 
 class Signal(BaseModel):
@@ -70,7 +75,14 @@ class SupplierReport(BaseModel):
 
 
 def risk_label(score: float) -> Literal["low", "medium", "high", "critical"]:
-    """Convert 0-1 float to risk label."""
+    """Convert 0-1 float to risk label.
+    
+    Thresholds:
+      [0.0, 0.4) = low
+      [0.4, 0.6) = medium
+      [0.6, 0.8) = high
+      [0.8, 1.0] = critical
+    """
     if score >= 0.8:
         return "critical"
     elif score >= 0.6:

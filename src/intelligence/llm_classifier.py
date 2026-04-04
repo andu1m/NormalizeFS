@@ -1,5 +1,10 @@
+"""
+LLM-based signal classifier — uses OpenRouter (Claude/Gemini) to classify
+news articles into structured risk signals when the keyword classifier is uncertain.
+
+Requires OPENROUTER_API_KEY in .env. If not set, returns None (no fake data).
+"""
 import os
-import re
 import json
 import uuid
 import hashlib
@@ -13,21 +18,25 @@ OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "anthropic/claude-3-haiku")
 
 _CACHE_DIR = Path(__file__).parent.parent.parent / "data" / "llm_cache"
 
+
 def llm_classify(article: dict, supplier_id: str, category: str = "other") -> Signal | None:
     """
     Use an LLM (Claude via OpenRouter) to classify a signal when the keyword classifier is uncertain.
-    Follows the schema defined in docs/plans/ml_schema.md.
+
+    Returns None if:
+    - No API key is configured
+    - The LLM determines the article is noise
+    - Any API error occurs
     """
     if not OPENROUTER_API_KEY:
-        # Mock behavior if no API key is provided
-        return _mock_llm_classify(article, supplier_id, category)
-        
+        return None
+
     title = article.get("title", "")
     description = article.get("description", "")
     content = article.get("content", "")
     full_text = f"{title}\n{description}\n{content}"
 
-    # Generate cache key
+    # Generate cache key from category + article text
     cache_key_str = f"{category}:{full_text}"
     cache_key = hashlib.md5(cache_key_str.encode("utf-8")).hexdigest()
     _CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -82,12 +91,11 @@ If it is noise, return:
             timeout=15
         )
         response.raise_for_status()
-        
+
         result_json = response.json()
         content_str = result_json["choices"][0]["message"]["content"]
-        
-        # Try to parse the response as JSON
-        # Clean markdown codeblocks and leading/trailing text
+
+        # Clean markdown codeblocks that some models wrap around JSON
         if content_str.strip().startswith('```'):
             lines = content_str.strip().split('\n')
             if lines[0].startswith('```'):
@@ -95,14 +103,16 @@ If it is noise, return:
             if lines[-1].startswith('```'):
                 lines = lines[:-1]
             content_str = '\n'.join(lines).strip()
-            
+
+        # Extract JSON object from response
         start_idx = content_str.find('{')
         end_idx = content_str.rfind('}')
         if start_idx != -1 and end_idx != -1:
             content_str = content_str[start_idx:end_idx+1]
-            
+
         data = json.loads(content_str)
-        
+
+        # Cache the result (even empty ones to avoid re-querying noise)
         try:
             with open(cache_file, "w", encoding="utf-8") as f:
                 json.dump(data, f)
@@ -111,41 +121,26 @@ If it is noise, return:
 
         if not data or "category" not in data:
             return None
-            
+
         return _build_signal(article, supplier_id, data)
-        
+
     except Exception as e:
         print(f"  [LLM] Error calling OpenRouter: {e}")
         return None
 
-def _mock_llm_classify(article: dict, supplier_id: str, category: str) -> Signal | None:
-    """Mock LLM classification for local testing without API keys."""
-    # A simple mock that occasionally generates a signal
-    title = article.get("title", "").lower()
-    if "risk" in title or "delay" in title or "loss" in title:
-        data = {
-            "relevanceScore": 0.75,
-            "category": "operational",
-            "severity": "medium",
-            "epistemic": "fact",
-            "epistemicConfidence": 0.8,
-            "whyItMatters": "Mocked LLM insight: Potential operational risk detected in recent news."
-        }
-        return _build_signal(article, supplier_id, data)
-    return None
 
 def _build_signal(article: dict, supplier_id: str, llm_data: dict) -> Signal:
-    """Helper to assemble the Signal object from LLM output."""
+    """Assemble the Signal object from LLM output + article metadata."""
     raw_date = article.get("publishedAt", "")
     try:
         date_str = datetime.fromisoformat(raw_date.replace("Z", "+00:00")).strftime("%Y-%m-%dT%H:%M:%SZ")
     except (ValueError, TypeError):
         date_str = datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ")
-        
+
     source_name = article.get("sourceName", "Unknown")
     url = article.get("url", "")
-    
-    # Infer source type
+
+    # Infer source type from publisher name/URL
     name_lower = (source_name + " " + url).lower()
     source_type = "news_wire"
     if any(kw in name_lower for kw in ["sec.gov", "gov.", "official", "filing"]):

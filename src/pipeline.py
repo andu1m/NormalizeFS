@@ -2,9 +2,16 @@
 Pipeline orchestrator — chains data ingestion, classification, aggregation,
 and change detection into a single SupplierReport per supplier.
 
-Rate-limit aware: caches GNews results to disk, uses only 1 API call per
-supplier, and adds delays between requests to stay within the free tier
-(100 requests/day, max 10 articles/request).
+Data flow per supplier:
+  1. Fetch news from Google News RSS (cached 24h on disk)
+  2. Classify each article into Signals (keyword + LLM)
+  3. Check OpenSanctions database
+  4. Fetch financial data via yfinance (if ticker exists)
+  5. Load previous snapshot for change detection
+  6. Aggregate into RiskProfile (6 dimensions + overall)
+  7. Detect changes vs previous run
+  8. Save new snapshot
+  9. Assemble SupplierReport
 """
 import os
 import json
@@ -15,25 +22,21 @@ from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
 from src.connectors.twelvedata import TwelveDataConnector
-from src.connectors.cityfalcon import fetch_stories
 from src.data.supplier_categories import get_category, get_category_risk_keywords
 from src.intelligence.signal_classifier import classify
 from src.intelligence.llm_classifier import llm_classify
-from src.intelligence.financial_risk import calculate_altman_z
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
 from src.domain.models import SupplierReport, Signal
 
 # ----- Configuration -----
 
-# GNews free tier (using RSS, so less restrictive).
-# Removed delay completely to speed up RSS queries.
-_GNEWS_DELAY_SECONDS = 0
-
 # Disk cache for GNews results to avoid burning API quota on restarts
 _CACHE_DIR = Path(__file__).parent / "data" / "gnews_cache"
 
-# Optional ticker mapping for demo suppliers (TwelveData needs stock symbols)
+# Ticker mapping for public companies (yfinance needs stock symbols)
+# Only suppliers with known tickers get Altman Z-Score financial analysis.
+# Private companies rely solely on news signals for financial scoring.
 _TICKER_MAP: dict[str, str | None] = {
     "MICROSOFT CORP": "MSFT",
     "LINKEDIN CORP": "MSFT",  # Owned by Microsoft
@@ -81,79 +84,66 @@ def _save_cached_articles(supplier_id: str, articles: list[dict]) -> None:
         json.dump(articles, f)
 
 
-def run_pipeline(
-    gnews_api_key: str | None = None,
-    twelvedata_api_key: str | None = None,
-    max_workers: int = 10,
-) -> list[SupplierReport]:
+def _process_supplier(
+    idx: int,
+    sup: dict,
+    total: int,
+    gnews: GNewsConnector,
+    td: TwelveDataConnector,
+) -> SupplierReport:
     """
-    Run the full data pipeline for all suppliers in the Excel file sequentially or in parallel.
-    Returns a list of SupplierReport objects ready for the React frontend.
+    Process a single supplier through the full pipeline.
+    Extracted as a function for use in both batch and single-supplier modes.
     """
-    # --- Initialize connectors ---
-    gnews = GNewsConnector(gnews_api_key)
-    td = TwelveDataConnector(twelvedata_api_key)
+    supplier_id = f"sup-{idx + 1}"
+    supplier_name = sup.get("supplier_name", "Unknown")
+    parent_name = sup.get("parent_name", "")
+    country = sup.get("country", "")
+    country_name = sup.get("country_name", "")
+    city = sup.get("city", "")
+    street = sup.get("street", "")
+    category = get_category(parent_name or supplier_name)
 
-    # --- Load supplier list from Excel ---
-    raw_suppliers = load_suppliers()
-    reports: list[SupplierReport] = []
+    print(f"[Pipeline] Processing {idx + 1}/{total}: {supplier_name} (Category: {category})")
 
-    def process_supplier(idx, sup) -> SupplierReport:
-        supplier_id = f"sup-{idx + 1}"
-        supplier_name = sup.get("supplier_name", "Unknown")
-        parent_name = sup.get("parent_name", "")
-        country = sup.get("country", "")
-        country_name = sup.get("country_name", "")
-        city = sup.get("city", "")
-        street = sup.get("street", "")
-        category = get_category(parent_name or supplier_name)
+    # --- 1. Fetch news articles + classify into Signals ---
+    signals: list[Signal] = []
+    cached = _load_cached_articles(supplier_id)
+    if cached is not None:
+        all_articles = cached
+    else:
+        try:
+            query = f'"{supplier_name}"'
+            all_articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
+            _save_cached_articles(supplier_id, all_articles)
+        except Exception as e:
+            print(f"  [GNews] Error: {e}")
+            all_articles = []
 
-        print(f"[Pipeline] Processing {idx + 1}/{len(raw_suppliers)}: {supplier_name} (Category: {category})")
+    for article in all_articles:
+        # Try keyword classifier first
+        signal = classify(article, supplier_id, category)
+        if signal is None or signal.relevanceScore < 0.6:
+            # Fall back to LLM classifier for uncertain articles
+            llm_sig = llm_classify(article, supplier_id, category)
+            if llm_sig:
+                signals.append(llm_sig)
+                continue
+        if signal is not None:
+            signals.append(signal)
 
-        # --- 1. Fetch GNews articles + classify into Signals ---
-        signals: list[Signal] = []
-        if gnews:
-            # Check disk cache first
-            cached = _load_cached_articles(supplier_id)
-            if cached is not None:
-                all_articles = cached
-            else:
+    # --- 2. Check OpenSanctions ---
+    sanctions_hits = check_sanctions(supplier_name)
+
+    # --- 3. Fetch financial data via yfinance ---
+    altman_z: float | None = None
+    ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get((parent_name or "").upper())
+    if ticker:
+        try:
+            financials = td.get_financials(ticker)
+
+            if financials:
                 try:
-                    if _GNEWS_DELAY_SECONDS > 0:
-                        time.sleep(_GNEWS_DELAY_SECONDS)
-                    query = f'"{supplier_name}"'
-                    all_articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
-                    # Cache to disk
-                    _save_cached_articles(supplier_id, all_articles)
-                except Exception as e:
-                    print(f"  [GNews] Error: {e}")
-                    all_articles = []
-
-            for article in all_articles:
-                signal = classify(article, supplier_id, category)
-                if signal is None or signal.relevanceScore < 0.6:
-                    llm_sig = llm_classify(article, supplier_id, category)
-                    if llm_sig:
-                        signals.append(llm_sig)
-                        continue
-                if signal is not None:
-                    signals.append(signal)
-
-        # --- 2. Check OpenSanctions ---
-        sanctions_hits = check_sanctions(supplier_name)
-
-        # --- 3. Fetch TwelveData financial data ---
-        altman_z: float | None = None
-        ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get(parent_name.upper())
-        if td and ticker:
-            try:
-                financials = td.get_financials(ticker)
-                
-                # Real Altman Z-score or fallback if data is missing
-                try:
-                    price = float(financials.get("price", 0))
-                    change = float(financials.get("change", 0))
-                    
                     ca = float(financials.get("current_assets", 0))
                     ta = float(financials.get("total_assets", 0))
                     cl = float(financials.get("current_liabilities", 0))
@@ -162,7 +152,7 @@ def run_pipeline(
                     ebit = float(financials.get("ebit", 0))
                     sc_mc = float(financials.get("market_cap", 0))
                     tr = float(financials.get("total_revenue", 0))
-                    
+
                     if ta > 0 and tl > 0:
                         x1 = (ca - cl) / ta
                         x2 = re / ta
@@ -170,77 +160,65 @@ def run_pipeline(
                         x4 = sc_mc / tl
                         x5 = tr / ta
                         altman_z = 1.2 * x1 + 1.4 * x2 + 3.3 * x3 + 0.6 * x4 + 1.0 * x5
-                    else:
-                        altman_z = 1.81 # Default safe zone boundary
-                    
-                except (ValueError, TypeError):
-                    altman_z = 1.81 # Default safe zone boundary
-            except Exception as e:
-                print(f"  [yfinance] Error for {ticker}: {e}")
-                altman_z = 1.81 # Fallback dummy value
+                    # If ta or tl is 0, altman_z stays None → aggregator handles gracefully
+                except (ValueError, TypeError) as e:
+                    print(f"  [yfinance] Error computing Z-score for {ticker}: {e}")
+        except Exception as e:
+            print(f"  [yfinance] Error for {ticker}: {e}")
 
-        if altman_z is None:
-            try:
-                cf_stories = fetch_stories(supplier_name)
-                if cf_stories:
-                    for i, st in enumerate(cf_stories[:3]):
-                        sentiment = st.get("sentiment", "neutral").lower()
-                        sev = "high" if sentiment == "negative" else ("low" if sentiment == "positive" else "medium")
-                        sig = Signal(
-                            id=f"{supplier_id}-cf-{i}",
-                            supplierId=supplier_id,
-                            title=st.get("title", "Financial Update"),
-                            summary=st.get("description", f"CityFalcon sentiment indicates {sentiment}"),
-                            source="CityFalcon",
-                            url=st.get("url", ""),
-                            date=st.get("publishTime", time.strftime("%Y-%m-%dT%H:%M:%SZ")),
-                            relevanceScore=st.get("score", 50) / 100.0,
-                            category="financial",
-                            severity=sev,
-                            epistemic="inference",
-                            whyItMatters="Financial market sentiment proxy for non-public data."
-                        )
-                        signals.append(sig)
-            except Exception as e:
-                print(f"  [CityFalcon] Error: {e}")
+    # --- 4. Load previous snapshot for change detection ---
+    prev_profile = load_previous_profile(supplier_id)
 
-        # --- 4. Load previous snapshot for change detection ---
-        prev_profile = load_previous_profile(supplier_id)
+    # --- 5. Aggregate into RiskProfile ---
+    risk_profile = aggregate(
+        signals=signals,
+        sanctions_hits=sanctions_hits,
+        altman_z=altman_z,
+        country=country,
+        previous_profile=prev_profile,
+        category=category,
+    )
 
-        # --- 5. Aggregate into RiskProfile ---
-        risk_profile = aggregate(
-            signals=signals,
-            sanctions_hits=sanctions_hits,
-            altman_z=altman_z,
-            country=country,
-            previous_profile=prev_profile,
-            category=category,
-        )
+    # --- 6. Detect changes ---
+    changes = detect_changes(supplier_id, prev_profile, risk_profile)
 
-        # --- 6. Detect changes ---
-        changes = detect_changes(supplier_id, prev_profile, risk_profile)
+    # --- 7. Save new snapshot ---
+    save_profile(supplier_id, risk_profile)
 
-        # --- 7. Save new snapshot ---
-        save_profile(supplier_id, risk_profile)
+    # --- 8. Assemble SupplierReport ---
+    return SupplierReport(
+        id=supplier_id,
+        name=supplier_name,
+        parentName=parent_name,
+        category=category,
+        country=country,
+        countryName=country_name,
+        city=city,
+        street=street,
+        riskProfile=risk_profile,
+        signals=signals,
+        changes=changes,
+    )
 
-        # --- 8. Assemble SupplierReport ---
-        return SupplierReport(
-            id=supplier_id,
-            name=supplier_name,
-            parentName=parent_name,
-            category=category,
-            country=country,
-            countryName=country_name,
-            city=city,
-            street=street,
-            riskProfile=risk_profile,
-            signals=signals,
-            changes=changes,
-        )
 
-    # Execute efficiently in parallel
+def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
+    """
+    Run the full data pipeline for all suppliers in the Excel file.
+    Uses ThreadPoolExecutor for parallel processing (up to max_workers at a time).
+    Returns a list of SupplierReport objects ready for the React frontend.
+    """
+    gnews = GNewsConnector()
+    td = TwelveDataConnector()
+
+    raw_suppliers = load_suppliers()
+    reports: list[SupplierReport] = []
+    total = len(raw_suppliers)
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-        futures = {executor.submit(process_supplier, idx, sup): idx for idx, sup in enumerate(raw_suppliers)}
+        futures = {
+            executor.submit(_process_supplier, idx, sup, total, gnews, td): idx
+            for idx, sup in enumerate(raw_suppliers)
+        }
         for future in concurrent.futures.as_completed(futures):
             try:
                 reports.append(future.result())
@@ -249,10 +227,9 @@ def run_pipeline(
                 sup = raw_suppliers[idx]
                 print(f"[Pipeline] Supplier {sup.get('supplier_name')} generated an exception: {exc}")
 
-    # Re-sort reports so they return in the original order (or rely on UI sorting).
-    # Sorting by numeric ID extracted from 'sup-XX':
+    # Sort by numeric ID for consistent ordering
     reports.sort(key=lambda r: int(r.id.split('-')[1]))
-    
+
     print(f"\n[Pipeline] Done. {len(reports)} reports generated.")
     return reports
 
@@ -265,63 +242,20 @@ def run_single_supplier(
     country_name: str = "",
     city: str = "",
     street: str = "",
-    gnews_api_key: str | None = None,
-    twelvedata_api_key: str | None = None,
 ) -> SupplierReport:
     """Run the pipeline for a single supplier (useful for on-demand refresh)."""
-    gnews = GNewsConnector(gnews_api_key) if gnews_api_key else None
-    td = TwelveDataConnector(twelvedata_api_key) if twelvedata_api_key else None
+    gnews = GNewsConnector()
+    td = TwelveDataConnector()
 
-    category = get_category(parent_name or supplier_name)
+    sup = {
+        "supplier_name": supplier_name,
+        "parent_name": parent_name,
+        "country": country,
+        "country_name": country_name,
+        "city": city,
+        "street": street,
+    }
+    # Extract numeric index from supplier_id (e.g., "sup-42" → 41)
+    idx = int(supplier_id.split('-')[1]) - 1
 
-    signals: list[Signal] = []
-    if gnews:
-        try:
-            query = f'"{supplier_name}"'
-            articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
-            for article in articles:
-                signal = classify(article, supplier_id, category)
-                if signal is None or signal.relevanceScore < 0.6:
-                    llm_sig = llm_classify(article, supplier_id, category)
-                    if llm_sig:
-                        signals.append(llm_sig)
-                        continue
-                if signal:
-                    signals.append(signal)
-        except Exception as e:
-            print(f"[GNews] Error: {e}")
-
-    sanctions_hits = check_sanctions(supplier_name)
-
-    altman_z = None
-    ticker = _TICKER_MAP.get(supplier_name) or _TICKER_MAP.get(parent_name)
-    if td and ticker:
-        try:
-            quote = td.get_quote(ticker)
-            try:
-                price = float(quote.get("price", 0))
-                change = float(quote.get("change", 0))
-                altman_z = 2.0 + (change / 10.0)
-            except (ValueError, TypeError):
-                altman_z = 1.81
-        except Exception:
-            altman_z = 1.81
-
-    prev_profile = load_previous_profile(supplier_id)
-    risk_profile = aggregate(signals, sanctions_hits, altman_z, country, prev_profile, category=category)
-    changes = detect_changes(supplier_id, prev_profile, risk_profile)
-    save_profile(supplier_id, risk_profile)
-
-    return SupplierReport(
-        id=supplier_id,
-        name=supplier_name,
-        pategory=category,
-        carentName=parent_name,
-        country=country,
-        countryName=country_name,
-        city=city,
-        street=street,
-        riskProfile=risk_profile,
-        signals=signals,
-        changes=changes,
-    )
+    return _process_supplier(idx, sup, 1, gnews, td)

@@ -15,6 +15,7 @@ export interface Supplier {
 export interface RiskProfile {
   overall: number;          // 0-1
   overallLabel: 'low' | 'medium' | 'high' | 'critical';
+  overallConfidence: number; // 0-1 (weighted aggregate of dimension confidences)
   financial: RiskDimension;
   operational: RiskDimension;
   reputational: RiskDimension;

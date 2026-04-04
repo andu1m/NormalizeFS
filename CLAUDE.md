@@ -11,12 +11,12 @@ NormalizeFS is an AI-driven supplier risk intelligence platform for FMCG procure
 Two main codebases:
 
 - **Python backend** (`src/`): Clean architecture with four layers — connectors (external APIs), data (loading/scoring), domain (models), intelligence (AI/NLP analysis)
-- **React frontend** (`frontend/`): React 19 + TypeScript dashboard with mock data layer, 7 route pages, and reusable component library
+- **React frontend** (`frontend/`): React 19 + TypeScript dashboard, 7 route pages, and reusable component library. All data comes from the FastAPI backend via `frontend/src/data/api.ts`.
 
 Key patterns:
-- Domain models use Python dataclasses (`src/domain/models.py`)
-- Risk scoring is deterministic via MD5-seeded pseudo-random with country risk multipliers (`src/data/risk_profiles.py`)
-- Frontend uses TypeScript interfaces first, mock data layer (`frontend/src/data/`) for development
+- Domain models use Pydantic (`src/domain/models.py`)
+- Risk scoring uses real data: Altman Z-Score (yfinance), Google News RSS + LLM classification (OpenRouter), OpenSanctions, CRED-1 source credibility, and country risk baselines
+- Frontend consumes all data from `http://localhost:8000/api/` — no mock data
 - Risk is multi-dimensional: financial, operational, reputational, compliance, geopolitical, cyber
 
 ## Build & Run Commands
@@ -24,9 +24,9 @@ Key patterns:
 ### Backend (Python)
 ```bash
 pip install -r requirements.txt
-pytest tests/ -v                    # run all tests
+python -m src.api              # Starts FastAPI on :8000, runs pipeline on startup
+pytest tests/ -v                # run all tests
 pytest tests/data/test_loader.py -v # run single test file
-pytest tests/ -v -k "test_name"     # run single test by name
 ```
 
 ### Frontend (React)
@@ -42,18 +42,27 @@ npm test           # Jest test runner
 
 Supplier dataset lives in `Supplier Dataset/Sample supplier list.xlsx` (91 suppliers, 18+ countries). The loader (`src/data/loader.py`) normalizes columns and maps ISO-2 to ISO-3 country codes.
 
-Country risk multipliers range from 0.10 (DE, FR, CH) to 0.45 (EG), defined in `src/data/risk_profiles.py`.
+Country risk baselines range from 0.10 (DE, FR, CH) to 0.45 (CN), defined in `src/data/risk_profiles.py`.
 
-## External API Connectors
+## External Data Sources
 
-- `src/connectors/anaf.py` — Romanian ANAF VAT registry (company validation)
-- `src/connectors/twelvedata.py` — Financial data for Altman Z-Score inputs
-- `src/intelligence/gnews_fetcher.py` — GNews API for risk signal extraction
-- Anthropic API for LLM summarization (in requirements, integration pending)
+- `src/connectors/gnews.py` — Google News RSS scraper (100% free, no API key)
+- `src/connectors/twelvedata.py` — Financial data via yfinance (100% free, no API key)
+- `src/data/sanctions.py` — OpenSanctions CSV (local targets.simple.csv)
+- `src/data/credibility.py` — CRED-1 source credibility scores (local cred1_current.csv)
+- `src/intelligence/llm_classifier.py` — LLM classification via OpenRouter (requires OPENROUTER_API_KEY in .env)
+
+## Risk Scoring
+
+See `src/intelligence/risk_aggregator.py` for the full documented scoring methodology. Key formulas:
+- **Score**: `min(1.0, Σ(severity_weight × sourceCredibility) / N × 0.85 + N × 0.03)`
+- **Confidence**: `signal_volume_factor × 0.4 + source_quality × 0.6`
+- **Overall**: weighted sum of 6 dimensions (weights are category-aware)
+- **Overall Confidence**: same weighted sum applied to dimension confidences
 
 ## Frontend Type System
 
-All core interfaces are in `frontend/src/types/index.ts`: Supplier, RiskProfile, RiskDimension, Signal, ChangeEvent. The mock data layer in `frontend/src/data/` mirrors these types.
+All core interfaces are in `frontend/src/types/index.ts`: Supplier, RiskProfile, RiskDimension, Signal, ChangeEvent. The API client in `frontend/src/data/api.ts` handles all backend communication.
 
 ## Planning Documents
 

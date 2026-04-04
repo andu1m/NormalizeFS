@@ -1,19 +1,18 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Signal, Supplier } from '../../types';
+import { Signal } from '../../types';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
-import { getSupplierById } from '../../data/suppliers';
 import { Globe, FileText, Rss, MessageCircle, AlertCircle, ShieldCheck, ShieldAlert } from 'lucide-react';
 import './SignalCard.css';
 
 interface SignalCardProps {
   signal: Signal;
+  supplierName?: string;
 }
 
-export const SignalCard: React.FC<SignalCardProps> = ({ signal }) => {
+export const SignalCard: React.FC<SignalCardProps> = ({ signal, supplierName }) => {
   const navigate = useNavigate();
-  const supplier: Supplier | undefined = getSupplierById(signal.supplierId);
 
   const getSourceIcon = (type: string) => {
     switch(type) {
@@ -29,7 +28,7 @@ export const SignalCard: React.FC<SignalCardProps> = ({ signal }) => {
     <div className="sig-card">
       <div className="sig-header">
         <div className="sig-supplier" onClick={() => navigate(`/suppliers/${signal.supplierId}`)}>
-          {supplier ? supplier.name : 'Unknown Supplier'}
+          {supplierName || signal.supplierId}
         </div>
         <div className="sig-date">{new Date(signal.date).toLocaleDateString()}</div>
       </div>
@@ -41,7 +40,6 @@ export const SignalCard: React.FC<SignalCardProps> = ({ signal }) => {
         <div className="sig-source">
           {getSourceIcon(signal.sourceType)}
           <span>{signal.source}</span>
-          {/* Source credibility indicator mockup */}
           {['official_filing', 'news_wire'].includes(signal.sourceType) 
             ? <span title="Verified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldCheck size={14} color="var(--color-success)" /></span>
             : <span title="Unverified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldAlert size={14} color="var(--color-warning)" /></span>
