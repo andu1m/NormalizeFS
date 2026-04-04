@@ -1,49 +1,53 @@
 {
-  "overall": 0.078,
-  "overallLabel": "low",
+  "overall": 0.457,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.61,
+    "confidence": 0.9,
+    "trend": "worsening",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "If Dali Philippines faces insolvency, it could disrupt the supply of critical professional services, potentially impacti"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.42,
+    "confidence": 0.7,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The article suggests potential changes to BGC's master plan, which could impact the supplier's operations and ability to",
+      "The hiring of SGV to update the Bonifacio master plan indicates potential changes in the supplier's scope of work, which",
+      "This article suggests BGC is undergoing a development plan, which could indicate operational changes that may impact ser"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.27,
+    "confidence": 0.867,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article announces award winners, which does not indicate any significant risk to the supplier's operations or reput",
+      "This article highlights the longevity and reputation of the supplier, which may be a positive signal for supply chain ma",
+      "The advanced age of the founder may signal potential leadership transition or operational risks for the supplier."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.4,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for PH: 40%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

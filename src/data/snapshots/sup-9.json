@@ -1,50 +1,53 @@
 {
-  "overall": 0.169,
+  "overall": 0.395,
   "overallLabel": "low",
   "financial": {
-    "score": 0.62,
-    "confidence": 0.5,
-    "trend": "stable",
+    "score": 0.118,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "Moderate financial concerns \u2014 monitor closely for escalation.",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "Altman Z-Score: 7.81",
+      "This article suggests Microsoft is planning a significant investment in Japan, which could impact the supplier's financi",
+      "This article is about the stock price and forecast for Microsoft (MSFT), which is not directly relevant to the supplier'"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.42,
+    "confidence": 0.733,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This news article suggests a potential operational impact on Sakura Internet due to Microsoft's $10 billion AI investmen",
+      "This article suggests that Microsoft's Copilot product development was influenced by analyst input, which could indicate",
+      "This investment by Microsoft in Japan may indicate increased competition and market dynamics in the IT software industry"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.15,
-    "confidence": 0.5,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "This investment by Microsoft in Japan is unlikely to pose a significant risk to the supply chain, as it indicates Micros"
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

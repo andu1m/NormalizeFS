@@ -1,49 +1,50 @@
 {
-  "overall": 0.115,
-  "overallLabel": "low",
+  "overall": 0.49,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.458,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 1.53",
+      "The Philippine forklift market size is approaching $11 million, which indicates potential growth opportunities but does "
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.4,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for PH: 40%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

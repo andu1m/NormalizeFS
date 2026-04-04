@@ -1,49 +1,53 @@
 {
-  "overall": 0.076,
-  "overallLabel": "low",
+  "overall": 0.435,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.27,
+    "confidence": 0.767,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "The supplier's financial performance has improved, indicating a stable financial position, which is important for supply",
+      "The positive financial performance of Sonata Software may indicate a stable and growing supplier, which is a positive si",
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The inauguration of an advanced technology center by the supplier Sonata Software in Hyderabad indicates operational exp",
+      "This partnership between Denodo and Sonata could improve the supplier's ability to deliver data management solutions to ",
+      "This partnership between Freshworks and Sonata Software could impact the operational capabilities and service delivery o"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.38,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

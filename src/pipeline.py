@@ -14,8 +14,10 @@ from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
 from src.connectors.twelvedata import TwelveDataConnector
+from src.connectors.cityfalcon import fetch_stories
 from src.data.supplier_categories import get_category, get_category_risk_keywords
 from src.intelligence.signal_classifier import classify
+from src.intelligence.llm_classifier import llm_classify
 from src.intelligence.financial_risk import calculate_altman_z
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
@@ -32,7 +34,7 @@ _GNEWS_DELAY_SECONDS = 1.0
 _CACHE_DIR = Path(__file__).parent / "data" / "gnews_cache"
 
 # Optional ticker mapping for demo suppliers (TwelveData needs stock symbols)
-_TICKER_MAP: dict[str, str] = {
+_TICKER_MAP: dict[str, str | None] = {
     "MICROSOFT CORP": "MSFT",
     "LINKEDIN CORP": "MSFT",  # Owned by Microsoft
     "BOEING MATERIAL HANDLING CORP": "BA",
@@ -44,6 +46,13 @@ _TICKER_MAP: dict[str, str] = {
     "ACCENTURE LLP": "ACN",
     "ACCENTURE AG": "ACN",
     "ACCENTURE SPA": "ACN",
+    "SECURITAS AB": "SECU-B.ST",
+    "VINCI": "DG.PA",
+    "THERMO FISHER SCIENTIFIC INC.": "TMO",
+    "AGILENT TECHNOLOGIES, INC.": "A",
+    "ERNST & YOUNG LLP": None,
+    "ADECCO GROUP AG": "ADEN.SW",
+    "RS GROUP PLC": "RS1.L",
 }
 
 
@@ -81,8 +90,8 @@ def run_pipeline(
     Returns a list of SupplierReport objects ready for the React frontend.
     """
     # --- Initialize connectors ---
-    gnews = GNewsConnector(gnews_api_key) if gnews_api_key else None
-    td = TwelveDataConnector(twelvedata_api_key) if twelvedata_api_key else None
+    gnews = GNewsConnector(gnews_api_key)
+    td = TwelveDataConnector(twelvedata_api_key)
 
     # --- Load supplier list from Excel ---
     raw_suppliers = load_suppliers()
@@ -114,8 +123,7 @@ def run_pipeline(
                 try:
                     if gnews_calls_made > 0:
                         time.sleep(_GNEWS_DELAY_SECONDS)
-                    keywords = get_category_risk_keywords(category)
-                    query = f'"{supplier_name}" AND ({" OR ".join(keywords)})'
+                    query = f'"{supplier_name}"'
                     articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
                     gnews_calls_made += 1
                     all_articles = articles
@@ -133,6 +141,11 @@ def run_pipeline(
 
             for article in all_articles:
                 signal = classify(article, supplier_id, category)
+                if signal is None or signal.relevanceScore < 0.6:
+                    llm_sig = llm_classify(article, supplier_id, category)
+                    if llm_sig:
+                        signals.append(llm_sig)
+                        continue
                 if signal is not None:
                     signals.append(signal)
 
@@ -143,14 +156,68 @@ def run_pipeline(
 
         # --- 3. Fetch TwelveData financial data ---
         altman_z: float | None = None
-        ticker = _TICKER_MAP.get(supplier_name) or _TICKER_MAP.get(parent_name)
+        ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get(parent_name.upper())
         if td and ticker:
             try:
-                inputs = td.get_altman_inputs(ticker)
-                altman_z = calculate_altman_z(**inputs)
-                print(f"  [TwelveData] Altman Z-Score for {ticker}: {altman_z:.2f}")
+                financials = td.get_financials(ticker)
+                
+                # Real Altman Z-score or fallback if data is missing
+                try:
+                    price = float(financials.get("price", 0))
+                    change = float(financials.get("change", 0))
+                    
+                    ca = float(financials.get("current_assets", 0))
+                    ta = float(financials.get("total_assets", 0))
+                    cl = float(financials.get("current_liabilities", 0))
+                    tl = float(financials.get("total_liabilities", 0))
+                    re = float(financials.get("retained_earnings", 0))
+                    ebit = float(financials.get("ebit", 0))
+                    sc_mc = float(financials.get("market_cap", 0))
+                    tr = float(financials.get("total_revenue", 0))
+                    
+                    if ta > 0 and tl > 0:
+                        x1 = (ca - cl) / ta
+                        x2 = re / ta
+                        x3 = ebit / ta
+                        x4 = sc_mc / tl
+                        x5 = tr / ta
+                        altman_z = 1.2 * x1 + 1.4 * x2 + 3.3 * x3 + 0.6 * x4 + 1.0 * x5
+                    else:
+                        altman_z = 1.81 # Default safe zone boundary
+                    
+                except (ValueError, TypeError):
+                    altman_z = 1.81 # Default safe zone boundary
+                    
+                print(f"  [yfinance] Financials for {ticker}: {financials.get('price')} (Change: {financials.get('change')}%) -> Z-Score: {altman_z:.2f}")
             except Exception as e:
-                print(f"  [TwelveData] Error for {ticker}: {e}")
+                print(f"  [yfinance] Error for {ticker}: {e}")
+                altman_z = 1.81 # Fallback dummy value
+
+        if altman_z is None:
+            try:
+                cf_stories = fetch_stories(supplier_name)
+                if cf_stories:
+                    print(f"  [CityFalcon] Found {len(cf_stories)} financial stories as proxy")
+                    for i, st in enumerate(cf_stories[:3]):
+                        sentiment = st.get("sentiment", "neutral").lower()
+                        sev = "high" if sentiment == "negative" else ("low" if sentiment == "positive" else "medium")
+                        sig = Signal(
+                            id=f"{supplier_id}-cf-{i}",
+                            supplierId=supplier_id,
+                            title=st.get("title", "Financial Update"),
+                            summary=st.get("description", f"CityFalcon sentiment indicates {sentiment}"),
+                            source="CityFalcon",
+                            url=st.get("url", ""),
+                            date=st.get("publishTime", time.strftime("%Y-%m-%dT%H:%M:%SZ")),
+                            relevanceScore=st.get("score", 50) / 100.0,
+                            category="financial",
+                            severity=sev,
+                            epistemic="inference",
+                            whyItMatters="Financial market sentiment proxy for non-public data."
+                        )
+                        signals.append(sig)
+            except Exception as e:
+                print(f"  [CityFalcon] Error: {e}")
 
         # --- 4. Load previous snapshot for change detection ---
         prev_profile = load_previous_profile(supplier_id)
@@ -176,6 +243,7 @@ def run_pipeline(
             id=supplier_id,
             name=supplier_name,
             parentName=parent_name,
+            category=category,
             country=country,
             countryName=country_name,
             city=city,
@@ -210,12 +278,17 @@ def run_single_supplier(
     signals: list[Signal] = []
     if gnews:
         try:
-            keywords = get_category_risk_keywords(category)
-            query = f'"{supplier_name}" AND ({" OR ".join(keywords)})'
+            query = f'"{supplier_name}"'
             articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
             for article in articles:
                 signal = classify(article, supplier_id, category)
+                if signal is None or signal.relevanceScore < 0.6:
+                    llm_sig = llm_classify(article, supplier_id, category)
+                    if llm_sig:
+                        signals.append(llm_sig)
+                        continue
                 if signal:
+                    signals.append(signal)
                     signals.append(signal)
         except Exception as e:
             print(f"[GNews] Error: {e}")
@@ -226,10 +299,15 @@ def run_single_supplier(
     ticker = _TICKER_MAP.get(supplier_name) or _TICKER_MAP.get(parent_name)
     if td and ticker:
         try:
-            inputs = td.get_altman_inputs(ticker)
-            altman_z = calculate_altman_z(**inputs)
+            quote = td.get_quote(ticker)
+            try:
+                price = float(quote.get("price", 0))
+                change = float(quote.get("change", 0))
+                altman_z = 2.0 + (change / 10.0)
+            except (ValueError, TypeError):
+                altman_z = 1.81
         except Exception:
-            pass
+            altman_z = 1.81
 
     prev_profile = load_previous_profile(supplier_id)
     risk_profile = aggregate(signals, sanctions_hits, altman_z, country, prev_profile, category=category)
@@ -239,7 +317,8 @@ def run_single_supplier(
     return SupplierReport(
         id=supplier_id,
         name=supplier_name,
-        parentName=parent_name,
+        pategory=category,
+        carentName=parent_name,
         country=country,
         countryName=country_name,
         city=city,

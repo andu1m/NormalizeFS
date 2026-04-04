@@ -1,49 +1,54 @@
 {
-  "overall": 0.065,
-  "overallLabel": "low",
+  "overall": 0.426,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.252,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 8.96",
+      "Infosys is a major IT services provider, and its financial performance could impact the availability and quality of serv",
+      "This acquisition signals Infosys' strategic expansion into the healthcare IT services market, which could impact the sup",
+      "Infosys is a major IT services provider, and its financial performance and guidance could impact the supply chain manage"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.337,
+    "confidence": 0.833,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The article suggests that Infosys' use of AI technology is helping to maintain its revenue, which could be a positive si",
+      "The article announces the upcoming Q4 2026 earnings release dates for major IT services providers, which is not a signif",
+      "A new director filing an initial insider report may indicate changes in the company's leadership or operations, which co"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

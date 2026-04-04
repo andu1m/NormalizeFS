@@ -109,6 +109,7 @@ CATEGORY_RISK_KEYWORDS: dict[str, list[str]] = {
     "it_software": [
         "data breach", "outage", "cyber attack", "layoff", "acquisition",
         "vulnerability", "service disruption", "downtime", "CVE",
+        "zero-day", "patch", "exploit", "CISA advisory",
     ],
     "staffing_hr": [
         "labor violation", "wage theft", "discrimination lawsuit",

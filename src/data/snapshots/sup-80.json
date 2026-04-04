@@ -1,50 +1,54 @@
 {
-  "overall": 0.155,
-  "overallLabel": "low",
+  "overall": 0.449,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.42,
+    "confidence": 0.9,
     "trend": "stable",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "This investment signals that the supplier, Ryan, has strong financial backing and growth potential, which could impact t",
+      "This minority investment from a major private equity firm signals potential changes in the supplier's financial structur"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.22,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition could strengthen the supplier's capabilities in Texas property tax services, which may be relevant for ",
+      "This acquisition may impact the supplier's focus and ability to serve their existing customers in the professional servi"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This obituary does not contain any information relevant to the supplier's business operations or financial health, and i"
     ]
   },
   "compliance": {
-    "score": 0.35,
+    "score": 0.75,
     "confidence": 0.95,
     "trend": "stable",
     "topFactors": [
       "OpenSanctions match: Asatryan Limited Liability Company",
-      "No compliance issues detected in recent news coverage."
+      "This article indicates that the supplier may be involved in a legal dispute related to microcaptive insurance reporting ",
+      "This article signals a potential compliance risk for the supplier if they have been using non-compete agreements, which ",
+      "This article discusses a tax consulting firm's ability to challenge a regulation, which is not directly relevant to a su"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

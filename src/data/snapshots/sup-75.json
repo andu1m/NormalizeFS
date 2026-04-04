@@ -1,49 +1,50 @@
 {
-  "overall": 0.096,
-  "overallLabel": "low",
+  "overall": 0.444,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.22,
+    "confidence": 0.7,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article does not contain any meaningful information about the supplier's operational, financial, reputational, comp",
+      "This article discusses a general concept for modularizing engineering in large-scale process industry plants, which may "
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.38,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

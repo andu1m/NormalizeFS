@@ -30,7 +30,7 @@ def _signals_to_dimension_score(signals: list[Signal], dimension: str, default_m
     relevant = [s for s in signals if s.category == dimension]
 
     if not relevant:
-        return 0.05, 0.3, [default_msg]
+        return 0.5, 0.1, [default_msg]
 
     # Score: weighted severity of signals, capped at 1.0
     weighted_sum = sum(_severity_weight(s.severity) for s in relevant)

@@ -2,6 +2,7 @@ export interface Supplier {
   id: string;
   name: string;           // legal entity name
   parentName: string;     // parent company
+  category: string;
   country: string;        // ISO-2
   countryName: string;
   city: string;

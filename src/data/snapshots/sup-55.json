@@ -1,49 +1,52 @@
 {
-  "overall": 0.064,
-  "overallLabel": "low",
+  "overall": 0.514,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.32,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
+      "Altman Z-Score: 2.76",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.7,
+    "confidence": 0.938,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This indicates a pattern of non-compliance with labor laws, which could pose legal and reputational risks for the suppli",
+      "This supplier has been fined for failing to pay workers the legally required minimum wage, indicating a compliance risk ",
+      "This indicates the supplier may have a history of non-compliance with labor laws, which could pose significant legal and"
     ]
   },
   "geopolitical": {
-    "score": 0.13,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for GB: 13%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

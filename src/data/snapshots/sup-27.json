@@ -1,49 +1,52 @@
 {
-  "overall": 0.061,
-  "overallLabel": "low",
+  "overall": 0.446,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.32,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
+      "Altman Z-Score: 2.92",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.41,
+    "confidence": 0.82,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition could impact the supplier's operational capacity, service quality, and pricing, which are important con",
+      "This article discusses the training of explosive detection dogs for the aviation industry, which is not directly relevan",
+      "This article indicates that Marks & Spencer has awarded a contract to a security services provider, which is a routine o"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.13,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for GB: 13%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

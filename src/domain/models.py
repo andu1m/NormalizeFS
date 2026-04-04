@@ -59,6 +59,7 @@ class SupplierReport(BaseModel):
     id: str
     name: str
     parentName: str = ""
+    category: str = ""
     country: str = ""
     countryName: str = ""
     city: str = ""

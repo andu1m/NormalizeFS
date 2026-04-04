@@ -1,49 +1,53 @@
 {
-  "overall": 0.062,
+  "overall": 0.378,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.188,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 2.92",
+      "The IPO launch is a routine financial event that does not indicate any significant risk to the supplier's operations or "
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.7,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article suggests that the supplier may be involved in private military operations, which could pose operational and",
+      "The relocation of Pinkerton's headquarters may impact the continuity and quality of security services provided to custom",
+      "This article discusses general safety considerations for hotels in India, which may be relevant for a supplier providing"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.32,
+    "confidence": 0.65,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "The Pinkertons have a controversial history, and their involvement in security services could pose reputational risks fo",
+      "This article is about a fictional supernatural western TV show, which is not relevant to evaluating the risk profile of "
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

@@ -1,107 +1,79 @@
 """
-Enhanced GNews connector.
-Fetches articles from the GNews API and enriches them with CRED-1 credibility scores.
+Google News RSS connector.
+Fetches articles from the Google News RSS feed and enriches them with CRED-1 credibility scores.
 """
-import requests
-from urllib.parse import urlparse
+import urllib.request
+import urllib.parse
+from xml.etree import ElementTree as ET
+from datetime import datetime, timezone
+import dateutil.parser
+
 from src.data.credibility import get_credibility, get_credibility_category
 
-
 class GNewsConnector:
-    BASE_URL = "https://gnews.io/api/v4/search"
+    BASE_URL = "https://news.google.com/rss/search"
 
-    def __init__(self, api_key: str):
+    def __init__(self, api_key: str = None):
         self.api_key = api_key
 
     def fetch_articles(self, supplier_name: str, max_results: int = 10, query_override: str = None) -> list[dict]:
         """
-        Fetch news articles about a supplier from GNews.
+        Fetch news articles about a supplier from Google News RSS.
         Each article is enriched with source credibility from CRED-1.
         """
-        # Build a query focused on risk-relevant news
         query = query_override if query_override else f'"{supplier_name}"'
-        params = {
-            "q": query,
-            "lang": "en",
-            "max": min(max_results, 10),  # GNews free tier cap
-            "apikey": self.api_key,
-        }
+        encoded_query = urllib.parse.quote(query)
+        url = f"{self.BASE_URL}?q={encoded_query}&hl=en-US&gl=US&ceid=US:en"
 
         try:
-            response = requests.get(self.BASE_URL, params=params, timeout=10)
-            response.raise_for_status()
-            data = response.json()
-        except requests.RequestException as e:
-            print(f"[GNews] Error fetching articles for '{supplier_name}': {e}")
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=10) as response:
+                xml_data = response.read()
+            
+            root = ET.fromstring(xml_data)
+            channel = root.find("channel")
+            items = channel.findall("item") if channel is not None else []
+            
+            enriched = []
+            for item in items[:max_results]:
+                title = item.findtext("title", "")
+                link = item.findtext("link", "")
+                pubDate_str = item.findtext("pubDate", "")
+                source_elem = item.find("source")
+                source_name = source_elem.text if source_elem is not None else "Unknown"
+                source_url = source_elem.get("url", "") if source_elem is not None else ""
+                
+                try:
+                    if pubDate_str:
+                        dt = dateutil.parser.parse(pubDate_str)
+                        publishedAt = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                    else:
+                        publishedAt = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                except Exception:
+                    publishedAt = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+                credibility = get_credibility(source_url or link)
+
+                enriched.append({
+                    "title": title,
+                    "description": title, 
+                    "content": title,
+                    "url": link,
+                    "publishedAt": publishedAt,
+                    "sourceName": source_name,
+                    "sourceUrl": source_url,
+                    "sourceCredibility": credibility,
+                    "sourceCredibilityLabel": get_credibility_category(credibility),
+                })
+                
+            return enriched
+        except Exception as e:
+            print(f"[GNews RSS] Error fetching articles for '{supplier_name}': {e}.")
             return []
-
-        articles = data.get("articles", [])
-        enriched = []
-
-        for article in articles:
-            source_url = article.get("source", {}).get("url", "")
-            source_name = article.get("source", {}).get("name", "Unknown")
-            article_url = article.get("url", "")
-
-            # Use source URL for CRED-1 lookup (it's the publisher domain)
-            credibility = get_credibility(source_url or article_url)
-
-            enriched.append({
-                "title": article.get("title", ""),
-                "description": article.get("description", ""),
-                "content": article.get("content", ""),
-                "url": article_url,
-                "publishedAt": article.get("publishedAt", ""),
-                "sourceName": source_name,
-                "sourceUrl": source_url,
-                "sourceCredibility": credibility,
-                "sourceCredibilityLabel": get_credibility_category(credibility),
-            })
-
-        return enriched
 
     def fetch_risk_articles(self, supplier_name: str, max_results: int = 10) -> list[dict]:
         """
         Fetch articles specifically targeting risk signals (lawsuits, shutdowns, etc.).
         """
-        risk_keywords = "strike OR lawsuit OR shortage OR scandal OR bankruptcy OR breach OR sanctions OR investigation"
-        query = f'"{supplier_name}" AND ({risk_keywords})'
-
-        params = {
-            "q": query,
-            "lang": "en",
-            "max": min(max_results, 10),
-            "apikey": self.api_key,
-        }
-
-        try:
-            response = requests.get(self.BASE_URL, params=params, timeout=10)
-            response.raise_for_status()
-            data = response.json()
-        except requests.RequestException as e:
-            print(f"[GNews] Error fetching risk articles for '{supplier_name}': {e}")
-            return []
-
-        articles = data.get("articles", [])
-        enriched = []
-
-        for article in articles:
-            source_url = article.get("source", {}).get("url", "")
-            source_name = article.get("source", {}).get("name", "Unknown")
-            article_url = article.get("url", "")
-
-            credibility = get_credibility(source_url or article_url)
-
-            enriched.append({
-                "title": article.get("title", ""),
-                "description": article.get("description", ""),
-                "content": article.get("content", ""),
-                "url": article_url,
-                "publishedAt": article.get("publishedAt", ""),
-                "sourceName": source_name,
-                "sourceUrl": source_url,
-                "sourceCredibility": credibility,
-                "sourceCredibilityLabel": get_credibility_category(credibility),
-            })
-
-        return enriched
+        query = f'"{supplier_name}" AND (lawsuit OR bankruptcy OR shortage OR strike OR breach)'
+        return self.fetch_articles(supplier_name, max_results, query_override=query)

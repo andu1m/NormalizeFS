@@ -1,49 +1,53 @@
 {
-  "overall": 0.076,
+  "overall": 0.359,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.252,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 8.96",
+      "The earnings call transcript indicates potential financial performance issues for Infosys, a major IT services supplier,",
+      "This acquisition signals Infosys' strategic expansion into the healthcare IT services market, which could impact the sup",
+      "Infosys is a major IT services supplier, and their financial performance and guidance could impact the stability and rel"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.22,
+    "confidence": 0.75,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The article suggests that Infosys' use of AI has helped maintain its revenue, which may be of interest to a supply chain",
+      "The article announces the Q4 2026 earnings release dates for major Indian IT services firms, which is not a significant "
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This filing of an initial insider report by a new director at Infosys indicates compliance with regulatory requirements,"
     ]
   },
   "geopolitical": {
-    "score": 0.38,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

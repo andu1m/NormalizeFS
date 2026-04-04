@@ -1,49 +1,54 @@
 {
-  "overall": 0.065,
+  "overall": 0.333,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.098,
+    "confidence": 0.85,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 7.81",
+      "This article discusses LinkedIn's business model and revenue sources, which is not directly relevant to assessing procur"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.6,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The LinkedIn CEO's opinion on career advice is not directly relevant to the supplier's operational capabilities or risks"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.417,
+    "confidence": 0.7,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article reveals that the supplier has been associated with the disgraced financier Jeffrey Epstein, which could dam",
+      "This article discusses gender differences in job application behavior, which is not directly relevant to the supplier's ",
+      "This article suggests potential reputational risks associated with the LinkedIn co-founder's ties to Jeffrey Epstein, wh"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.42,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This signals potential legal and regulatory issues with the supplier's business practices, which could disrupt operation",
+      "This indicates that LinkedIn is facing legal issues related to data privacy and tracking, which could lead to fines, rep",
+      "This article reports on a legal settlement rejection, which may indicate potential compliance issues for LinkedIn, but d"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
-    "confidence": 0.5,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "This news indicates Microsoft's increased investment in India, which could signal potential supply chain risks or opport"
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

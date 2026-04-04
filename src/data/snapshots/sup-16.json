@@ -1,49 +1,50 @@
 {
-  "overall": 0.098,
+  "overall": 0.366,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.23,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
+      "Altman Z-Score: 3.58",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.8,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article is about a mining exhibit opening, which is not directly relevant to the supplier's facility building opera"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.4,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for PH: 40%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

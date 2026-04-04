@@ -1,49 +1,54 @@
 {
-  "overall": 0.064,
+  "overall": 0.398,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.248,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 2.76",
+      "The Adecco Group's Q2 revenue increase signals positive momentum, which is relevant for supply chain managers considerin",
+      "The revenue increase suggests the supplier is financially stable, which is important for ensuring continuity of service "
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.45,
+    "confidence": 0.86,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition could impact the supplier's operational capabilities and capacity to serve the client, which is importa",
+      "This acquisition could impact Adecco's ability to provide consistent staffing services to your organization, as integrat",
+      "This article indicates a partnership between RC Lens and Adecco, a staffing and HR services provider, which may impact t"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article highlights a long-standing partnership between Adecco and Roland-Garros, which may be seen as a positive re"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.54,
+    "confidence": 0.925,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "A major data breach at Adecco France could expose sensitive employee and customer information, leading to regulatory fin",
+      "If the ban on temporary work in Tunisia is implemented, it could disrupt the operations of major staffing firms like Ade"
     ]
   },
   "geopolitical": {
-    "score": 0.12,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for FR: 12%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

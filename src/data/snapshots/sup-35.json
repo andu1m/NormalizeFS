@@ -1,49 +1,54 @@
 {
-  "overall": 0.062,
-  "overallLabel": "low",
+  "overall": 0.437,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.32,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
+      "Altman Z-Score: 2.92",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.72,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article discusses a dispute over the use of the Pinkerton name in a video game, which is unlikely to have a signifi",
+      "This article discusses a legal dispute over the use of the Pinkerton brand in Rockstar's Red Dead 2 game, which is unlik",
+      "The lawsuit against the game developer for using the Pinkerton brand name may indicate reputational risks for the suppli"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.45,
+    "confidence": 0.8,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "The lawsuit indicates potential legal issues and compliance risks for the supplier, which could disrupt their operations",
+      "The use of Pinkerton's name in the Red Dead Redemption video game without permission could lead to legal action and pote",
+      "The dismissal of lawsuits between Pinkerton and Take-Two/Rockstar indicates a resolution of legal disputes, which is a p"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { getSupplierById } from '../data/suppliers';
+import { fetchSupplierById } from '../data/api';
+import { Supplier } from '../types';
 import { SupplierHeader } from '../components/supplier-detail/SupplierHeader';
 import { RiskRadarChart } from '../components/supplier-detail/RiskRadarChart';
 import { DimensionCard } from '../components/supplier-detail/DimensionCard';
@@ -11,7 +12,36 @@ import './SupplierDetail.css';
 
 export const SupplierDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const supplier = getSupplierById(id || '');
+  const [supplier, setSupplier] = useState<Supplier | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    let mounted = true;
+    if (id) {
+      fetchSupplierById(id)
+        .then(data => {
+          if (mounted) {
+            setSupplier(data || null);
+            setLoading(false);
+          }
+        })
+        .catch(err => {
+          if (mounted) {
+            console.error('Error fetching supplier:', err);
+            setLoading(false);
+          }
+        });
+    } else {
+      setLoading(false);
+    }
+    return () => {
+      mounted = false;
+    };
+  }, [id]);
+
+  if (loading) {
+    return <div className="sd-container">Loading supplier details...</div>;
+  }
 
   if (!supplier) {
     return <EmptyState title="Supplier Not Found" description="The requested supplier ID doesn't exist." />;

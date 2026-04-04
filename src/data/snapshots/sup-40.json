@@ -1,49 +1,54 @@
 {
-  "overall": 0.065,
-  "overallLabel": "low",
+  "overall": 0.441,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.223,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "Altman Z-Score: 152.27",
+      "A very high price-to-sales ratio for Palantir suggests the stock may be overvalued, which could indicate financial risk ",
+      "This article suggests potential financial instability or volatility with Palantir, which could impact the reliability an",
+      "This article reports a new Hold rating from Benchmark for Palantir, which may indicate potential financial risks or unce"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.53,
+    "confidence": 0.7,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The article suggests that Palantir's success in pioneering a new job category may not be easily replicated by its compet",
+      "The article discusses Palantir's recent contract renewals, which could impact the supplier's operational and financial s",
+      "The article suggests that Palantir's ontology layer provides a competitive advantage, but also indicates a 'low' likelih"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.61,
+    "confidence": 0.95,
+    "trend": "worsening",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article signals significant reputational risk for the supplier Palantir, as NHS staff are boycotting their data pla"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "The IRS using Palantir's technology to find tax cheaters could indicate increased regulatory scrutiny and compliance ris"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

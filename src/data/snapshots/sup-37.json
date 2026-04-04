@@ -1,49 +1,54 @@
 {
-  "overall": 0.062,
-  "overallLabel": "low",
+  "overall": 0.44,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.32,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
+      "Altman Z-Score: 2.92",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.458,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This supplier was involved in a major operational failure that resulted in a $517 million settlement, indicating signifi",
+      "This article discusses general trends in technology innovation and does not contain any specific information about the s",
+      "This article indicates that the supplier has secured a contract to provide security services for parks and facilities in"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.53,
+    "confidence": 0.912,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This signals potential sexual harassment issues at the supplier, which could damage the company's reputation and lead to",
+      "This incident could damage the reputation of the security services provider Securitas, which may impact their ability to",
+      "This case indicates potential issues with Securitas' employment practices and could damage the company's reputation, whi"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This class action settlement indicates potential compliance issues with Securitas Security Services USA, which could imp"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

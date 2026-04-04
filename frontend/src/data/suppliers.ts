@@ -219,6 +219,7 @@ const generateRiskProfile = (id: string, index: number): RiskProfile => {
 
 export const mockSuppliers: Supplier[] = baseSuppliers.map((base, idx) => ({
   ...base,
+  category: 'other',
   riskProfile: generateRiskProfile(base.id, idx),
   signals: getSignalsBySupplier(base.id),
   changes: getChangesBySupplier(base.id)

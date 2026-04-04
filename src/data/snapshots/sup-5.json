@@ -1,49 +1,49 @@
 {
-  "overall": 0.075,
-  "overallLabel": "low",
+  "overall": 0.42,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.6,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article discusses the USMCA trade agreement and its impact on North American economic competitiveness, but does not"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article indicates that the audit firm responsible for this supplier has recently faced disciplinary actions from th"
     ]
   },
   "geopolitical": {
     "score": 0.35,
-    "confidence": 0.5,
-    "trend": "stable",
+    "confidence": 0.6,
+    "trend": "improving",
     "topFactors": [
       "Baseline country risk for MX: 35%"
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

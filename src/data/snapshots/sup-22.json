@@ -1,49 +1,52 @@
 {
-  "overall": 0.064,
-  "overallLabel": "low",
+  "overall": 0.466,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.47,
+    "confidence": 0.9,
     "trend": "stable",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "The successful $500 million fundraising by EcoVadis indicates strong financial health and growth potential, which could ",
+      "This investment signals that EcoVadis, a key supplier of sustainability ratings, has secured significant funding, which ",
+      "This investment signals that EcoVadis, a key ESG ratings provider for many supply chains, is expanding its capabilities "
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.22,
+    "confidence": 0.8,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article discusses SAP's new data-driven insights for resilient manufacturing, which is not directly relevant to the",
+      "This article discusses the use of digital audits as a management tool, which may be relevant to understanding the operat"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.12,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for FR: 12%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

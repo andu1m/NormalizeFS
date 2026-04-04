@@ -34,6 +34,7 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
         <div className="sc-titles">
           <h3 className="sc-name">{supplier.name}</h3>
           <span className="sc-parent">Parent: {supplier.parentName}</span>
+          {supplier.category && <span className="sc-category" style={{ fontSize: '0.75rem', color: 'var(--color-text-tertiary)', marginTop: '4px', display: 'block' }}>Category: {supplier.category}</span>}
         </div>
         <div className="sc-location">
           <span className="sc-country-code">{supplier.country}</span>

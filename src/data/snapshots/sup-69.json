@@ -1,49 +1,53 @@
 {
-  "overall": 0.096,
+  "overall": 0.314,
   "overallLabel": "low",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.32,
+    "confidence": 0.6,
+    "trend": "improving",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "This article provides analyst opinions and price targets for HLV Limited, which is not directly relevant to assessing pr",
+      "This article expresses an opinion that the supplier's stock price may have risen too quickly, which could indicate finan",
+      "The article suggests that the supplier HLV uses debt responsibly, which indicates a low financial risk that may not requ"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.8,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This ruling indicates potential operational disruptions for The Leela hotel, which could impact its ability to reliably "
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.6,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "The dispute between ITC and Hotel Leela may indicate reputational risks and potential disruptions in the supply chain, w"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.775,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This legal dispute indicates potential compliance issues that could disrupt the supplier's operations and ability to ful",
+      "The re-appointment of an independent director through a postal ballot suggests the company is following proper corporate",
+      "Routine regulatory activity \u2014 no action required."
     ]
   },
   "geopolitical": {
-    "score": 0.38,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

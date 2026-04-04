@@ -1,50 +1,60 @@
-import requests
-
+import yfinance as yf
 
 class TwelveDataConnector:
-    BASE_URL = "https://api.twelvedata.com"
-
-    def __init__(self, api_key: str):
+    def __init__(self, api_key: str = None):
         self.api_key = api_key
 
-    def _get(self, endpoint: str, symbol: str) -> dict:
-        response = requests.get(
-            f"{self.BASE_URL}/{endpoint}",
-            params={"symbol": symbol, "apikey": self.api_key},
-        )
-        response.raise_for_status()
-        return response.json()
+    def get_quote(self, symbol: str) -> dict:
+        """Fetch quote data for a symbol and return price/change summary."""
+        try:
+            ticker = yf.Ticker(symbol)
+            info = ticker.info
+            
+            return {
+                "price": info.get("currentPrice", 0) or info.get("regularMarketPrice", 0),
+                "change": info.get("regularMarketChangePercent", 0),
+                "currency": info.get("currency", "USD"),
+                "exchange": info.get("exchange", "Unknown")
+            }
+        except Exception as e:
+            print(f"[yfinance] Error fetching quote for symbol '{symbol}': {e}")
+            return {
+                "price": 0,
+                "change": 0,
+                "currency": "USD",
+                "exchange": "Unknown"
+            }
 
-    def get_altman_inputs(self, symbol: str) -> dict:
-        """Fetch balance sheet and income statement data and derive Altman Z-Score inputs."""
-        bs = self._get("balance_sheet/consolidated", symbol)
-        inc = self._get("income_statement/consolidated", symbol)
+    def get_financials(self, symbol: str) -> dict:
+        """Fetch real financial data for a symbol using yfinance to compute Altman Z-score components."""
+        try:
+            ticker = yf.Ticker(symbol)
+            info = ticker.info
+            
+            bs = ticker.balance_sheet
+            inc = ticker.income_stmt
+            
+            if bs is None or bs.empty:
+                return {}
+                
+            recent_bs = bs.iloc[:, 0] if not bs.empty else {}
+            recent_inc = inc.iloc[:, 0] if inc is not None and not inc.empty else {}
+            
+            return {
+                "current_assets": recent_bs.get("Current Assets", 0),
+                "total_assets": recent_bs.get("Total Assets", 0),
+                "current_liabilities": recent_bs.get("Current Liabilities", 0),
+                "total_liabilities": recent_bs.get("Total Liabilities Net Minority Interest", 0) or recent_bs.get("Total Liabilities", 0),
+                "retained_earnings": recent_bs.get("Retained Earnings", 0),
+                "ebit": recent_inc.get("EBIT", 0) or recent_inc.get("Operating Income", 0),
+                "total_revenue": recent_inc.get("Total Revenue", 0),
+                "market_cap": info.get("marketCap", 0),
+                "price": info.get("currentPrice", 0) or info.get("regularMarketPrice", 0),
+                "change": info.get("regularMarketChangePercent", 0),
+                "currency": info.get("currency", "USD"),
+                "exchange": info.get("exchange", "Unknown")
+            }
+        except Exception as e:
+            print(f"[yfinance] Error fetching financials for symbol '{symbol}': {e}")
+            return {}
 
-        bs_row = bs["balance_sheet"]["quarterly"][0]
-        inc_row = inc["income_statement"]["quarterly"][0]
-
-        total_assets = float(bs_row["total_assets"])
-        current_assets = float(bs_row["total_current_assets"])
-        current_liabilities = float(bs_row["total_current_liabilities"])
-        retained_earnings = float(bs_row["retained_earnings"])
-        equity = float(bs_row["total_stockholders_equity"])
-        total_liabilities = float(bs_row["total_liabilities"])
-        ebit = float(inc_row["ebit"])
-        revenue = float(inc_row["total_revenue"])
-
-        return {
-            "working_capital_to_assets": (current_assets - current_liabilities) / total_assets,
-            "retained_earnings_to_assets": retained_earnings / total_assets,
-            "ebit_to_assets": ebit / total_assets,
-            "market_equity_to_liabilities": equity / total_liabilities,
-            "sales_to_assets": revenue / total_assets,
-        }
-
-    def get_batch_quotes(self, symbols: list[str]) -> dict:
-        """Fetch basic quote data for multiple symbols in one request."""
-        response = requests.get(
-            f"{self.BASE_URL}/quote",
-            params={"symbol": ",".join(symbols), "apikey": self.api_key},
-        )
-        response.raise_for_status()
-        return response.json()

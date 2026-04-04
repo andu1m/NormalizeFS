@@ -27,6 +27,7 @@ export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier }) => {
       <td style={{ padding: '16px', fontWeight: 600, color: 'var(--color-text)' }}>
         {supplier.name}
         <div style={{ fontSize: '0.75rem', fontWeight: 400, color: 'var(--color-text-tertiary)' }}>{supplier.parentName}</div>
+        {supplier.category && <div style={{ fontSize: '0.70rem', fontWeight: 400, color: 'var(--color-text-secondary)', marginTop: '2px' }}>{supplier.category}</div>}
       </td>
       <td style={{ padding: '16px', color: 'var(--color-text-secondary)' }}>
         {supplier.country} - {supplier.city}

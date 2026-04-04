@@ -1,49 +1,53 @@
 {
-  "overall": 0.077,
-  "overallLabel": "low",
+  "overall": 0.578,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.63,
+    "confidence": 0.85,
+    "trend": "worsening",
     "topFactors": [
-      "No public financial filings available for this private company."
+      "This article indicates potential financial fraud and instability at the highest levels of the supplier's organization, w",
+      "This indicates that the supplier has been formally classified as committing fraud by a major bank, which poses a signifi",
+      "If BDO India is seeking growth capital from private equity, it could indicate financial instability or a need for additi"
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.37,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This news article indicates that the supplier's founder, Anil Ambani, has been granted interim relief by the Bombay High"
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.78,
+    "confidence": 0.9,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "The court's decision to remove the stay on fraud tags against Anil Ambani's bank accounts by three banks indicates poten",
+      "This indicates potential compliance issues with the supplier's financial reporting and accounting practices, which could",
+      "This indicates that the supplier's owner, Anil Ambani, is facing legal issues related to fraud allegations, which could "
     ]
   },
   "geopolitical": {
-    "score": 0.38,
+    "score": 0.5,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

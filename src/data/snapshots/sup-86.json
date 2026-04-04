@@ -1,49 +1,51 @@
 {
-  "overall": 0.063,
-  "overallLabel": "low",
+  "overall": 0.457,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.1,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.05,
-    "confidence": 0.3,
-    "trend": "stable",
+    "score": 0.32,
+    "confidence": 0.75,
+    "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This news indicates that Accenture has been added to Deutsche Telekom's Campus Network ecosystem, which could impact the",
+      "This article discusses innovative airline cabin concepts, which is not directly relevant to the supplier's IT software c",
+      "This article does not contain any information relevant to procurement risk for the supplier. It simply announces finalis"
     ]
   },
   "reputational": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.11,
+    "score": 0.17,
     "confidence": 0.5,
-    "trend": "stable",
+    "trend": "improving",
     "topFactors": [
-      "Baseline country risk for AT: 11%"
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.05,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."
