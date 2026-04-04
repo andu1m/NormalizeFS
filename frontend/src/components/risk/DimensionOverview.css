@@ -1,0 +1,66 @@
+.do-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.do-card:hover {
+  border-color: var(--color-primary-light);
+  transform: translateY(-2px);
+}
+
+.do-card.selected {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.do-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.do-title {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.do-avg {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.do-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+
+.do-stat-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.do-label {
+  color: var(--color-text-tertiary);
+}
+
+.do-val {
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.do-worst {
+  max-width: 120px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: right;
+}

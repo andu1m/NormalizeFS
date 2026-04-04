@@ -1,0 +1,77 @@
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import { Supplier } from '../../types';
+import { Badge } from '../common/Badge';
+import { ConfidenceBar } from '../common/ConfidenceBar';
+import { TrendArrow } from '../common/TrendArrow';
+import './SupplierCard.css';
+
+interface SupplierCardProps {
+  supplier: Supplier;
+}
+
+export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
+  const navigate = useNavigate();
+  const { riskProfile } = supplier;
+
+  let riskColor = 'var(--color-success)';
+  if (riskProfile.overallLabel === 'critical') riskColor = 'var(--color-critical)';
+  else if (riskProfile.overallLabel === 'high') riskColor = 'var(--color-danger)';
+  else if (riskProfile.overallLabel === 'medium') riskColor = 'var(--color-warning)';
+
+  const dimensions = [
+    { label: 'FIN', data: riskProfile.financial },
+    { label: 'OPS', data: riskProfile.operational },
+    { label: 'REP', data: riskProfile.reputational },
+    { label: 'CMP', data: riskProfile.compliance },
+    { label: 'GEO', data: riskProfile.geopolitical },
+    { label: 'CYB', data: riskProfile.cyber }
+  ];
+
+  return (
+    <div className="supplier-card" onClick={() => navigate(`/suppliers/${supplier.id}`)}>
+      <div className="sc-header">
+        <div className="sc-titles">
+          <h3 className="sc-name">{supplier.name}</h3>
+          <span className="sc-parent">Parent: {supplier.parentName}</span>
+        </div>
+        <div className="sc-location">
+          <span className="sc-country-code">{supplier.country}</span>
+          <span className="sc-city">{supplier.city}</span>
+        </div>
+      </div>
+
+      <div className="sc-risk-overview">
+        <div className="sc-risk-main">
+          <span className="sc-risk-label">Overall Risk</span>
+          <div className="sc-risk-score" style={{ backgroundColor: riskColor, opacity: 0.15 }} />
+          <span className="sc-risk-value" style={{ color: riskColor }}>{(riskProfile.overall * 100).toFixed(0)}</span>
+          <TrendArrow trend={riskProfile.overall > 0.6 ? 'worsening' : 'stable'} />
+        </div>
+        <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+      </div>
+
+      <div className="sc-dimensions">
+        {dimensions.map(dim => {
+          let c = 'var(--color-success)';
+          if (dim.data.score > 0.8) c = 'var(--color-critical)';
+          else if (dim.data.score > 0.6) c = 'var(--color-danger)';
+          else if (dim.data.score > 0.4) c = 'var(--color-warning)';
+          
+          return (
+            <div key={dim.label} className="sc-dim-col" title={`${dim.label}: ${Math.round(dim.data.score * 100)}%`}>
+              <div className="sc-dim-bar-bg">
+                <div className="sc-dim-bar-fill" style={{ height: `${dim.data.score * 100}%`, backgroundColor: c }} />
+              </div>
+              <span className="sc-dim-label">{dim.label}</span>
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="sc-footer">
+        <ConfidenceBar score={riskProfile.financial.confidence} label="Data Confidence" />
+      </div>
+    </div>
+  );
+};

@@ -1,0 +1,48 @@
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import { Supplier } from '../../types';
+import { Badge } from '../common/Badge';
+import { TrendArrow } from '../common/TrendArrow';
+
+interface SupplierRowProps {
+  supplier: Supplier;
+}
+
+export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier }) => {
+  const navigate = useNavigate();
+  const { riskProfile } = supplier;
+
+  let riskColor = 'var(--color-success)';
+  if (riskProfile.overallLabel === 'critical') riskColor = 'var(--color-critical)';
+  else if (riskProfile.overallLabel === 'high') riskColor = 'var(--color-danger)';
+  else if (riskProfile.overallLabel === 'medium') riskColor = 'var(--color-warning)';
+
+  return (
+    <tr 
+      style={{ cursor: 'pointer', borderBottom: '1px solid var(--color-border)', transition: 'background-color 0.2s' }}
+      onClick={() => navigate(`/suppliers/${supplier.id}`)}
+      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-bg)'}
+      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
+    >
+      <td style={{ padding: '16px', fontWeight: 600, color: 'var(--color-text)' }}>
+        {supplier.name}
+        <div style={{ fontSize: '0.75rem', fontWeight: 400, color: 'var(--color-text-tertiary)' }}>{supplier.parentName}</div>
+      </td>
+      <td style={{ padding: '16px', color: 'var(--color-text-secondary)' }}>
+        {supplier.country} - {supplier.city}
+      </td>
+      <td style={{ padding: '16px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ fontWeight: 700, color: riskColor }}>{(riskProfile.overall * 100).toFixed(0)}</span>
+          <TrendArrow trend={riskProfile.overall > 0.6 ? 'worsening' : 'stable'} />
+        </div>
+      </td>
+      <td style={{ padding: '16px' }}>
+        <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+      </td>
+      <td style={{ padding: '16px' }}>
+        {Math.round(riskProfile.financial.confidence * 100)}%
+      </td>
+    </tr>
+  );
+};

@@ -1,0 +1,74 @@
+.cc-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s;
+}
+
+.cc-card:hover {
+  border-color: var(--color-primary-light);
+  transform: translateY(-2px);
+}
+
+.cc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cc-supplier {
+  font-weight: 600;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.cc-supplier:hover {
+  text-decoration: underline;
+}
+
+.cc-date {
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+}
+
+.cc-meta {
+  display: flex;
+  gap: 8px;
+}
+
+.cc-diff-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-bg);
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-left: 3px solid var(--color-border);
+}
+
+.cc-before {
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+}
+
+.cc-arrow {
+  color: var(--color-text-tertiary);
+}
+
+.cc-after {
+  color: var(--color-text);
+}
+
+.cc-explanation {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}

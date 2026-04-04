@@ -1,0 +1,99 @@
+.changes-page-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 40px;
+}
+
+.cp-summary-bar {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cp-summary-text {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+}
+
+.cp-highlight {
+  font-weight: 700;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.highlight-danger { color: var(--color-danger); }
+.highlight-danger:hover { background-color: rgba(220, 38, 38, 0.1); }
+
+.highlight-warning { color: var(--color-warning); }
+.highlight-warning:hover { background-color: rgba(217, 119, 6, 0.1); }
+
+.highlight-success { color: var(--color-success); }
+.highlight-success:hover { background-color: rgba(5, 150, 105, 0.1); }
+
+.cp-view-toggles {
+  display: flex;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cp-view-btn {
+  padding: 8px 12px;
+  color: var(--color-text-tertiary);
+  transition: all 0.2s;
+}
+
+.cp-view-btn:hover { background-color: rgba(0,0,0,0.05); }
+.cp-view-btn.active { color: var(--color-primary); background-color: var(--color-primary-light); }
+
+.cp-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.cp-tab {
+  padding: 12px 24px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-text-tertiary);
+  margin-bottom: -2px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.cp-tab:hover {
+  color: var(--color-text);
+}
+
+.cp-tab.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.cp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 24px;
+}
+
+.cp-timeline-wrapper {
+  max-width: 800px;
+}
+
+.cp-empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--color-text-tertiary);
+  background-color: var(--color-card);
+  border-radius: 12px;
+  border: 1px dashed var(--color-border);
+}

@@ -1,0 +1,91 @@
+.heatmap-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.heatmap-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.hm-th {
+  padding: 12px;
+  background-color: var(--color-bg);
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hm-th.selected {
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.hm-th.hm-dim {
+  text-align: center;
+  width: 60px;
+}
+
+.hm-tr {
+  transition: background-color 0.2s;
+}
+
+.hm-tr:hover {
+  background-color: var(--color-bg);
+}
+
+.hm-td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hm-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hm-name:hover {
+  text-decoration: underline;
+  color: var(--color-primary);
+}
+
+.hm-cell-wrap {
+  cursor: pointer;
+}
+
+.hm-cell {
+  width: 100%;
+  height: 32px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.hm-cell:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  z-index: 10;
+  position: relative;
+}
+
+.hm-cell.dimmed {
+  opacity: 0.2;
+}
+
+.hm-cell-val {
+  font-size: 0.65rem;
+  color: white;
+  font-weight: 700;
+}

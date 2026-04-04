@@ -1,0 +1,131 @@
+.supplier-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.supplier-card:hover {
+  border-color: var(--color-primary-light);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.sc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sc-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sc-name {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.sc-parent {
+  font-size: 0.8rem;
+  color: var(--color-text-tertiary);
+}
+
+.sc-location {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.sc-country-code {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-primary);
+}
+
+.sc-city {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.sc-risk-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background-color: var(--color-bg);
+  border-radius: 8px;
+}
+
+.sc-risk-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.sc-risk-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.sc-risk-value {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.sc-dimensions {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 12px;
+  gap: 8px;
+}
+
+.sc-dim-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.sc-dim-bar-bg {
+  width: 8px;
+  height: 40px;
+  background-color: var(--color-border);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.sc-dim-bar-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: 4px;
+}
+
+.sc-dim-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-text-tertiary);
+}
+
+.sc-footer {
+  margin-top: auto;
+}

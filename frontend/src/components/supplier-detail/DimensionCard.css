@@ -1,0 +1,86 @@
+.dim-card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.dim-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dim-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dim-card-icon {
+  color: var(--color-text-secondary);
+  display: flex;
+}
+
+.dim-card-title h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.dim-card-score {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.dim-card-factors {
+  flex: 1;
+}
+
+.dim-card-factors h4 {
+  margin: 0 0 4px 0;
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+}
+
+.dim-card-factors ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+.dim-card-factors li {
+  margin-bottom: 4px;
+}
+
+.dim-card-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 8px;
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+}
+
+.dim-card-conf {
+  width: 100px;
+}
+
+.dim-card-trend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dim-card-trend-label {
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+}

@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+  /* Light Theme Variables */
+  --color-bg: #F7F8FC;
+  --color-card: #FFFFFF;
+  --color-text: #0A1628;
+  --color-text-secondary: #4A5568;
+  --color-text-tertiary: #8492A6;
+  --color-border: #E2E8F0;
+  --color-primary: #003DA5;
+  --color-primary-light: #E8EEFB;
+  --color-success: #059669;
+  --color-warning: #D97706;
+  --color-danger: #DC2626;
+  --color-critical: #7C2D12;
+}
+
+[data-theme='dark'] {
+  /* Dark Theme Variables */
+  --color-bg: #0F1729;
+  --color-card: #1A2332;
+  --color-text: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-text-tertiary: #64748B;
+  --color-border: #2D3748;
+  --color-primary: #4A90D9;
+  --color-primary-light: #1E3A5F;
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+  --color-critical: #FB923C;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}

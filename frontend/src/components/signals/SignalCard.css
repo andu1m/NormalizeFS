@@ -1,0 +1,102 @@
+.sig-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.sig-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sig-supplier {
+  font-weight: 600;
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.sig-supplier:hover {
+  text-decoration: underline;
+}
+
+.sig-date {
+  font-size: 0.8rem;
+  color: var(--color-text-tertiary);
+}
+
+.sig-title {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--color-text);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sig-summary {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.sig-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sig-source {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.sig-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.sig-why {
+  font-size: 0.9rem;
+}
+
+.sig-why summary {
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 8px 0;
+  outline: none;
+  user-select: none;
+}
+
+.sig-why-content {
+  padding: 12px;
+  background-color: var(--color-bg);
+  border-radius: 8px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  border-left: 3px solid var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sig-relevance-bar {
+  max-width: 300px;
+}

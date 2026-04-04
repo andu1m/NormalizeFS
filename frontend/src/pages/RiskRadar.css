@@ -1,0 +1,47 @@
+.risk-radar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-bottom: 40px;
+}
+
+.rr-header {
+  margin-bottom: -16px;
+}
+
+.rr-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.rr-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rr-heatmap-wrapper {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.rr-dimensions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .rr-dimensions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .rr-dimensions-grid {
+    grid-template-columns: 1fr;
+  }
+}

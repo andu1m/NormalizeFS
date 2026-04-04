@@ -1,0 +1,75 @@
+.supplier-header-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  padding: 8px 0;
+  width: fit-content;
+}
+
+.back-btn:hover {
+  color: var(--color-primary);
+}
+
+.sh-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-color: var(--color-card);
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+}
+
+.sh-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sh-name {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.sh-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.sh-stats {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.sh-badge-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.sh-label {
+  font-size: 0.8rem;
+  color: var(--color-text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.sh-confidence {
+  width: 160px;
+}
