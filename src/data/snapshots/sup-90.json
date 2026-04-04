@@ -1,21 +1,21 @@
 {
-  "overall": 0.427,
+  "overall": 0.446,
   "overallLabel": "medium",
   "financial": {
     "score": 0.23,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 4.44",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.37,
-    "confidence": 0.8,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article suggests that the supplier is the sole tenderer for a major contract with Enemalta, which could indicate a "
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

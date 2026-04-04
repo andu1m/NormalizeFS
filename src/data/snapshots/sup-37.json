@@ -1,5 +1,5 @@
 {
-  "overall": 0.44,
+  "overall": 0.495,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -11,31 +11,27 @@
     ]
   },
   "operational": {
-    "score": 0.458,
-    "confidence": 0.85,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This supplier was involved in a major operational failure that resulted in a $517 million settlement, indicating signifi",
-      "This article discusses general trends in technology innovation and does not contain any specific information about the s",
-      "This article indicates that the supplier has secured a contract to provide security services for parks and facilities in"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.53,
-    "confidence": 0.912,
+    "score": 0.61,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This signals potential sexual harassment issues at the supplier, which could damage the company's reputation and lead to",
-      "This incident could damage the reputation of the security services provider Securitas, which may impact their ability to",
-      "This case indicates potential issues with Securitas' employment practices and could damage the company's reputation, whi"
+      "Reputational concerns raised \u2014 review supplier relationship policies. For a security services provider, this indicates o"
     ]
   },
   "compliance": {
-    "score": 0.37,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This class action settlement indicates potential compliance issues with Securitas Security Services USA, which could imp"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

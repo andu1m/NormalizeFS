@@ -1,24 +1,21 @@
 {
-  "overall": 0.359,
-  "overallLabel": "low",
+  "overall": 0.44,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.252,
+    "score": 0.198,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96",
-      "The earnings call transcript indicates potential financial performance issues for Infosys, a major IT services supplier,",
-      "This acquisition signals Infosys' strategic expansion into the healthcare IT services market, which could impact the sup",
-      "Infosys is a major IT services supplier, and their financial performance and guidance could impact the stability and rel"
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.22,
-    "confidence": 0.75,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "The article suggests that Infosys' use of AI has helped maintain its revenue, which may be of interest to a supply chain",
-      "The article announces the Q4 2026 earnings release dates for major Indian IT services firms, which is not a significant "
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -30,11 +27,11 @@
     ]
   },
   "compliance": {
-    "score": 0.17,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This filing of an initial insider report by a new director at Infosys indicates compliance with regulatory requirements,"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

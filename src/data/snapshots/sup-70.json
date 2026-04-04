@@ -1,25 +1,21 @@
 {
-  "overall": 0.426,
+  "overall": 0.44,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.252,
+    "score": 0.198,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96",
-      "Infosys is a major IT services provider, and its financial performance could impact the availability and quality of serv",
-      "This acquisition signals Infosys' strategic expansion into the healthcare IT services market, which could impact the sup",
-      "Infosys is a major IT services provider, and its financial performance and guidance could impact the supply chain manage"
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.337,
-    "confidence": 0.833,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "The article suggests that Infosys' use of AI technology is helping to maintain its revenue, which could be a positive si",
-      "The article announces the upcoming Q4 2026 earnings release dates for major IT services providers, which is not a signif",
-      "A new director filing an initial insider report may indicate changes in the company's leadership or operations, which co"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

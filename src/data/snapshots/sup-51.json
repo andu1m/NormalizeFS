@@ -1,6 +1,6 @@
 {
-  "overall": 0.382,
-  "overallLabel": "low",
+  "overall": 0.464,
+  "overallLabel": "medium",
   "financial": {
     "score": 0.32,
     "confidence": 0.85,
@@ -11,11 +11,11 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.8,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article discusses the recruiting challenges faced by factories and hospitality businesses in the Friuli-Venezia Giu"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

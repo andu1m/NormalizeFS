@@ -1,22 +1,21 @@
 {
-  "overall": 0.277,
-  "overallLabel": "low",
+  "overall": 0.42,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.23,
+    "score": 0.098,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 4.59",
-      "No public financial filings available for this private company."
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.22,
-    "confidence": 0.85,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article discusses technical details about PacBio HiFi sequencing, which is not directly relevant to a supply chain ",
-      "This article discusses a technical advancement in detecting genetic variants, which is not directly relevant to a supply"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -28,11 +27,11 @@
     ]
   },
   "compliance": {
-    "score": 0.17,
-    "confidence": 0.8,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article indicates that Agilent, a supplier of lab and scientific equipment, has successfully defended a patent rela"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

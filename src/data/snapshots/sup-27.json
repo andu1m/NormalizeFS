@@ -1,5 +1,5 @@
 {
-  "overall": 0.446,
+  "overall": 0.457,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -11,13 +11,11 @@
     ]
   },
   "operational": {
-    "score": 0.41,
-    "confidence": 0.82,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This acquisition could impact the supplier's operational capacity, service quality, and pricing, which are important con",
-      "This article discusses the training of explosive detection dogs for the aviation industry, which is not directly relevan",
-      "This article indicates that Marks & Spencer has awarded a contract to a security services provider, which is a routine o"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -37,11 +35,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.17,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

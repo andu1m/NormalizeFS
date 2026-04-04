@@ -1,5 +1,5 @@
 {
-  "overall": 0.434,
+  "overall": 0.467,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,11 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.4,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article does not contain any meaningful information about the supplier's operational, financial, or reputational ri"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -34,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.17,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

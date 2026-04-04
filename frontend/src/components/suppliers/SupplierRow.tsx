@@ -25,7 +25,12 @@ export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier }) => {
       onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
     >
       <td style={{ padding: '16px', fontWeight: 600, color: 'var(--color-text)' }}>
-        {supplier.name}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          {supplier.name}
+          {supplier.id.startsWith('watched-') && (
+            <span style={{ fontSize: '0.7rem', fontWeight: 600, padding: '2px 7px', borderRadius: '99px', backgroundColor: 'rgba(99,102,241,0.12)', color: 'var(--color-primary, #6366f1)', whiteSpace: 'nowrap' }}>Watched</span>
+          )}
+        </div>
         <div style={{ fontSize: '0.75rem', fontWeight: 400, color: 'var(--color-text-tertiary)' }}>{supplier.parentName}</div>
         {supplier.category && <div style={{ fontSize: '0.70rem', fontWeight: 400, color: 'var(--color-text-secondary)', marginTop: '2px' }}>{supplier.category}</div>}
       </td>

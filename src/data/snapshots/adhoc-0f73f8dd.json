@@ -1,0 +1,53 @@
+{
+  "overall": 0.56,
+  "overallLabel": "medium",
+  "financial": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No public financial filings available for this private company."
+    ]
+  },
+  "operational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.8,
+    "confidence": 0.95,
+    "trend": "stable",
+    "topFactors": [
+      "OpenSanctions match: \u041d\u0435\u043a\u043e\u043c\u0435\u0440\u0446\u0456\u0439\u043d\u0430 \u043e\u0440\u0433\u0430\u043d\u0456\u0437\u0430\u0446\u0456\u044f \u0424\u043e\u043d\u0434 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u0438 \"\u0414\u0438\u0442\u044f\u0447\u043e\u0457 \u0440\u0435\u0441\u043f\u0443\u0431\u043b\u0456\u043a\u0438 ",
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.5,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "No geopolitical risks detected in recent news coverage."
+    ]
+  },
+  "cyber": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No cyber incidents detected in recent news coverage."
+    ]
+  }
+}

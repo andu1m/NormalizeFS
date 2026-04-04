@@ -1,0 +1,53 @@
+{
+  "overall": 0.462,
+  "overallLabel": "medium",
+  "financial": {
+    "score": 0.348,
+    "confidence": 0.85,
+    "trend": "stable",
+    "topFactors": [
+      "Altman Z-Score: 1.81",
+      "Minor financial activity noted \u2014 no immediate action required."
+    ]
+  },
+  "operational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.5,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "No geopolitical risks detected in recent news coverage."
+    ]
+  },
+  "cyber": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No cyber incidents detected in recent news coverage."
+    ]
+  }
+}

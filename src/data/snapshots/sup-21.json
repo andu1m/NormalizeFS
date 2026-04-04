@@ -1,5 +1,5 @@
 {
-  "overall": 0.487,
+  "overall": 0.532,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,31 +10,27 @@
     ]
   },
   "operational": {
-    "score": 0.487,
-    "confidence": 0.817,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article indicates a regulatory change in France's meal voucher system, which could impact the operations and compli",
-      "This acquisition could impact the supplier's ability to deliver employee benefits services to the company, potentially d",
-      "This certification indicates that Edenred France has a strong employee value proposition and is able to attract and reta"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.22,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article highlights Edenred's charitable donations, which could be seen as a positive reputational signal for the co",
-      "This article indicates that the supplier has made record donations to a charitable organization, which could be seen as "
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
     "score": 0.66,
-    "confidence": 0.95,
-    "trend": "worsening",
+    "confidence": 0.5,
+    "trend": "stable",
     "topFactors": [
-      "This indicates that the supplier's industry has been fined for anticompetitive practices, which could pose compliance ri",
-      "This fine for anticompetitive practices by the major meal voucher issuers in France could impact the reliability and cos"
+      "Regulatory attention on this supplier \u2014 review contractual indemnification clauses."
     ]
   },
   "geopolitical": {

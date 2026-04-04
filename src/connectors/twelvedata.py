@@ -1,5 +1,25 @@
 import yfinance as yf
 
+
+def resolve_ticker(company_name: str) -> str | None:
+    """
+    Attempt to resolve a company name to a stock ticker via yfinance search.
+    Returns the best-match ticker symbol, or None if not found.
+    """
+    try:
+        results = yf.Search(company_name, max_results=5).quotes
+        if not results:
+            return None
+        # Prefer equity results with a shortName close to the query
+        for r in results:
+            if r.get("quoteType") in ("EQUITY", "ETF"):
+                return r.get("symbol")
+        return results[0].get("symbol")
+    except Exception as e:
+        print(f"[yfinance] Ticker resolution failed for '{company_name}': {e}")
+        return None
+
+
 class TwelveDataConnector:
     def __init__(self, api_key: str = None):
         self.api_key = api_key

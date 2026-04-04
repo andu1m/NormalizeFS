@@ -1,41 +1,37 @@
 {
-  "overall": 0.343,
-  "overallLabel": "low",
+  "overall": 0.457,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.098,
+    "score": 0.23,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 10.95",
-      "This article suggests there may be ongoing legal and financial risks related to Spotify's royalty payments, which could "
+      "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.32,
-    "confidence": 0.85,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "If Spotify is allowing bots to artificially inflate streams for certain artists, it could lead to unfair royalty payouts",
-      "The opening of a new regional sales office by Spotify in Birmingham indicates potential expansion and growth, which coul"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.32,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.66,
+    "confidence": 0.5,
+    "trend": "stable",
     "topFactors": [
-      "This class action lawsuit alleges that Spotify's automatic renewal policy is deceptive, which could damage the company's",
-      "This copyright dispute between Eminem's publisher and Spotify, while resolved, could indicate potential legal and reputa"
+      "Reputational concerns raised \u2014 review supplier relationship policies."
     ]
   },
   "compliance": {
-    "score": 0.53,
-    "confidence": 0.887,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This lawsuit poses a significant compliance risk for Spotify, as it alleges the company failed to properly compensate so",
-      "This signals that Spotify has successfully defended itself against a lawsuit related to royalty payments, indicating pot",
-      "This settlement indicates that Spotify has faced legal issues related to copyright infringement, which could pose compli"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

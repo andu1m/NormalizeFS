@@ -1,0 +1,55 @@
+{
+  "overall": 0.561,
+  "overallLabel": "medium",
+  "financial": {
+    "score": 0.478,
+    "confidence": 0.85,
+    "trend": "stable",
+    "topFactors": [
+      "Altman Z-Score: 1.22",
+      "Minor financial activity noted \u2014 no immediate action required."
+    ]
+  },
+  "operational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 1.0,
+    "confidence": 0.95,
+    "trend": "stable",
+    "topFactors": [
+      "OpenSanctions match: Huangmei Xiaochi Yinfeng Cotton",
+      "OpenSanctions match: Corps provincial \"Karbala\" relevant du Corps des gardiens de",
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.5,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "No geopolitical risks detected in recent news coverage."
+    ]
+  },
+  "cyber": {
+    "score": 0.17,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Minor cyber activity noted \u2014 maintain standard security protocols."
+    ]
+  }
+}

@@ -13,7 +13,7 @@ from pathlib import Path
 from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
-from src.connectors.twelvedata import TwelveDataConnector
+from src.connectors.twelvedata import TwelveDataConnector, resolve_ticker
 from src.connectors.cityfalcon import fetch_stories
 from src.data.supplier_categories import get_category, get_category_risk_keywords
 from src.intelligence.signal_classifier import classify
@@ -270,44 +270,61 @@ def run_single_supplier(
     twelvedata_api_key: str | None = None,
 ) -> SupplierReport:
     """Run the pipeline for a single supplier (useful for on-demand refresh)."""
-    gnews = GNewsConnector(gnews_api_key) if gnews_api_key else None
-    td = TwelveDataConnector(twelvedata_api_key) if twelvedata_api_key else None
+    gnews = GNewsConnector(gnews_api_key)
+    td = TwelveDataConnector(twelvedata_api_key)
 
     category = get_category(parent_name or supplier_name)
 
     signals: list[Signal] = []
-    if gnews:
-        try:
-            query = f'"{supplier_name}"'
-            articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
-            for article in articles:
-                signal = classify(article, supplier_id, category)
-                if signal is None or signal.relevanceScore < 0.6:
-                    llm_sig = llm_classify(article, supplier_id, category)
-                    if llm_sig:
-                        signals.append(llm_sig)
-                        continue
-                if signal:
-                    signals.append(signal)
-                    signals.append(signal)
-        except Exception as e:
-            print(f"[GNews] Error: {e}")
+    try:
+        query = f'"{supplier_name}"'
+        articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
+        for article in articles:
+            signal = classify(article, supplier_id, category)
+            if signal is None or signal.relevanceScore < 0.6:
+                llm_sig = llm_classify(article, supplier_id, category)
+                if llm_sig:
+                    signals.append(llm_sig)
+                    continue
+            if signal:
+                signals.append(signal)
+    except Exception as e:
+        print(f"[GNews] Error: {e}")
 
     sanctions_hits = check_sanctions(supplier_name)
 
     altman_z = None
-    ticker = _TICKER_MAP.get(supplier_name) or _TICKER_MAP.get(parent_name)
-    if td and ticker:
-        try:
-            quote = td.get_quote(ticker)
+    ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get(parent_name.upper())
+    if td:
+        if not ticker:
+            ticker = resolve_ticker(supplier_name)
+        if ticker:
             try:
-                price = float(quote.get("price", 0))
-                change = float(quote.get("change", 0))
-                altman_z = 2.0 + (change / 10.0)
-            except (ValueError, TypeError):
+                financials = td.get_financials(ticker)
+                try:
+                    ca = float(financials.get("current_assets", 0))
+                    ta = float(financials.get("total_assets", 0))
+                    cl = float(financials.get("current_liabilities", 0))
+                    tl = float(financials.get("total_liabilities", 0))
+                    re = float(financials.get("retained_earnings", 0))
+                    ebit = float(financials.get("ebit", 0))
+                    sc_mc = float(financials.get("market_cap", 0))
+                    tr = float(financials.get("total_revenue", 0))
+
+                    if ta > 0 and tl > 0:
+                        x1 = (ca - cl) / ta
+                        x2 = re / ta
+                        x3 = ebit / ta
+                        x4 = sc_mc / tl
+                        x5 = tr / ta
+                        altman_z = 1.2 * x1 + 1.4 * x2 + 3.3 * x3 + 0.6 * x4 + 1.0 * x5
+                    else:
+                        altman_z = 1.81
+                except (ValueError, TypeError):
+                    altman_z = 1.81
+            except Exception as e:
+                print(f"[yfinance] Error for {ticker}: {e}")
                 altman_z = 1.81
-        except Exception:
-            altman_z = 1.81
 
     prev_profile = load_previous_profile(supplier_id)
     risk_profile = aggregate(signals, sanctions_hits, altman_z, country, prev_profile, category=category)
@@ -317,8 +334,8 @@ def run_single_supplier(
     return SupplierReport(
         id=supplier_id,
         name=supplier_name,
-        pategory=category,
-        carentName=parent_name,
+        parentName=parent_name,
+        category=category,
         country=country,
         countryName=country_name,
         city=city,

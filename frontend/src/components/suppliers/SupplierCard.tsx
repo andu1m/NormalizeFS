@@ -32,7 +32,12 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
     <div className="supplier-card" onClick={() => navigate(`/suppliers/${supplier.id}`)}>
       <div className="sc-header">
         <div className="sc-titles">
-          <h3 className="sc-name">{supplier.name}</h3>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <h3 className="sc-name">{supplier.name}</h3>
+            {supplier.id.startsWith('watched-') && (
+              <span style={{ fontSize: '0.7rem', fontWeight: 600, padding: '2px 7px', borderRadius: '99px', backgroundColor: 'rgba(99,102,241,0.12)', color: 'var(--color-primary, #6366f1)', whiteSpace: 'nowrap' }}>Watched</span>
+            )}
+          </div>
           <span className="sc-parent">Parent: {supplier.parentName}</span>
           {supplier.category && <span className="sc-category" style={{ fontSize: '0.75rem', color: 'var(--color-text-tertiary)', marginTop: '4px', display: 'block' }}>Category: {supplier.category}</span>}
         </div>

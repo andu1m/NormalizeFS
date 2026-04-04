@@ -1,5 +1,5 @@
 {
-  "overall": 0.535,
+  "overall": 0.484,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,13 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.64,
-    "confidence": 0.76,
-    "trend": "worsening",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This acquisition could lead to operational changes or disruptions in the supplier's business, which may impact the relia",
-      "This article simply announces a new product offering from Keyence Corp. of America, which does not indicate any signific",
-      "This article discusses general guidelines for selecting machine vision systems, which is not directly relevant to the su"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -36,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.17,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

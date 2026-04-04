@@ -1,41 +1,37 @@
 {
-  "overall": 0.449,
+  "overall": 0.455,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.42,
-    "confidence": 0.9,
+    "score": 0.17,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This investment signals that the supplier, Ryan, has strong financial backing and growth potential, which could impact t",
-      "This minority investment from a major private equity firm signals potential changes in the supplier's financial structur"
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.22,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This acquisition could strengthen the supplier's capabilities in Texas property tax services, which may be relevant for ",
-      "This acquisition may impact the supplier's focus and ability to serve their existing customers in the professional servi"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.17,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This obituary does not contain any information relevant to the supplier's business operations or financial health, and i"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.75,
+    "score": 0.57,
     "confidence": 0.95,
     "trend": "stable",
     "topFactors": [
       "OpenSanctions match: Asatryan Limited Liability Company",
-      "This article indicates that the supplier may be involved in a legal dispute related to microcaptive insurance reporting ",
-      "This article signals a potential compliance risk for the supplier if they have been using non-compete agreements, which ",
-      "This article discusses a tax consulting firm's ability to challenge a regulation, which is not directly relevant to a su"
+      "Routine regulatory activity \u2014 no action required."
     ]
   },
   "geopolitical": {

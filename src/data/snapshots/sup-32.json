@@ -1,32 +1,29 @@
 {
-  "overall": 0.378,
-  "overallLabel": "low",
+  "overall": 0.453,
+  "overallLabel": "medium",
   "financial": {
     "score": 0.188,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.92",
-      "The IPO launch is a routine financial event that does not indicate any significant risk to the supplier's operations or "
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.37,
-    "confidence": 0.7,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "This article suggests that the supplier may be involved in private military operations, which could pose operational and",
-      "The relocation of Pinkerton's headquarters may impact the continuity and quality of security services provided to custom",
-      "This article discusses general safety considerations for hotels in India, which may be relevant for a supplier providing"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.32,
-    "confidence": 0.65,
-    "trend": "improving",
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
     "topFactors": [
-      "The Pinkertons have a controversial history, and their involvement in security services could pose reputational risks fo",
-      "This article is about a fictional supernatural western TV show, which is not relevant to evaluating the risk profile of "
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {

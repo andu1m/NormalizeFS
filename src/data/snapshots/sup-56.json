@@ -11,10 +11,10 @@
   },
   "operational": {
     "score": 0.17,
-    "confidence": 0.9,
-    "trend": "improving",
+    "confidence": 0.5,
+    "trend": "stable",
     "topFactors": [
-      "This article indicates that the supplier has been recognized by a major customer, Procter & Gamble, which suggests they "
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {

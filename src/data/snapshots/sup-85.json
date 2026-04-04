@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.23,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 4.44",
       "No public financial filings available for this private company."
@@ -12,10 +12,10 @@
   },
   "operational": {
     "score": 0.17,
-    "confidence": 0.8,
-    "trend": "improving",
+    "confidence": 0.5,
+    "trend": "stable",
     "topFactors": [
-      "This article discusses an industry event and does not contain any information about the supplier's operational, financia"
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {

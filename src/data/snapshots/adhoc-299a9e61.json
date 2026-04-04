@@ -1,0 +1,52 @@
+{
+  "overall": 0.371,
+  "overallLabel": "low",
+  "financial": {
+    "score": 0.17,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Minor financial activity noted \u2014 no immediate action required."
+    ]
+  },
+  "operational": {
+    "score": 0.37,
+    "confidence": 0.8,
+    "trend": "stable",
+    "topFactors": [
+      "Mocked LLM insight: Potential operational risk detected in recent news."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.3,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Baseline country risk for : 30%"
+    ]
+  },
+  "cyber": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No cyber incidents detected in recent news coverage."
+    ]
+  }
+}
