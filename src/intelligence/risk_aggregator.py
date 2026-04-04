@@ -137,7 +137,10 @@ def _compute_signal_score(signals: list[Signal]) -> float:
     dominant = max(signals, key=lambda s: _severity_weight(s.severity))
     damping = _SEVERITY_DAMPING.get(dominant.severity, 0.85)
 
-    score = min(1.0, raw * damping + n * 0.05)
+    # Volume bonus weighted by source credibility so that 10 junk articles
+    # (credibility=0.2) contribute only 0.10, not 0.50.
+    avg_credibility = sum(max(s.sourceCredibility, 0.1) for s in signals) / n
+    score = min(1.0, raw * damping + n * 0.05 * avg_credibility)
     return round(score, 4)
 
 
@@ -420,6 +423,11 @@ def aggregate(
         sum(dimensions[dim].confidence * weights.get(dim, 0.0) for dim in dimensions),
         4,
     )
+
+    # Safety floor: a supplier with any dimension in critical/high territory
+    # cannot be labelled as "low" risk overall, regardless of other zeros.
+    if max_dim_score >= 0.70:
+        overall = max(overall, 0.40)
 
     return RiskProfile(
         overall=overall,

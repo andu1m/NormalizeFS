@@ -5,6 +5,7 @@ news articles into structured risk signals when the keyword classifier is uncert
 Requires OPENROUTER_API_KEY in .env. If not set, returns None (no fake data).
 """
 import os
+import json
 import uuid
 import hashlib
 import requests
@@ -150,6 +151,15 @@ def _build_signal(article: dict, supplier_id: str, llm_data: dict) -> Signal:
     elif any(kw in name_lower for kw in ["blog", "medium.com", "substack"]):
         source_type = "blog"
 
+    _VALID_CATEGORIES = {"financial", "operational", "reputational", "compliance", "geopolitical", "cyber"}
+    _CATEGORY_ALIASES = {
+        "legal": "compliance", "regulatory": "compliance", "sanctions": "compliance",
+        "security": "cyber", "technology": "cyber", "it": "cyber",
+        "environmental": "operational", "supply_chain": "operational",
+    }
+    raw_category = llm_data.get("category", "operational")
+    category_val = raw_category if raw_category in _VALID_CATEGORIES else _CATEGORY_ALIASES.get(raw_category, "operational")
+
     return Signal(
         id=f"sig-{uuid.uuid4().hex[:12]}",
         supplierId=supplier_id,
@@ -161,7 +171,7 @@ def _build_signal(article: dict, supplier_id: str, llm_data: dict) -> Signal:
         sourceCredibility=article.get("sourceCredibility", 0.5),
         date=date_str,
         relevanceScore=float(llm_data.get("relevanceScore", 0.5)),
-        category=llm_data.get("category", "operational"),
+        category=category_val,
         severity=llm_data.get("severity", "medium"),
         epistemic=llm_data.get("epistemic", "inference"),
         epistemicConfidence=float(llm_data.get("epistemicConfidence", 0.5)),

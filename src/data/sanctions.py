@@ -51,12 +51,20 @@ def check_sanctions(company_name: str) -> list[dict]:
         name_lower = entry["name"].lower()
         aliases_lower = entry["aliases"].lower()
 
-        # Check both name and aliases for substring match
+        # Forward match: supplier name appears in the sanctions entry name/aliases
         if needle in name_lower or needle in aliases_lower:
             matches.append(entry)
-        # Also check if any word from the sanction entry is in our company name
-        elif len(name_lower) > 5 and name_lower in needle:
-            matches.append(entry)
+        # Reverse match: all *significant* words from the sanctions entry appear
+        # as whole words in the supplier name.  Requires ≥2 significant words so
+        # that short/generic entries like "Bank" never trigger a false positive.
+        else:
+            import re as _re
+            sig_words = [w for w in _re.split(r'\W+', name_lower) if len(w) >= 4]
+            if len(sig_words) >= 2 and all(
+                _re.search(r'\b' + _re.escape(w) + r'\b', needle)
+                for w in sig_words
+            ):
+                matches.append(entry)
 
     return matches[:10]  # Cap at 10 results
 

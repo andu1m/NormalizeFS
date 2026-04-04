@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 import dateutil.parser
 
 from src.data.credibility import get_credibility, get_credibility_category
+from src.data.supplier_categories import get_category_risk_keywords
 
 class GNewsConnector:
     BASE_URL = "https://news.google.com/rss/search"
@@ -77,9 +78,12 @@ class GNewsConnector:
             print(f"[GNews RSS] Error fetching articles for '{supplier_name}': {e}.")
             return []
 
-    def fetch_risk_articles(self, supplier_name: str, max_results: int = 10) -> list[dict]:
+    def fetch_risk_articles(self, supplier_name: str, max_results: int = 10, category: str = "other") -> list[dict]:
         """
-        Fetch articles specifically targeting risk signals (lawsuits, shutdowns, etc.).
+        Fetch articles specifically targeting risk signals using category-specific keywords.
+        E.g. IT suppliers surface breach/CVE/outage; professional services surface fraud/SEC.
         """
-        query = f'"{supplier_name}" AND (lawsuit OR bankruptcy OR shortage OR strike OR breach)'
+        keywords = get_category_risk_keywords(category)
+        keyword_query = " OR ".join(keywords[:8])  # Keep query length sane
+        query = f'"{supplier_name}" AND ({keyword_query})'
         return self.fetch_articles(supplier_name, max_results, query_override=query)
