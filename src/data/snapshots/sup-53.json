@@ -1,5 +1,5 @@
 {
-  "overall": 0.471,
+  "overall": 0.423,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -11,29 +11,28 @@
     ]
   },
   "operational": {
+    "score": 0.37,
+    "confidence": 0.8,
+    "trend": "stable",
+    "topFactors": [
+      "Mocked LLM insight: Potential operational risk detected in recent news."
+    ]
+  },
+  "reputational": {
+    "score": 0.44,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Reputational concerns raised \u2014 review supplier relationship policies.",
+      "Minor reputational mentions \u2014 unlikely to impact business relationship."
+    ]
+  },
+  "compliance": {
     "score": 0.5,
     "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
-    ]
-  },
-  "reputational": {
-    "score": 0.17,
-    "confidence": 0.9,
-    "trend": "stable",
-    "topFactors": [
-      "This award recognition indicates that Adecco USA Inc. and Marsh LLC have a strong risk management team, which is a posit"
-    ]
-  },
-  "compliance": {
-    "score": 0.726,
-    "confidence": 0.811,
-    "trend": "stable",
-    "topFactors": [
-      "This lawsuit alleges non-compliance with labor laws around overtime pay and PPE reimbursement, which could indicate oper",
-      "If the allegations of underpaying workers and not providing proper PPE are true, it could indicate compliance issues and",
-      "The supplier's failure to properly assess the fairness of a PAGA settlement could indicate compliance issues that could "
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

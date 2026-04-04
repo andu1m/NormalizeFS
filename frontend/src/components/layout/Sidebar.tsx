@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { Home, Building, Shield, Zap, GitCompare, MessageSquare, Settings, Moon, Sun } from 'lucide-react';
+import { Home, Building, Search, Shield, Zap, GitCompare, MessageSquare, Settings, Moon, Sun } from 'lucide-react';
 import { useTheme } from '../../theme/ThemeContext';
 import './Sidebar.css';
 
@@ -10,6 +10,7 @@ export const Sidebar: React.FC = () => {
   const navItems = [
     { name: 'Dashboard', path: '/', icon: <Home size={20} /> },
     { name: 'Suppliers', path: '/suppliers', icon: <Building size={20} /> },
+    { name: 'Analyze Company', path: '/analyze', icon: <Search size={20} /> },
     { name: 'Risk Radar', path: '/risk-radar', icon: <Shield size={20} /> },
     { name: 'Signals', path: '/signals', icon: <Zap size={20} /> },
     { name: 'Changes', path: '/changes', icon: <GitCompare size={20} /> },

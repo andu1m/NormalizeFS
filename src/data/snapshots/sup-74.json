@@ -1,24 +1,21 @@
 {
-  "overall": 0.419,
+  "overall": 0.432,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.32,
-    "confidence": 0.625,
+    "score": 0.158,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "This article discusses a stock price target increase for Infosys, which may indicate positive financial performance, but",
-      "This article discusses technology stocks that have reached 52-week lows, which may indicate financial risks for supplier",
+      "Altman Z-Score: 8.96",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.53,
-    "confidence": 0.8,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This acquisition signals that Infosys is expanding its healthcare IT capabilities, which could impact the supply chain i",
-      "This article suggests potential operational risks and leadership challenges at Infosys, a major IT services supplier, wh",
-      "The annual report provides insights into Infosys' financial and operational performance, which is relevant for evaluatin"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -30,11 +27,11 @@
     ]
   },
   "compliance": {
-    "score": 0.17,
-    "confidence": 0.8,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article discusses changes to Australian labor laws that may impact the supplier's compliance obligations, but does "
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

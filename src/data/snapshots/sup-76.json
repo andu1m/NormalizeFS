@@ -1,24 +1,20 @@
 {
-  "overall": 0.442,
+  "overall": 0.438,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.27,
-    "confidence": 0.767,
+    "score": 0.22,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "The supplier's financial performance has improved, indicating a stable financial position, which is important for supply",
-      "The supplier's profitability has increased, which may indicate financial stability and ability to continue providing ser",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.42,
-    "confidence": 0.85,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "The inauguration of an advanced technology center by the supplier Sonata Software in Hyderabad indicates potential opera",
-      "This strategic partnership between Freshworks and Sonata Software could impact the operational capabilities and service ",
-      "This partnership between Denodo and Sonata could help the supplier improve its data management capabilities, which could"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -38,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.38,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Baseline country risk for IN: 38%"
     ]
   },
   "cyber": {

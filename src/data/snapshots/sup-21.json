@@ -1,5 +1,5 @@
 {
-  "overall": 0.481,
+  "overall": 0.532,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,31 +10,27 @@
     ]
   },
   "operational": {
-    "score": 0.453,
-    "confidence": 0.817,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "The acquisition of EnjoyMonCSE by Edenred, a major employee benefits provider, could impact the operational capabilities",
-      "This certification indicates that Edenred France has a strong employee value proposition and is able to attract and reta",
-      "This article indicates that Edenred France, a supplier of employee benefits, has moved into a new building, which may im"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.22,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article highlights Edenred's charitable donations, which could be seen as a positive reputational signal for the co",
-      "This article indicates that the supplier has made record donations to the French Red Cross, which could be seen as a pos"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
     "score": 0.66,
-    "confidence": 0.925,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This supplier may face significant regulatory fines and penalties, which could disrupt their operations and financial st",
-      "This fine for anticompetitive practices by the major meal voucher issuers in France could impact the reliability and cos"
+      "Regulatory attention on this supplier \u2014 review contractual indemnification clauses."
     ]
   },
   "geopolitical": {

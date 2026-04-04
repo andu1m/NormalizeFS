@@ -1,5 +1,5 @@
 {
-  "overall": 0.499,
+  "overall": 0.5,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -27,21 +27,19 @@
     ]
   },
   "compliance": {
-    "score": 0.64,
-    "confidence": 0.925,
-    "trend": "stable",
-    "topFactors": [
-      "This supplier has been fined for failing to pay workers the legally required minimum wage, indicating a compliance risk ",
-      "This supplier has been fined a significant amount for non-compliance with minimum wage laws, indicating potential issues",
-      "This indicates that the supplier may have compliance issues with labor laws, which could pose a risk to the supply chain"
-    ]
-  },
-  "geopolitical": {
-    "score": 0.5,
+    "score": 0.71,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Regulatory attention on this supplier \u2014 review contractual indemnification clauses."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.17,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

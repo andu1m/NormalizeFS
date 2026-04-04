@@ -1,39 +1,36 @@
 {
-  "overall": 0.314,
-  "overallLabel": "low",
+  "overall": 0.428,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.32,
-    "confidence": 0.625,
+    "score": 0.478,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "This article provides analyst opinions and price targets for HLV Limited, which is not a critical supplier and does not ",
-      "This article expresses an opinion that the supplier's stock price may have risen too quickly, which could indicate finan",
-      "The article suggests that the supplier's use of debt is reasonable, which indicates a low financial risk that may not si"
+      "Altman Z-Score: 1.27",
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.8,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This indicates a potential disruption in the supplier's operations due to a legal dispute over their use of airport land"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.17,
-    "confidence": 0.6,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "The dispute between ITC and Hotel Leela may indicate potential reputational risks and operational disruptions for the su"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.37,
-    "confidence": 0.775,
+    "score": 0.17,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This legal dispute indicates potential compliance issues that could disrupt the supplier's operations and ability to ful",
-      "The re-appointment of an independent director through a postal ballot suggests the company is following proper corporate",
       "Routine regulatory activity \u2014 no action required."
     ]
   },

@@ -1,23 +1,21 @@
 {
-  "overall": 0.466,
-  "overallLabel": "medium",
+  "overall": 0.332,
+  "overallLabel": "low",
   "financial": {
-    "score": 0.47,
-    "confidence": 0.9,
+    "score": 0.32,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "The successful $500 million fundraising by EcoVadis indicates strong financial health and growth potential, which could ",
-      "This investment signals that EcoVadis, a key supplier of sustainability ratings, has secured significant funding, which ",
-      "This significant investment in EcoVadis, a leading ESG ratings provider, signals growing importance of ESG consideration"
+      "Moderate financial concerns \u2014 monitor closely for escalation.",
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.22,
-    "confidence": 0.8,
+    "score": 0.17,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article discusses SAP's new data-driven insights for manufacturing, which is not directly relevant to the supplier'",
-      "This article discusses the use of digital audits as a management tool, which is not a direct risk signal for the supplie"
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {
@@ -29,11 +27,11 @@
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.17,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "Routine regulatory activity \u2014 no action required."
     ]
   },
   "geopolitical": {

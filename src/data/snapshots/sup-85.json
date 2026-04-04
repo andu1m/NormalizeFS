@@ -12,10 +12,10 @@
   },
   "operational": {
     "score": 0.17,
-    "confidence": 0.8,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article discusses an industry event and does not contain any information about risks related to the supplier."
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {

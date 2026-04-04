@@ -1,6 +1,6 @@
 {
-  "overall": 0.366,
-  "overallLabel": "low",
+  "overall": 0.432,
+  "overallLabel": "medium",
   "financial": {
     "score": 0.23,
     "confidence": 0.85,
@@ -11,11 +11,11 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.8,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article indicates that the supplier is involved in the mining industry, which may raise operational risks related t"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

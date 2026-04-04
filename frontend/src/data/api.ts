@@ -86,3 +86,44 @@ export function invalidateCache(): void {
   _suppliersCache = null;
   _cacheTimestamp = 0;
 }
+
+/**
+ * Run the full pipeline on an arbitrary company by name.
+ * Returns a SupplierReport without persisting anything.
+ */
+export async function analyzeCompany(name: string, country?: string): Promise<Supplier> {
+  const res = await fetch(`${API_BASE}/api/analyze`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name, country: country ?? '' }),
+  });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.detail ?? `Analysis failed: ${res.status}`);
+  }
+  return res.json();
+}
+
+/**
+ * Persist a company to the watchlist and run the pipeline for it.
+ * Invalidates the suppliers cache so the new entry appears on next fetch.
+ */
+export async function addToWatchlist(
+  name: string,
+  country: string = '',
+  countryName: string = ''
+): Promise<Supplier> {
+  const res = await fetch(`${API_BASE}/api/watchlist`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name, country, country_name: countryName }),
+  });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.detail ?? `Watchlist add failed: ${res.status}`);
+  }
+  const supplier: Supplier = await res.json();
+  // Invalidate cache so the new watchlist entry appears in /suppliers
+  invalidateCache();
+  return supplier;
+}

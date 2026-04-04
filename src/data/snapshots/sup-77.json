@@ -1,14 +1,12 @@
 {
-  "overall": 0.572,
-  "overallLabel": "medium",
+  "overall": 0.734,
+  "overallLabel": "high",
   "financial": {
-    "score": 0.7,
-    "confidence": 0.9,
+    "score": 0.95,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article indicates potential financial irregularities and fraud allegations against the supplier's leadership, which",
-      "This indicates that the supplier's bank accounts have been tagged as fraudulent by multiple banks, which could severely ",
-      "This indicates that the supplier has been formally classified as committing fraud by a major bank, which poses a signifi"
+      "Severe financial distress detected \u2014 evaluate alternative suppliers immediately. For a professional services firm, this "
     ]
   },
   "operational": {
@@ -20,29 +18,27 @@
     ]
   },
   "reputational": {
-    "score": 0.37,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This news article indicates that the supplier's founder, Anil Ambani, has been granted interim relief by the Bombay High"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.714,
-    "confidence": 0.85,
-    "trend": "stable",
-    "topFactors": [
-      "This indicates potential compliance issues with the supplier's financial reporting and accounting practices, which could",
-      "This indicates that the supplier's owner, Anil Ambani, is facing legal issues related to fraud allegations, which could ",
-      "This article indicates that the supplier's owner, Anil Ambani, has been accused of fraudulent accounts, which could pose"
-    ]
-  },
-  "geopolitical": {
-    "score": 0.5,
+    "score": 1.0,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Compliance violation could result in legal exposure for your organization. For a professional services firm, this indica"
+    ]
+  },
+  "geopolitical": {
+    "score": 0.38,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Baseline country risk for IN: 38%"
     ]
   },
   "cyber": {

@@ -1,5 +1,5 @@
 {
-  "overall": 0.451,
+  "overall": 0.5,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,11 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.4,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article discusses general industry trends in the web analytics market, which is not directly relevant to the suppli"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

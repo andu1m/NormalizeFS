@@ -1,5 +1,5 @@
 {
-  "overall": 0.444,
+  "overall": 0.434,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,12 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.22,
-    "confidence": 0.7,
+    "score": 0.17,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article does not contain any meaningful information about risks related to the supplier's operations, finances, rep",
-      "This article discusses a general concept for modularizing engineering in large-scale process industry plants, which may "
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {

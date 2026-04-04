@@ -11,6 +11,7 @@ import { RiskRadar } from './pages/RiskRadar';
 import { Signals } from './pages/Signals';
 import { Changes } from './pages/Changes';
 import { Assistant } from './pages/Assistant';
+import { Analyze } from './pages/Analyze';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
             <Route path="/signals" element={<Signals />} />
             <Route path="/changes" element={<Changes />} />
             <Route path="/assistant" element={<Assistant />} />
+            <Route path="/analyze" element={<Analyze />} />
           </Routes>
         </Layout>
       </Router>

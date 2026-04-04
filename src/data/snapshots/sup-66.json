@@ -1,5 +1,5 @@
 {
-  "overall": 0.352,
+  "overall": 0.385,
   "overallLabel": "low",
   "financial": {
     "score": 0.17,
@@ -10,19 +10,19 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.3,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article discusses general market trends in video streaming software, which is not directly relevant to the supplier"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
     "score": 0.17,
-    "confidence": 0.6,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article is a list of influential people in Silicon Valley and does not contain any information relevant to the supp"
+      "Minor reputational mentions \u2014 unlikely to impact business relationship."
     ]
   },
   "compliance": {
@@ -34,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.17,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

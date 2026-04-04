@@ -1,42 +1,37 @@
 {
-  "overall": 0.398,
+  "overall": 0.376,
   "overallLabel": "low",
   "financial": {
-    "score": 0.248,
+    "score": 0.228,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.76",
-      "The positive revenue momentum signals financial stability and growth potential for this key staffing supplier, which is ",
-      "The revenue increase indicates the supplier's financial health is stable, which is important for maintaining a reliable "
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.42,
-    "confidence": 0.875,
+    "score": 0.22,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This acquisition could impact the supplier's ability to meet staffing needs for your organization, as it may lead to cha",
-      "This acquisition could impact Adecco's ability to provide consistent staffing services to your organization, as it may r",
-      "This article indicates a partnership between RC Lens and Adecco, a staffing and HR services provider, which may impact t"
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {
-    "score": 0.22,
-    "confidence": 0.85,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article highlights a long-standing partnership between Adecco and Roland-Garros, which may be seen as a positive re",
-      "This article does not contain any information about risks or issues with the supplier. It appears to be a biographical p"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.54,
-    "confidence": 0.925,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "A major data breach at Adecco France could expose sensitive employee and customer information, leading to regulatory fin",
-      "If the ban on temporary work in Tunisia is implemented, it could disrupt the operations of major staffing providers like"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

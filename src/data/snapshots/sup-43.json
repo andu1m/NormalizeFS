@@ -1,5 +1,5 @@
 {
-  "overall": 0.434,
+  "overall": 0.5,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,11 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.4,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article discusses the overall cartoning machines market, which is not directly relevant to the specific supplier's "
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

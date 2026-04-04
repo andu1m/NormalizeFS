@@ -1,24 +1,21 @@
 {
-  "overall": 0.403,
-  "overallLabel": "medium",
+  "overall": 0.378,
+  "overallLabel": "low",
   "financial": {
-    "score": 0.118,
+    "score": 0.098,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 7.81",
-      "This article suggests Microsoft is planning a significant investment in Japan's AI industry, which could impact the supp",
-      "This article is about the stock price and forecast for Microsoft (MSFT), which is not relevant to evaluating the risk of"
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.47,
-    "confidence": 0.714,
+    "score": 0.22,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This news article suggests a potential operational risk for Sakura Internet due to its partnership with Microsoft and So",
-      "This article suggests that Microsoft's Copilot AI product development was influenced by analyst input, which could indic",
-      "This investment by Microsoft in Japan's AI data centers may indicate increased competition and market opportunities for "
+      "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {
@@ -38,11 +35,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.17,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This investment by Microsoft in Japan indicates a strengthening of their strategic partnership, which could impact the a"
+      "No geopolitical risks detected in recent news coverage."
     ]
   },
   "cyber": {

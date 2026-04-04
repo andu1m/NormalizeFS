@@ -1,0 +1,289 @@
+﻿UU .env.example
+UU CLAUDE.md
+M  "Supplier Dataset/CountrySourcePack_AR.md"
+M  "Supplier Dataset/CountrySourcePack_AT.md"
+M  "Supplier Dataset/CountrySourcePack_BE.md"
+M  "Supplier Dataset/CountrySourcePack_BR.md"
+M  "Supplier Dataset/CountrySourcePack_CA.md"
+M  "Supplier Dataset/CountrySourcePack_CH.md"
+M  "Supplier Dataset/CountrySourcePack_CL.md"
+M  "Supplier Dataset/CountrySourcePack_CN.md"
+M  "Supplier Dataset/CountrySourcePack_CO.md"
+M  "Supplier Dataset/CountrySourcePack_CZ.md"
+M  "Supplier Dataset/CountrySourcePack_DE.md"
+M  "Supplier Dataset/CountrySourcePack_EG.md"
+M  "Supplier Dataset/CountrySourcePack_ES.md"
+M  "Supplier Dataset/CountrySourcePack_FR.md"
+M  "Supplier Dataset/CountrySourcePack_GR.md"
+M  "Supplier Dataset/CountrySourcePack_HU.md"
+M  "Supplier Dataset/CountrySourcePack_IN.md"
+M  "Supplier Dataset/CountrySourcePack_IT.md"
+M  "Supplier Dataset/CountrySourcePack_Index.yaml"
+M  "Supplier Dataset/CountrySourcePack_MX.md"
+M  "Supplier Dataset/CountrySourcePack_PA.md"
+M  "Supplier Dataset/CountrySourcePack_PH.md"
+M  "Supplier Dataset/CountrySourcePack_PL.md"
+M  "Supplier Dataset/CountrySourcePack_RO.md"
+M  "Supplier Dataset/CountrySourcePack_SA.md"
+M  "Supplier Dataset/CountrySourcePack_SG.md"
+M  "Supplier Dataset/CountrySourcePack_UK.md"
+M  "Supplier Dataset/CountrySourcePack_US.md"
+M  "Supplier Dataset/Hackathon Challange Brief.md"
+M  "Supplier Dataset/Procurement Business Context.md"
+M  "Supplier Dataset/cred1_current.csv"
+M  "Supplier Dataset/targets.simple.csv"
+M  "docs/Analiza Predictiv\304\203 a Riscurilor \303\256n Lan\310\233u.md"
+M  docs/SYSTEM_ARCHITECTURE.md
+M  docs/plans/2026-04-04-react-dashboard.md
+M  docs/plans/2026-04-04-streamlit-frontend.md
+M  docs/plans/2026-04-04-supplier-risk-platform.md
+M  docs/plans/Technical_Implementation_Plan.md
+M  docs/plans/ThisIsForTheML.md
+M  docs/plans/ml_schema.md
+M  docs/plans/pipeline1_implementation.md
+M  frontend/.gitignore
+M  frontend/README.md
+UU frontend/package-lock.json
+M  frontend/package.json
+M  frontend/public/index.html
+M  frontend/public/manifest.json
+M  frontend/public/robots.txt
+M  frontend/src/App.css
+M  frontend/src/App.test.tsx
+M  frontend/src/App.tsx
+M  frontend/src/components/changes/ChangeCard.css
+UU frontend/src/components/changes/ChangeCard.tsx
+M  frontend/src/components/changes/ChangeTimeline.css
+M  frontend/src/components/changes/ChangeTimeline.tsx
+M  frontend/src/components/common/Badge.css
+M  frontend/src/components/common/Badge.tsx
+M  frontend/src/components/common/ConfidenceBar.tsx
+M  frontend/src/components/common/EmptyState.tsx
+M  frontend/src/components/common/FilterChips.tsx
+M  frontend/src/components/common/RiskGauge.tsx
+M  frontend/src/components/common/Sparkline.tsx
+M  frontend/src/components/common/Tooltip.css
+M  frontend/src/components/common/Tooltip.tsx
+M  frontend/src/components/common/TrendArrow.tsx
+M  frontend/src/components/dashboard/AlertFeed.css
+M  frontend/src/components/dashboard/AlertFeed.tsx
+M  frontend/src/components/dashboard/KpiCard.css
+M  frontend/src/components/dashboard/KpiCard.tsx
+M  frontend/src/components/dashboard/RiskDistributionChart.tsx
+M  frontend/src/components/dashboard/SupplierMiniCard.css
+M  frontend/src/components/dashboard/SupplierMiniCard.tsx
+M  frontend/src/components/layout/Layout.css
+M  frontend/src/components/layout/Layout.tsx
+M  frontend/src/components/layout/Sidebar.css
+M  frontend/src/components/layout/Sidebar.tsx
+M  frontend/src/components/layout/TopBar.css
+M  frontend/src/components/layout/TopBar.tsx
+M  frontend/src/components/risk/DimensionOverview.css
+M  frontend/src/components/risk/DimensionOverview.tsx
+M  frontend/src/components/risk/RiskHeatmap.css
+M  frontend/src/components/risk/RiskHeatmap.tsx
+M  frontend/src/components/signals/SignalCard.css
+UU frontend/src/components/signals/SignalCard.tsx
+M  frontend/src/components/signals/SignalFilters.css
+M  frontend/src/components/signals/SignalFilters.tsx
+M  frontend/src/components/supplier-detail/ChangeLog.css
+M  frontend/src/components/supplier-detail/ChangeLog.tsx
+M  frontend/src/components/supplier-detail/DimensionCard.css
+M  frontend/src/components/supplier-detail/DimensionCard.tsx
+M  frontend/src/components/supplier-detail/RiskRadarChart.tsx
+M  frontend/src/components/supplier-detail/SignalTimeline.css
+M  frontend/src/components/supplier-detail/SignalTimeline.tsx
+M  frontend/src/components/supplier-detail/SupplierHeader.css
+M  frontend/src/components/supplier-detail/SupplierHeader.tsx
+M  frontend/src/components/suppliers/FilterBar.css
+M  frontend/src/components/suppliers/FilterBar.tsx
+M  frontend/src/components/suppliers/SupplierCard.css
+M  frontend/src/components/suppliers/SupplierCard.tsx
+M  frontend/src/components/suppliers/SupplierRow.tsx
+M  frontend/src/data/api.ts
+DU frontend/src/data/changes.ts
+DU frontend/src/data/risks.ts
+DU frontend/src/data/signals.ts
+DU frontend/src/data/suppliers.ts
+M  frontend/src/index.css
+M  frontend/src/index.tsx
+A  frontend/src/pages/Analyze.css
+A  frontend/src/pages/Analyze.tsx
+M  frontend/src/pages/Assistant.css
+M  frontend/src/pages/Assistant.tsx
+M  frontend/src/pages/Changes.css
+UU frontend/src/pages/Changes.tsx
+M  frontend/src/pages/Dashboard.css
+M  frontend/src/pages/Dashboard.tsx
+M  frontend/src/pages/RiskRadar.css
+UU frontend/src/pages/RiskRadar.tsx
+UU frontend/src/pages/Signals.tsx
+M  frontend/src/pages/SupplierDetail.css
+M  frontend/src/pages/SupplierDetail.tsx
+UU frontend/src/pages/Suppliers.tsx
+M  frontend/src/react-app-env.d.ts
+M  frontend/src/reportWebVitals.ts
+M  frontend/src/setupTests.ts
+M  frontend/src/theme/ThemeContext.tsx
+M  frontend/src/theme/colors.ts
+UU frontend/src/types/index.ts
+M  frontend/tsconfig.json
+UU requirements.txt
+M  src/__pycache__/__init__.cpython-313.pyc
+M  src/__pycache__/api.cpython-313.pyc
+M  src/__pycache__/pipeline.cpython-313.pyc
+UU src/api.py
+M  src/connectors/__pycache__/__init__.cpython-313.pyc
+D  src/connectors/__pycache__/anaf.cpython-313.pyc
+M  src/connectors/__pycache__/cityfalcon.cpython-313.pyc
+M  src/connectors/__pycache__/gnews.cpython-313.pyc
+M  src/connectors/__pycache__/twelvedata.cpython-313.pyc
+DU src/connectors/anaf.py
+DU src/connectors/cityfalcon.py
+M  src/connectors/gnews.py
+M  src/connectors/twelvedata.py
+A  src/data/__pycache__/__init__.cpython-312.pyc
+M  src/data/__pycache__/__init__.cpython-313.pyc
+M  src/data/__pycache__/credibility.cpython-313.pyc
+A  src/data/__pycache__/loader.cpython-312.pyc
+M  src/data/__pycache__/loader.cpython-313.pyc
+M  src/data/__pycache__/sanctions.cpython-313.pyc
+M  src/data/__pycache__/supplier_categories.cpython-313.pyc
+A  src/data/__pycache__/watchlist.cpython-313.pyc
+M  src/data/credibility.py
+M  src/data/loader.py
+UU src/data/risk_profiles.py
+M  src/data/sanctions.py
+A  src/data/snapshots/adhoc-0a07cc41.json
+A  src/data/snapshots/adhoc-0f73f8dd.json
+A  src/data/snapshots/adhoc-2302d8b9.json
+A  src/data/snapshots/adhoc-299a9e61.json
+A  src/data/snapshots/adhoc-3006d77e.json
+A  src/data/snapshots/adhoc-32bf1b0b.json
+A  src/data/snapshots/adhoc-341955cd.json
+A  src/data/snapshots/adhoc-44f6268c.json
+A  src/data/snapshots/adhoc-594445dd.json
+A  src/data/snapshots/adhoc-67784ebb.json
+A  src/data/snapshots/adhoc-7b4fd543.json
+A  src/data/snapshots/adhoc-8046b5cf.json
+A  src/data/snapshots/adhoc-b4cac4f4.json
+A  src/data/snapshots/adhoc-f2093ed9.json
+M  src/data/snapshots/sup-1.json
+M  src/data/snapshots/sup-10.json
+M  src/data/snapshots/sup-11.json
+M  src/data/snapshots/sup-12.json
+M  src/data/snapshots/sup-13.json
+M  src/data/snapshots/sup-14.json
+M  src/data/snapshots/sup-15.json
+M  src/data/snapshots/sup-16.json
+M  src/data/snapshots/sup-17.json
+M  src/data/snapshots/sup-18.json
+M  src/data/snapshots/sup-19.json
+M  src/data/snapshots/sup-2.json
+M  src/data/snapshots/sup-20.json
+M  src/data/snapshots/sup-21.json
+M  src/data/snapshots/sup-22.json
+M  src/data/snapshots/sup-23.json
+M  src/data/snapshots/sup-24.json
+M  src/data/snapshots/sup-25.json
+M  src/data/snapshots/sup-26.json
+M  src/data/snapshots/sup-27.json
+M  src/data/snapshots/sup-28.json
+M  src/data/snapshots/sup-29.json
+M  src/data/snapshots/sup-3.json
+M  src/data/snapshots/sup-30.json
+M  src/data/snapshots/sup-31.json
+M  src/data/snapshots/sup-32.json
+M  src/data/snapshots/sup-33.json
+M  src/data/snapshots/sup-34.json
+M  src/data/snapshots/sup-35.json
+M  src/data/snapshots/sup-36.json
+M  src/data/snapshots/sup-37.json
+M  src/data/snapshots/sup-38.json
+M  src/data/snapshots/sup-39.json
+M  src/data/snapshots/sup-4.json
+M  src/data/snapshots/sup-40.json
+M  src/data/snapshots/sup-41.json
+M  src/data/snapshots/sup-42.json
+M  src/data/snapshots/sup-43.json
+M  src/data/snapshots/sup-44.json
+M  src/data/snapshots/sup-45.json
+M  src/data/snapshots/sup-46.json
+M  src/data/snapshots/sup-47.json
+M  src/data/snapshots/sup-48.json
+M  src/data/snapshots/sup-49.json
+M  src/data/snapshots/sup-5.json
+M  src/data/snapshots/sup-50.json
+M  src/data/snapshots/sup-51.json
+M  src/data/snapshots/sup-52.json
+M  src/data/snapshots/sup-53.json
+M  src/data/snapshots/sup-54.json
+M  src/data/snapshots/sup-55.json
+M  src/data/snapshots/sup-56.json
+M  src/data/snapshots/sup-57.json
+M  src/data/snapshots/sup-58.json
+M  src/data/snapshots/sup-59.json
+M  src/data/snapshots/sup-60.json
+M  src/data/snapshots/sup-61.json
+M  src/data/snapshots/sup-62.json
+M  src/data/snapshots/sup-63.json
+M  src/data/snapshots/sup-64.json
+M  src/data/snapshots/sup-65.json
+M  src/data/snapshots/sup-66.json
+M  src/data/snapshots/sup-67.json
+M  src/data/snapshots/sup-68.json
+M  src/data/snapshots/sup-69.json
+M  src/data/snapshots/sup-7.json
+M  src/data/snapshots/sup-70.json
+M  src/data/snapshots/sup-71.json
+M  src/data/snapshots/sup-72.json
+M  src/data/snapshots/sup-73.json
+M  src/data/snapshots/sup-74.json
+M  src/data/snapshots/sup-75.json
+M  src/data/snapshots/sup-76.json
+M  src/data/snapshots/sup-77.json
+M  src/data/snapshots/sup-78.json
+M  src/data/snapshots/sup-79.json
+M  src/data/snapshots/sup-8.json
+M  src/data/snapshots/sup-80.json
+M  src/data/snapshots/sup-81.json
+M  src/data/snapshots/sup-82.json
+M  src/data/snapshots/sup-83.json
+M  src/data/snapshots/sup-84.json
+M  src/data/snapshots/sup-85.json
+M  src/data/snapshots/sup-86.json
+M  src/data/snapshots/sup-87.json
+M  src/data/snapshots/sup-88.json
+M  src/data/snapshots/sup-89.json
+M  src/data/snapshots/sup-9.json
+M  src/data/snapshots/sup-90.json
+M  src/data/snapshots/sup-91.json
+A  src/data/snapshots/watched-1.json
+M  src/data/supplier_categories.py
+A  src/data/watchlist.json
+A  src/data/watchlist.py
+M  src/domain/__pycache__/__init__.cpython-313.pyc
+M  src/domain/__pycache__/models.cpython-313.pyc
+UU src/domain/models.py
+M  src/intelligence/__pycache__/__init__.cpython-313.pyc
+M  src/intelligence/__pycache__/change_detector.cpython-313.pyc
+M  src/intelligence/__pycache__/financial_risk.cpython-313.pyc
+D  src/intelligence/__pycache__/gnews_fetcher.cpython-313.pyc
+M  src/intelligence/__pycache__/llm_classifier.cpython-313.pyc
+M  src/intelligence/__pycache__/risk_aggregator.cpython-313.pyc
+M  src/intelligence/__pycache__/signal_classifier.cpython-313.pyc
+M  src/intelligence/change_detector.py
+M  src/intelligence/financial_risk.py
+DU src/intelligence/gnews_fetcher.py
+UU src/intelligence/llm_classifier.py
+UU src/intelligence/risk_aggregator.py
+M  src/intelligence/signal_classifier.py
+UU src/pipeline.py
+M  tests/connectors/test_anaf.py
+M  tests/connectors/test_twelvedata.py
+M  tests/data/test_loader.py
+M  tests/data/test_risk_profiles.py
+M  tests/domain/test_models.py
+M  tests/intelligence/test_financial_risk.py
+M  tests/intelligence/test_gnews_fetcher.py
+?? conflict_status.txt

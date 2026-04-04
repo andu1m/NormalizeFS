@@ -1,5 +1,5 @@
 {
-  "overall": 0.481,
+  "overall": 0.488,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,13 +10,11 @@
     ]
   },
   "operational": {
-    "score": 0.37,
-    "confidence": 0.78,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article is about an award ceremony for aircraft cabin innovations, which is not directly relevant to the supplier's",
-      "This article indicates that Accenture has been added to Deutsche Telekom's Campus Network ecosystem, which may impact th",
-      "This article discusses innovative airline cabin concepts, which is not directly relevant to the supplier's IT software c"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -36,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.27,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

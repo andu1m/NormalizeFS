@@ -1,24 +1,21 @@
 {
-  "overall": 0.431,
+  "overall": 0.442,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.288,
+    "score": 0.208,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.06",
-      "A significant revenue drop for a major IT hardware supplier could signal financial instability and potential supply chai",
-      "This large dividend payment from the Irish subsidiary to the Dutch parent company could indicate financial instability o"
+      "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.32,
-    "confidence": 0.775,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This announcement indicates that Dell is investing in automation capabilities, which could improve the speed and reliabi",
-      "This article discusses the general impact of AI on the job market, which is not directly relevant to the supplier's oper",
-      "This article discusses Poland's involvement with the European Southern Observatory (ESO), which is not directly relevant"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

@@ -1,5 +1,5 @@
 {
-  "overall": 0.427,
+  "overall": 0.429,
   "overallLabel": "medium",
   "financial": {
     "score": 0.23,
@@ -11,38 +11,35 @@
     ]
   },
   "operational": {
-    "score": 0.556,
-    "confidence": 0.871,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This contract win indicates that Accenture Federal Services has the capability and expertise to modernize critical weath",
-      "This contract win for Accenture Federal Services to modernize veteran health records for the Department of Veterans Affa",
-      "The acquisition of Cognosante by Accenture Federal Services could impact the supplier's operational capabilities and int"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.42,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This settlement could indicate potential issues with Accenture's diversity, equity, and inclusion (DEI) practices, which",
-      "This lawsuit over diversity goals could indicate potential issues with Accenture's hiring and promotion practices, which"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.37,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "Accenture's significant lobbying expenditures may indicate increased regulatory or compliance risks that could impact th"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.17,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {

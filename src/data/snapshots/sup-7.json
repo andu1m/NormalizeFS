@@ -1,32 +1,28 @@
 {
-  "overall": 0.457,
+  "overall": 0.482,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.61,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "If Dali Philippines faces insolvency risk due to widening losses, it could pose a significant financial risk to the supp"
+      "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.42,
-    "confidence": 0.7,
+    "score": 0.37,
+    "confidence": 0.8,
     "trend": "stable",
     "topFactors": [
-      "The article suggests potential disruptions to BGC's operations during a master plan refresh, which could impact service ",
-      "The hiring of SGV to update the Bonifacio master plan indicates a routine operational change that is unlikely to signifi",
-      "This article suggests BGC is undergoing a development plan, which could indicate operational changes that may impact ser"
+      "Mocked LLM insight: Potential operational risk detected in recent news."
     ]
   },
   "reputational": {
-    "score": 0.27,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This article announces award winners, which does not indicate any significant risk to the supplier's operations or reput",
-      "The supplier has been in business for 75 years, which suggests it has a stable and reputable history, reducing reputatio",
-      "The advanced age of the founder may signal potential leadership transition or operational risks for the supplier."
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
@@ -38,11 +34,11 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
+    "score": 0.4,
     "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Baseline country risk for PH: 40%"
     ]
   },
   "cyber": {

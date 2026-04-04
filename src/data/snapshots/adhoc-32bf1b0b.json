@@ -1,0 +1,55 @@
+{
+  "overall": 0.532,
+  "overallLabel": "medium",
+  "financial": {
+    "score": 0.23,
+    "confidence": 0.85,
+    "trend": "stable",
+    "topFactors": [
+      "Altman Z-Score: 7.88",
+      "No public financial filings available for this private company."
+    ]
+  },
+  "operational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 1.0,
+    "confidence": 0.95,
+    "trend": "stable",
+    "topFactors": [
+      "OpenSanctions match: TAWU Mechanical Engineering and Trading Company",
+      "OpenSanctions match: Samara Metallurgical Plant",
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.5,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "No geopolitical risks detected in recent news coverage."
+    ]
+  },
+  "cyber": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No cyber incidents detected in recent news coverage."
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "overall": 0.437,
+  "overall": 0.515,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -19,23 +19,19 @@
     ]
   },
   "reputational": {
-    "score": 0.37,
-    "confidence": 0.66,
+    "score": 0.71,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article discusses a dispute over the use of the Pinkerton name in a video game, which is unlikely to have a signifi",
-      "This article discusses a legal dispute over the use of the Pinkerton brand in Rockstar's Red Dead 2 game, which is unlik",
-      "The lawsuit against the game developer for using the Pinkerton brand name may indicate reputational risks for the suppli"
+      "Reputational concerns raised \u2014 review supplier relationship policies. For a security services provider, this indicates o"
     ]
   },
   "compliance": {
-    "score": 0.45,
-    "confidence": 0.76,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "The Pinkerton Detective Agency is suing Rockstar Games over the use of their name and likeness in the Red Dead Redemptio",
-      "The use of Pinkerton's name in the Red Dead Redemption video game without permission could lead to legal issues and repu",
-      "The dismissal of lawsuits between Pinkerton and Take-Two/Rockstar indicates a resolution of legal disputes, which is a p"
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

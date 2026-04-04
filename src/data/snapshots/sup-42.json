@@ -1,41 +1,37 @@
 {
-  "overall": 0.343,
-  "overallLabel": "low",
+  "overall": 0.457,
+  "overallLabel": "medium",
   "financial": {
-    "score": 0.198,
+    "score": 0.23,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 10.95",
-      "This court win for Spotify could impact the royalties paid to music artists, which could affect the supplier's financial",
-      "This signals that the supplier may face financial risks related to royalty disputes, which could impact their ability to"
+      "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.9,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "The opening of a new regional sales office by Spotify in Birmingham indicates potential changes in their sales and distr"
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.42,
-    "confidence": 0.9,
+    "score": 0.66,
+    "confidence": 0.5,
     "trend": "stable",
     "topFactors": [
-      "This article suggests that Spotify may be engaging in unfair practices that favor certain artists over others, which cou",
-      "This class action lawsuit alleges deceptive practices by Spotify, which could damage the company's reputation and lead t"
+      "Reputational concerns raised \u2014 review supplier relationship policies."
     ]
   },
   "compliance": {
-    "score": 0.48,
-    "confidence": 0.863,
+    "score": 0.5,
+    "confidence": 0.1,
     "trend": "stable",
     "topFactors": [
-      "This lawsuit alleges that Spotify failed to properly license and pay royalties to songwriters, which could result in sig",
-      "This settlement indicates that Spotify has faced legal issues related to copyright infringement, which could pose compli",
-      "This article indicates that Eminem's publisher and Spotify were able to resolve a copyright dispute, which suggests the "
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
