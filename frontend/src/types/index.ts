@@ -36,6 +36,8 @@ export interface Signal {
   summary: string;         // 1-2 sentence plain-English explanation
   source: string;
   sourceType: 'official_filing' | 'news_wire' | 'industry_report' | 'blog' | 'social_media';
+  url?: string;            // original article URL (clickable source)
+  sourceCredibility?: number; // 0-1 CRED-1 score
   date: string;
   relevanceScore: number;  // 0-1 (signal strength)
   category: 'financial' | 'operational' | 'reputational' | 'compliance' | 'geopolitical' | 'cyber';

@@ -1,0 +1,53 @@
+{
+  "overall": 0.169,
+  "overallLabel": "low",
+  "financial": {
+    "score": 0.62,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Moderate financial concerns \u2014 monitor closely for escalation.",
+      "Minor financial activity noted \u2014 no immediate action required."
+    ]
+  },
+  "operational": {
+    "score": 0.05,
+    "confidence": 0.3,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.05,
+    "confidence": 0.3,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.05,
+    "confidence": 0.3,
+    "trend": "stable",
+    "topFactors": [
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.15,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Baseline country risk for US: 15%"
+    ]
+  },
+  "cyber": {
+    "score": 0.05,
+    "confidence": 0.3,
+    "trend": "stable",
+    "topFactors": [
+      "No cyber incidents detected in recent news coverage."
+    ]
+  }
+}
