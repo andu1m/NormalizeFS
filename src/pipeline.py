@@ -107,9 +107,10 @@ def _process_supplier(
             query = f'"{supplier_name}"'
             general_articles = gnews.fetch_articles(supplier_name, max_results=15, query_override=query)
 
-            # Risk-targeted query — surfaces adverse events that may not top
-            # the general news feed (e.g. older fraud cases, niche outlets)
-            risk_articles = gnews.fetch_risk_articles(supplier_name, max_results=10)
+            # Risk-targeted query — uses category-specific keywords so that
+            # e.g. IT suppliers surface breach/CVE and professional services
+            # surface fraud/SEC articles rather than a one-size-fits-all query.
+            risk_articles = gnews.fetch_risk_articles(supplier_name, max_results=10, category=category)
 
             # Merge and deduplicate by URL so the same article isn't classified twice
             seen_urls: set[str] = {a["url"] for a in general_articles}
