@@ -1,26 +1,27 @@
 {
-  "overall": 0.423,
-  "overallLabel": "medium",
+  "overall": 0.0747,
+  "overallLabel": "low",
+  "overallConfidence": 0.239,
   "financial": {
-    "score": 0.32,
+    "score": 0.1431,
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "Altman Z-Score: 2.76",
+      "Altman Z-Score: 2.76 (grey zone)",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.37,
-    "confidence": 0.8,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Mocked LLM insight: Potential operational risk detected in recent news."
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.44,
-    "confidence": 0.5,
+    "score": 0.2406,
+    "confidence": 0.31,
     "trend": "stable",
     "topFactors": [
       "Reputational concerns raised \u2014 review supplier relationship policies.",
@@ -28,24 +29,24 @@
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.5,
-    "confidence": 0.5,
+    "score": 0.2,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Geopolitical developments to watch \u2014 could affect future supply planning."
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

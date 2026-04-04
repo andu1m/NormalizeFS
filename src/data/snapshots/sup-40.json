@@ -1,51 +1,52 @@
 {
-  "overall": 0.367,
+  "overall": 0.0466,
   "overallLabel": "low",
+  "overallConfidence": 0.202,
   "financial": {
-    "score": 0.165,
-    "confidence": 0.85,
+    "score": 0.1252,
+    "confidence": 0.7249,
     "trend": "stable",
     "topFactors": [
-      "Altman Z-Score: 152.27",
+      "Altman Z-Score: 152.27 (safe)",
       "Moderate financial concerns \u2014 monitor closely for escalation.",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.0938,
+    "confidence": 0.23,
     "trend": "stable",
     "topFactors": [
       "Routine operational news \u2014 standard awareness only."
     ]
   },
   "reputational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.15,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
       "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

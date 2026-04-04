@@ -1,33 +1,34 @@
 {
-  "overall": 0.438,
-  "overallLabel": "medium",
+  "overall": 0.0437,
+  "overallLabel": "low",
+  "overallConfidence": 0.0845,
   "financial": {
-    "score": 0.22,
-    "confidence": 0.5,
+    "score": 0.1237,
+    "confidence": 0.31,
     "trend": "stable",
     "topFactors": [
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
@@ -35,15 +36,15 @@
   },
   "geopolitical": {
     "score": 0.38,
-    "confidence": 0.5,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

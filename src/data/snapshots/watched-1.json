@@ -1,34 +1,35 @@
 {
-  "overall": 0.41,
-  "overallLabel": "medium",
+  "overall": 0.1181,
+  "overallLabel": "low",
+  "overallConfidence": 0.495,
   "financial": {
-    "score": 0.23,
+    "score": 0.0584,
     "confidence": 0.85,
     "trend": "improving",
     "topFactors": [
-      "Altman Z-Score: 5.04",
+      "Altman Z-Score: 5.04 (safe)",
       "No public financial filings available for this private company."
     ]
   },
   "operational": {
-    "score": 0.5,
-    "confidence": 0.1,
-    "trend": "stable",
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "improving",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.17,
-    "confidence": 0.5,
-    "trend": "improving",
+    "score": 0.0938,
+    "confidence": 0.23,
+    "trend": "stable",
     "topFactors": [
       "Minor reputational mentions \u2014 unlikely to impact business relationship."
     ]
   },
   "compliance": {
-    "score": 0.8,
-    "confidence": 0.95,
+    "score": 0.25,
+    "confidence": 0.9,
     "trend": "improving",
     "topFactors": [
       "OpenSanctions match: TRANSPORTES AEREOS UNIDOS SELVA AMAZONICA S.A.",
@@ -36,17 +37,17 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
-    "confidence": 0.5,
-    "trend": "stable",
+    "score": 0.3,
+    "confidence": 0.45,
+    "trend": "improving",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Baseline country risk for unknown: 30%"
     ]
   },
   "cyber": {
-    "score": 0.17,
-    "confidence": 0.5,
-    "trend": "improving",
+    "score": 0.0938,
+    "confidence": 0.23,
+    "trend": "stable",
     "topFactors": [
       "Minor cyber activity noted \u2014 maintain standard security protocols."
     ]

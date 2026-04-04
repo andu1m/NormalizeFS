@@ -1,0 +1,53 @@
+{
+  "overall": 0.462,
+  "overallLabel": "medium",
+  "financial": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No public financial filings available for this private company."
+    ]
+  },
+  "operational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.5,
+    "confidence": 0.1,
+    "trend": "stable",
+    "topFactors": [
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.3,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Baseline country risk for : 30%"
+    ]
+  },
+  "cyber": {
+    "score": 0.32,
+    "confidence": 0.5,
+    "trend": "stable",
+    "topFactors": [
+      "Cyber hygiene concerns \u2014 request supplier's latest security audit.",
+      "Minor cyber activity noted \u2014 maintain standard security protocols."
+    ]
+  }
+}

@@ -21,7 +21,7 @@ from pathlib import Path
 from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
-from src.connectors.twelvedata import TwelveDataConnector
+from src.connectors.twelvedata import TwelveDataConnector, resolve_ticker
 from src.data.supplier_categories import get_category, get_category_risk_keywords
 from src.intelligence.signal_classifier import classify
 from src.intelligence.llm_classifier import llm_classify
@@ -90,12 +90,14 @@ def _process_supplier(
     total: int,
     gnews: GNewsConnector,
     td: TwelveDataConnector,
+    supplier_id_override: str | None = None,
 ) -> SupplierReport:
     """
     Process a single supplier through the full pipeline.
     Extracted as a function for use in both batch and single-supplier modes.
+    supplier_id_override: if set, use this ID instead of generating sup-{idx+1}.
     """
-    supplier_id = f"sup-{idx + 1}"
+    supplier_id = supplier_id_override or f"sup-{idx + 1}"
     supplier_name = sup.get("supplier_name", "Unknown")
     parent_name = sup.get("parent_name", "")
     country = sup.get("country", "")
@@ -138,6 +140,8 @@ def _process_supplier(
     # --- 3. Fetch financial data via yfinance ---
     altman_z: float | None = None
     ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get((parent_name or "").upper())
+    if not ticker:
+        ticker = resolve_ticker(supplier_name)
     if ticker:
         try:
             financials = td.get_financials(ticker)
@@ -243,7 +247,7 @@ def run_single_supplier(
     city: str = "",
     street: str = "",
 ) -> SupplierReport:
-    """Run the pipeline for a single supplier (useful for on-demand refresh)."""
+    """Run the pipeline for a single supplier (useful for on-demand refresh and ad-hoc analysis)."""
     gnews = GNewsConnector()
     td = TwelveDataConnector()
 
@@ -255,7 +259,5 @@ def run_single_supplier(
         "city": city,
         "street": street,
     }
-    # Extract numeric index from supplier_id (e.g., "sup-42" → 41)
-    idx = int(supplier_id.split('-')[1]) - 1
 
-    return _process_supplier(idx, sup, 1, gnews, td)
+    return _process_supplier(0, sup, 1, gnews, td, supplier_id_override=supplier_id)

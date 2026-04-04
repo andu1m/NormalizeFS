@@ -1,49 +1,50 @@
 {
-  "overall": 0.385,
+  "overall": 0.0356,
   "overallLabel": "low",
+  "overallConfidence": 0.0915,
   "financial": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.0938,
+    "confidence": 0.23,
     "trend": "stable",
     "topFactors": [
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.0938,
+    "confidence": 0.23,
     "trend": "stable",
     "topFactors": [
       "Minor reputational mentions \u2014 unlikely to impact business relationship."
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.15,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
       "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

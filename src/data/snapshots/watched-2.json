@@ -1,0 +1,54 @@
+{
+  "overall": 0.0477,
+  "overallLabel": "low",
+  "overallConfidence": 0.076,
+  "financial": {
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "improving",
+    "topFactors": [
+      "No financial data available \u2014 no ticker mapped and no financial news found."
+    ]
+  },
+  "operational": {
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "improving",
+    "topFactors": [
+      "No operational issues detected in recent news coverage."
+    ]
+  },
+  "reputational": {
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "improving",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "improving",
+    "topFactors": [
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.3,
+    "confidence": 0.45,
+    "trend": "stable",
+    "topFactors": [
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
+    ]
+  },
+  "cyber": {
+    "score": 0.1769,
+    "confidence": 0.31,
+    "trend": "improving",
+    "topFactors": [
+      "Cyber hygiene concerns \u2014 request supplier's latest security audit.",
+      "Minor cyber activity noted \u2014 maintain standard security protocols."
+    ]
+  }
+}

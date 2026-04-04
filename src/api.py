@@ -2,20 +2,25 @@
 FastAPI server — serves SupplierReport data to the React frontend.
 
 Endpoints:
-  GET  /api/suppliers          — all supplier reports
+  GET  /api/suppliers          — all supplier reports (incl. watchlist)
   GET  /api/suppliers/{id}     — single supplier report
   POST /api/suppliers/refresh  — re-run full pipeline
+  POST /api/analyze            — run pipeline on an arbitrary company (ad-hoc)
+  POST /api/watchlist          — persist a company and run pipeline for it
   GET  /api/signals            — all signals (date-sorted)
   GET  /api/changes            — all change events (date-sorted)
   GET  /api/health             — status check
 """
 import os
+import uuid
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
 from dotenv import load_dotenv
 
-from src.pipeline import run_pipeline
+from src.pipeline import run_pipeline, run_single_supplier
 from src.domain.models import SupplierReport
+from src.data.watchlist import load_watchlist, save_to_watchlist
 
 load_dotenv()
 
@@ -38,14 +43,44 @@ app.add_middleware(
 _cached_reports: list[SupplierReport] = []
 
 
+class AnalyzeRequest(BaseModel):
+    name: str
+    country: str = ""
+
+
+class WatchlistRequest(BaseModel):
+    name: str
+    country: str = ""
+    country_name: str = ""
+
+
+def _run_watchlist_reports() -> list[SupplierReport]:
+    """Run the pipeline for every company in the watchlist and return reports."""
+    reports = []
+    for entry in load_watchlist():
+        try:
+            report = run_single_supplier(
+                supplier_id=entry["id"],
+                supplier_name=entry["name"],
+                country=entry.get("country", ""),
+                country_name=entry.get("country_name", ""),
+            )
+            reports.append(report)
+        except Exception as e:
+            print(f"[API] Watchlist pipeline error for {entry['name']}: {e}")
+    return reports
+
+
 @app.on_event("startup")
 async def startup():
     """Run the pipeline once on startup to populate the cache."""
     global _cached_reports
     print("[API] Running initial pipeline...")
     try:
-        _cached_reports = run_pipeline()
-        print(f"[API] Pipeline complete. {len(_cached_reports)} suppliers loaded.")
+        supplier_reports = run_pipeline()
+        watchlist_reports = _run_watchlist_reports()
+        _cached_reports = supplier_reports + watchlist_reports
+        print(f"[API] Pipeline complete. {len(_cached_reports)} suppliers loaded ({len(watchlist_reports)} from watchlist).")
     except Exception as e:
         print(f"[API] Pipeline error: {e}")
         _cached_reports = []
@@ -53,7 +88,7 @@ async def startup():
 
 @app.get("/api/suppliers", response_model=list[SupplierReport])
 async def get_suppliers():
-    """Get all supplier reports."""
+    """Get all supplier reports, including watchlist companies."""
     return _cached_reports
 
 
@@ -71,9 +106,67 @@ async def refresh_suppliers():
     """Re-run the full pipeline and refresh all cached data."""
     global _cached_reports
     print("[API] Refreshing pipeline...")
-    _cached_reports = run_pipeline()
+    supplier_reports = run_pipeline()
+    watchlist_reports = _run_watchlist_reports()
+    _cached_reports = supplier_reports + watchlist_reports
     print(f"[API] Refresh complete. {len(_cached_reports)} suppliers loaded.")
     return _cached_reports
+
+
+@app.post("/api/analyze", response_model=SupplierReport)
+async def analyze_company(req: AnalyzeRequest):
+    """
+    Run the full pipeline on an arbitrary company by name.
+    Returns a SupplierReport but does NOT persist anything — purely on-demand.
+    """
+    if not req.name.strip():
+        raise HTTPException(status_code=400, detail="Company name is required.")
+
+    temp_id = f"adhoc-{uuid.uuid4().hex[:8]}"
+    print(f"[API] Ad-hoc analysis: '{req.name}' (id={temp_id})")
+
+    try:
+        report = run_single_supplier(
+            supplier_id=temp_id,
+            supplier_name=req.name.strip(),
+            country=req.country,
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Pipeline error: {e}")
+
+    return report
+
+
+@app.post("/api/watchlist", response_model=SupplierReport)
+async def add_to_watchlist(req: WatchlistRequest):
+    """
+    Persist a company to the watchlist and run the pipeline for it immediately.
+    The resulting report is added to the in-memory cache.
+    """
+    if not req.name.strip():
+        raise HTTPException(status_code=400, detail="Company name is required.")
+
+    company_id = save_to_watchlist(
+        name=req.name.strip(),
+        country=req.country,
+        country_name=req.country_name,
+    )
+    print(f"[API] Added to watchlist: '{req.name}' -> {company_id}")
+
+    try:
+        report = run_single_supplier(
+            supplier_id=company_id,
+            supplier_name=req.name.strip(),
+            country=req.country,
+            country_name=req.country_name,
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Pipeline error: {e}")
+
+    global _cached_reports
+    _cached_reports = [r for r in _cached_reports if r.id != company_id] + [report]
+
+    return report
 
 
 @app.get("/api/signals")

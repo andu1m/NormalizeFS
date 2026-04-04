@@ -1,33 +1,34 @@
 {
-  "overall": 0.734,
-  "overallLabel": "high",
+  "overall": 0.2945,
+  "overallLabel": "low",
+  "overallConfidence": 0.2655,
   "financial": {
-    "score": 0.95,
-    "confidence": 0.5,
+    "score": 0.515,
+    "confidence": 0.39,
     "trend": "stable",
     "topFactors": [
       "Severe financial distress detected \u2014 evaluate alternative suppliers immediately. For a professional services firm, this "
     ]
   },
   "operational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 1.0,
-    "confidence": 0.5,
+    "score": 0.575,
+    "confidence": 0.55,
     "trend": "stable",
     "topFactors": [
       "Compliance violation could result in legal exposure for your organization. For a professional services firm, this indica"
@@ -35,15 +36,15 @@
   },
   "geopolitical": {
     "score": 0.38,
-    "confidence": 0.5,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."

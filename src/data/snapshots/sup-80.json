@@ -1,33 +1,34 @@
 {
-  "overall": 0.455,
-  "overallLabel": "medium",
+  "overall": 0.1581,
+  "overallLabel": "low",
+  "overallConfidence": 0.3637,
   "financial": {
-    "score": 0.17,
-    "confidence": 0.5,
+    "score": 0.1473,
+    "confidence": 0.356,
     "trend": "stable",
     "topFactors": [
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
-    "score": 0.57,
-    "confidence": 0.95,
+    "score": 0.4037,
+    "confidence": 0.9,
     "trend": "improving",
     "topFactors": [
       "OpenSanctions match: Asatryan Limited Liability Company",
@@ -35,16 +36,16 @@
     ]
   },
   "geopolitical": {
-    "score": 0.5,
-    "confidence": 0.5,
+    "score": 0.15,
+    "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "No geopolitical risks detected in recent news coverage."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {
-    "score": 0.5,
-    "confidence": 0.1,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."
