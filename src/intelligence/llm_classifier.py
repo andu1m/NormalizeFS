@@ -5,21 +5,18 @@ news articles into structured risk signals when the keyword classifier is uncert
 Requires OPENROUTER_API_KEY in .env. If not set, returns None (no fake data).
 """
 import os
-import json
 import uuid
 import hashlib
 import requests
 from datetime import datetime
-from pathlib import Path
 from src.domain.models import Signal
+from src.db import supabase_client
 
 # Read lazily inside llm_classify() so load_dotenv() in api.py always runs first.
 # OpenRouter model IDs do NOT use date suffixes (e.g. "anthropic/claude-3-haiku", not "...-20240307").
 # Override via OPENROUTER_MODEL in .env.
 _DEFAULT_MODEL = "anthropic/claude-3-haiku"
 
-# Cache lives alongside the other data caches in src/data/
-_CACHE_DIR = Path(__file__).parent.parent / "data" / "llm_cache"
 
 
 def llm_classify(article: dict, supplier_id: str, category: str = "other") -> Signal | None:
@@ -46,16 +43,10 @@ def llm_classify(article: dict, supplier_id: str, category: str = "other") -> Si
     # Generate cache key from category + article text
     cache_key_str = f"{category}:{full_text}"
     cache_key = hashlib.md5(cache_key_str.encode("utf-8")).hexdigest()
-    _CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_file = _CACHE_DIR / f"{cache_key}.json"
 
-    if cache_file.exists():
-        try:
-            with open(cache_file, "r", encoding="utf-8") as f:
-                cached_data = json.load(f)
-            return _build_signal(article, supplier_id, cached_data) if cached_data else None
-        except Exception:
-            pass
+    cached_data = supabase_client.llm_cache_get(cache_key)
+    if cached_data is not None:
+        return _build_signal(article, supplier_id, cached_data) if cached_data else None
 
     system_prompt = '''You are an AI Procurement Risk Analyst. I will provide you with a raw news article about a supplier.
 
@@ -124,11 +115,7 @@ If it is noise, return:
         data = json.loads(content_str)
 
         # Cache the result (even empty ones to avoid re-querying noise)
-        try:
-            with open(cache_file, "w", encoding="utf-8") as f:
-                json.dump(data, f)
-        except Exception as e:
-            print(f"  [LLM] Error saving cache: {e}")
+        supabase_client.llm_cache_set(cache_key, data)
 
         if not data or "category" not in data:
             return None

@@ -2,39 +2,26 @@
 Change detector — compares current vs. previous supplier risk snapshots
 and generates ChangeEvent objects for the frontend.
 """
-import json
 import uuid
-from pathlib import Path
 from datetime import datetime
 from src.domain.models import RiskProfile, ChangeEvent, risk_label
-
-_SNAPSHOTS_DIR = Path(__file__).parent.parent / "data" / "snapshots"
-
-
-def _ensure_dir():
-    _SNAPSHOTS_DIR.mkdir(parents=True, exist_ok=True)
+from src.db import supabase_client
 
 
 def load_previous_profile(supplier_id: str) -> RiskProfile | None:
-    """Load the last saved risk profile for a supplier."""
-    _ensure_dir()
-    path = _SNAPSHOTS_DIR / f"{supplier_id}.json"
-    if not path.exists():
+    """Load the last saved risk profile for a supplier from Supabase."""
+    data = supabase_client.snapshot_get(supplier_id)
+    if data is None:
         return None
     try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
         return RiskProfile(**data)
-    except (json.JSONDecodeError, Exception):
+    except Exception:
         return None
 
 
 def save_profile(supplier_id: str, profile: RiskProfile) -> None:
-    """Save the current risk profile as a snapshot for future comparison."""
-    _ensure_dir()
-    path = _SNAPSHOTS_DIR / f"{supplier_id}.json"
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(profile.model_dump(), f, indent=2)
+    """Save the current risk profile to Supabase for future comparison."""
+    supabase_client.snapshot_set(supplier_id, profile.model_dump())
 
 
 def detect_changes(

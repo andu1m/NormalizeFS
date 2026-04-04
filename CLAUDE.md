@@ -11,13 +11,51 @@ NormalizeFS is an AI-driven supplier risk intelligence platform for FMCG procure
 Two main codebases:
 
 - **Python backend** (`src/`): Clean architecture with four layers — connectors (external APIs), data (loading/scoring), domain (models), intelligence (AI/NLP analysis)
-- **React frontend** (`frontend/`): React 19 + TypeScript dashboard, 7 route pages, and reusable component library. All data comes from the FastAPI backend via `frontend/src/data/api.ts`.
+- **React frontend** (`frontend/`): React 19 + TypeScript dashboard, 8 route pages, and reusable component library. All data comes from the FastAPI backend via `frontend/src/data/api.ts`.
 
 Key patterns:
 - Domain models use Pydantic (`src/domain/models.py`)
 - Risk scoring uses real data: Altman Z-Score (yfinance), Google News RSS + LLM classification (OpenRouter), OpenSanctions, CRED-1 source credibility, and country risk baselines
 - Frontend consumes all data from `http://localhost:8000/api/` — no mock data
 - Risk is multi-dimensional: financial, operational, reputational, compliance, geopolitical, cyber
+
+### Pipeline Execution
+
+`src/pipeline.py` orchestrates the full per-supplier flow. `run_pipeline()` processes all 91 Excel suppliers in parallel via `ThreadPoolExecutor`. A shared helper `_process_supplier()` handles a single supplier end-to-end (news fetch → classify → sanctions → financial → aggregate → snapshot → report).
+
+`run_single_supplier()` reuses `_process_supplier()` for ad-hoc and watchlist companies, accepting arbitrary IDs (`adhoc-*`, `watched-*`).
+
+Ticker resolution: known public companies are mapped in `_TICKER_MAP`; for unknown companies, `resolve_ticker()` in `twelvedata.py` auto-searches via `yfinance.Search()`.
+
+### Ad-hoc Analysis & Watchlist
+
+Users can analyze any company from the `/analyze` page. The flow:
+1. `POST /api/analyze` — runs the pipeline on-demand with a temp `adhoc-{uuid}` ID, returns a `SupplierReport` without persisting
+2. `POST /api/watchlist` — saves the company to `src/data/watchlist.json`, runs the pipeline, and adds the report to the in-memory cache
+3. On startup/refresh, watchlist companies are processed alongside the 91 Excel suppliers
+
+Watchlist store: `src/data/watchlist.py` manages a JSON array in `src/data/watchlist.json` with duplicate-safe inserts (case-insensitive name match). IDs use the `watched-N` scheme.
+
+### API Endpoints
+
+`src/api.py` — FastAPI on port 8000. Runs pipeline on startup, caches results in memory.
+
+| Method | Route | Purpose |
+|---|---|---|
+| GET | `/api/suppliers` | All reports (Excel + watchlist) |
+| GET | `/api/suppliers/{id}` | Single report |
+| POST | `/api/suppliers/refresh` | Re-run full pipeline |
+| POST | `/api/analyze` | Ad-hoc analysis (body: `{name, country?}`) |
+| POST | `/api/watchlist` | Persist + analyze (body: `{name, country?, country_name?}`) |
+| GET | `/api/signals` | All signals (date-sorted) |
+| GET | `/api/changes` | All change events (date-sorted) |
+| GET | `/api/health` | Status check |
+
+### Frontend Pages (8 routes)
+
+Dashboard (`/`), Suppliers (`/suppliers`), SupplierDetail (`/suppliers/:id`), Analyze Company (`/analyze`), Risk Radar (`/risk-radar`), Signals (`/signals`), Changes (`/changes`), Assistant (`/assistant`)
+
+Components organized by concern: `layout/`, `common/`, `dashboard/`, `suppliers/`, `supplier-detail/`, `signals/`, `changes/`, `theme/`. Watched suppliers show a "Watched" badge in the suppliers list (keyed on `id.startsWith('watched-')`).
 
 ## Build & Run Commands
 
@@ -62,7 +100,7 @@ See `src/intelligence/risk_aggregator.py` for the full documented scoring method
 
 ## Frontend Type System
 
-All core interfaces are in `frontend/src/types/index.ts`: Supplier, RiskProfile, RiskDimension, Signal, ChangeEvent. The API client in `frontend/src/data/api.ts` handles all backend communication.
+All core interfaces are in `frontend/src/types/index.ts`: Supplier, RiskProfile, RiskDimension, Signal, ChangeEvent. The API client in `frontend/src/data/api.ts` handles all backend communication including `analyzeCompany()` and `addToWatchlist()`.
 
 ## Planning Documents
 

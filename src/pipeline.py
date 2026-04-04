@@ -14,10 +14,8 @@ Data flow per supplier:
   9. Assemble SupplierReport
 """
 import os
-import json
-import time
 import concurrent.futures
-from pathlib import Path
+from datetime import datetime, timezone
 from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
@@ -28,13 +26,8 @@ from src.intelligence.llm_classifier import llm_classify
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
 from src.domain.models import SupplierReport, Signal
+from src.db import supabase_client
 
-# ----- Configuration -----
-
-# Disk cache for GNews results to avoid burning API quota on restarts
-_CACHE_DIR = Path(__file__).parent / "data" / "gnews_cache"
-
-# Ticker mapping for public companies (yfinance needs stock symbols)
 # Only suppliers with known tickers get Altman Z-Score financial analysis.
 # Private companies rely solely on news signals for financial scoring.
 _TICKER_MAP: dict[str, str | None] = {
@@ -60,28 +53,23 @@ _TICKER_MAP: dict[str, str | None] = {
 
 
 def _load_cached_articles(supplier_id: str) -> list[dict] | None:
-    """Load cached GNews articles from disk if they exist and are < 24h old."""
-    _CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_file = _CACHE_DIR / f"{supplier_id}.json"
-    if not cache_file.exists():
+    """
+    Load cached GNews articles from Supabase if they exist and are < 24h old.
+    Falls back to None on any error (treated as a cache miss).
+    """
+    entry = supabase_client.gnews_cache_get(supplier_id)
+    if entry is None:
         return None
-    try:
-        stat = cache_file.stat()
-        age_hours = (time.time() - stat.st_mtime) / 3600
-        if age_hours > 24:
-            return None  # Stale cache
-        with open(cache_file, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except (json.JSONDecodeError, OSError):
-        return None
+    articles, fetched_at = entry
+    age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
+    if age_hours > 24:
+        return None  # Stale — will be refreshed
+    return articles
 
 
 def _save_cached_articles(supplier_id: str, articles: list[dict]) -> None:
-    """Save GNews articles to disk cache."""
-    _CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_file = _CACHE_DIR / f"{supplier_id}.json"
-    with open(cache_file, "w", encoding="utf-8") as f:
-        json.dump(articles, f)
+    """Persist GNews articles to Supabase cache."""
+    supabase_client.gnews_cache_set(supplier_id, articles)
 
 
 def _process_supplier(

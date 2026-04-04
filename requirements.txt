@@ -13,6 +13,9 @@ fastapi>=0.110
 uvicorn>=0.29
 pydantic>=2.6
 
+# Database (Supabase cache)
+supabase>=2.0.0
+
 # Visualization (optional, for Plotly charts)
 plotly>=5.20
 
