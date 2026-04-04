@@ -272,8 +272,8 @@ def run_single_supplier(
     twelvedata_api_key: str | None = None,
 ) -> SupplierReport:
     """Run the pipeline for a single supplier (useful for on-demand refresh)."""
-    gnews = GNewsConnector(gnews_api_key) if gnews_api_key else None
-    td = TwelveDataConnector(twelvedata_api_key) if twelvedata_api_key else None
+    gnews = GNewsConnector(gnews_api_key)
+    td = TwelveDataConnector(twelvedata_api_key)
 
     category = get_category(parent_name or supplier_name)
 

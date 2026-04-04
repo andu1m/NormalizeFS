@@ -1,11 +1,12 @@
 {
-  "overall": 0.464,
+  "overall": 0.432,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.32,
-    "confidence": 0.5,
+    "score": 0.158,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
+      "Altman Z-Score: 8.96",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
