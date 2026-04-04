@@ -1,22 +1,24 @@
 {
-  "overall": 0.026,
+  "overall": 0.1654,
   "overallLabel": "low",
-  "overallConfidence": 0.1925,
+  "overallConfidence": 0.2442,
   "financial": {
-    "score": 0.03,
-    "confidence": 0.85,
+    "score": 0.118,
+    "confidence": 0.7,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96 (safe)",
-      "No public financial filings available for this private company."
+      "The CEO's high compensation package may indicate financial instability or misalignment of incentives, which could pose r"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.2903,
+    "confidence": 0.545,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The launch of enterprise AI agents by Infosys, a major IT services provider, could signal operational changes and techno",
+      "The article discusses the HR outsourcing market growth, which is not directly relevant to the supplier's operational ris",
+      "This incident suggests potential operational issues with the supplier's customer service practices, which could impact t"
     ]
   },
   "reputational": {
@@ -40,7 +42,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for PH: 40%"
     ]
   },
   "cyber": {

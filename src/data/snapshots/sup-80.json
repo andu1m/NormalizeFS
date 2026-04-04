@@ -1,38 +1,44 @@
 {
-  "overall": 0.1581,
-  "overallLabel": "low",
-  "overallConfidence": 0.3637,
+  "overall": 0.5846,
+  "overallLabel": "medium",
+  "overallConfidence": 0.5527,
   "financial": {
-    "score": 0.1473,
-    "confidence": 0.356,
+    "score": 0.4821,
+    "confidence": 0.6709,
     "trend": "stable",
     "topFactors": [
-      "Minor financial activity noted \u2014 no immediate action required."
+      "This investment could signal changes in Ryan LLC's financial stability, ownership structure, and strategic direction, wh",
+      "This acquisition could strengthen the supplier's capabilities in Texas property tax services, which may impact the prici",
+      "This signals a potential change in ownership and financial structure of the supplier, which could impact their operation"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.1562,
+    "confidence": 0.385,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition may impact the supplier's focus and ability to serve your company's needs, but the overall risk appears",
+      "This acquisition may lead to operational changes that could impact the supplier's ability to reliably provide services t"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.1062,
+    "confidence": 0.35,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This obituary is not relevant to assessing risks related to the supplier's business operations or financial health."
     ]
   },
   "compliance": {
-    "score": 0.4037,
+    "score": 1.0,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "OpenSanctions match: Asatryan Limited Liability Company",
-      "Routine regulatory activity \u2014 no action required."
+      "OpenSanctions match: Asatryan Limited Liability Company",
+      "If the allegations of fraud involving fake work papers are true, it could indicate significant compliance and reputation",
+      "This article indicates that the supplier may be involved in a legal dispute related to tax compliance, which could pose ",
+      "This article signals a potential compliance risk for the supplier, as changes to noncompete regulations could impact the"
     ]
   },
   "geopolitical": {

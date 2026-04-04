@@ -1,22 +1,21 @@
 {
-  "overall": 0.0946,
+  "overall": 0.0345,
   "overallLabel": "low",
-  "overallConfidence": 0.2134,
+  "overallConfidence": 0.0225,
   "financial": {
-    "score": 0.1769,
-    "confidence": 0.31,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Moderate financial concerns \u2014 monitor closely for escalation.",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "No financial data available \u2014 no ticker mapped and no financial news found."
     ]
   },
   "operational": {
-    "score": 0.0938,
-    "confidence": 0.23,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Routine operational news \u2014 standard awareness only."
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {
@@ -28,11 +27,11 @@
     ]
   },
   "compliance": {
-    "score": 0.146,
-    "confidence": 0.353,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Routine regulatory activity \u2014 no action required."
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

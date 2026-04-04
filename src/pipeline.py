@@ -115,24 +115,41 @@ def _process_supplier(
         all_articles = cached
     else:
         try:
+            # General name query — broad coverage
             query = f'"{supplier_name}"'
-            all_articles = gnews.fetch_articles(supplier_name, max_results=10, query_override=query)
+            general_articles = gnews.fetch_articles(supplier_name, max_results=15, query_override=query)
+
+            # Risk-targeted query — surfaces adverse events that may not top
+            # the general news feed (e.g. older fraud cases, niche outlets)
+            risk_articles = gnews.fetch_risk_articles(supplier_name, max_results=10)
+
+            # Merge and deduplicate by URL so the same article isn't classified twice
+            seen_urls: set[str] = {a["url"] for a in general_articles}
+            for art in risk_articles:
+                if art["url"] not in seen_urls:
+                    general_articles.append(art)
+                    seen_urls.add(art["url"])
+
+            all_articles = general_articles
             _save_cached_articles(supplier_id, all_articles)
         except Exception as e:
             print(f"  [GNews] Error: {e}")
             all_articles = []
 
     for article in all_articles:
-        # Try keyword classifier first
-        signal = classify(article, supplier_id, category)
-        if signal is None or signal.relevanceScore < 0.6:
-            # Fall back to LLM classifier for uncertain articles
+        # Keyword classifier returns a list — one Signal per matched category
+        keyword_signals = classify(article, supplier_id, category)
+
+        # Fall back to LLM when the keyword classifier found nothing or all
+        # matches are low confidence (primary relevance < 0.5)
+        best_relevance = max((s.relevanceScore for s in keyword_signals), default=0.0)
+        if not keyword_signals or best_relevance < 0.5:
             llm_sig = llm_classify(article, supplier_id, category)
             if llm_sig:
                 signals.append(llm_sig)
                 continue
-        if signal is not None:
-            signals.append(signal)
+
+        signals.extend(keyword_signals)
 
     # --- 2. Check OpenSanctions ---
     sanctions_hits = check_sanctions(supplier_name)

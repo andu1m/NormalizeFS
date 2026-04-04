@@ -1,38 +1,42 @@
 {
-  "overall": 0.0778,
+  "overall": 0.2708,
   "overallLabel": "low",
-  "overallConfidence": 0.2424,
+  "overallConfidence": 0.4804,
   "financial": {
-    "score": 0.2046,
-    "confidence": 0.712,
+    "score": 0.2428,
+    "confidence": 0.724,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.76 (grey zone)",
+      "The Adecco Group is a major staffing supplier, and its financial performance signals the overall health and momentum of ",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.1237,
-    "confidence": 0.31,
+    "score": 0.3563,
+    "confidence": 0.64,
     "trend": "stable",
     "topFactors": [
-      "Routine operational news \u2014 standard awareness only."
+      "This acquisition could impact the supplier's operational capabilities and capacity, which is important for a staffing/HR",
+      "This acquisition could impact the supplier's ability to meet staffing needs for your organization, as it may lead to cha",
+      "This article indicates a partnership between RC Lens and Adecco, a staffing and HR services provider, which may impact t"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.2913,
+    "confidence": 0.4375,
+    "trend": "worsening",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This data leak incident could significantly damage Adecco's reputation and erode trust with clients, leading to potentia",
+      "This article highlights a long-standing partnership between Adecco and Roland-Garros, which may be of interest to supply"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.22,
+    "confidence": 0.35,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article indicates that major staffing firms like Adecco and Manpower may face a ban on temporary work in Tunisia, w"
     ]
   },
   "geopolitical": {
@@ -46,7 +50,7 @@
   "cyber": {
     "score": 0.0,
     "confidence": 0.0,
-    "trend": "stable",
+    "trend": "improving",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."
     ]

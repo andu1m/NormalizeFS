@@ -1,0 +1,57 @@
+{
+  "overall": 0.1647,
+  "overallLabel": "low",
+  "overallConfidence": 0.5885,
+  "financial": {
+    "score": 0.0584,
+    "confidence": 0.85,
+    "trend": "stable",
+    "topFactors": [
+      "Altman Z-Score: 5.04 (safe)",
+      "No public financial filings available for this private company."
+    ]
+  },
+  "operational": {
+    "score": 0.3037,
+    "confidence": 0.64,
+    "trend": "stable",
+    "topFactors": [
+      "This article does not contain any valid risk signals about the supplier. It appears to be a general commentary about org",
+      "This article does not indicate any risk to the supplier, but rather highlights a new delivery service offering by Amazon",
+      "This partnership between AWS and OpenAI is not directly relevant to the supplier's operations or financial health, and i"
+    ]
+  },
+  "reputational": {
+    "score": 0.0,
+    "confidence": 0.0,
+    "trend": "stable",
+    "topFactors": [
+      "No reputational risks detected in recent news coverage."
+    ]
+  },
+  "compliance": {
+    "score": 0.25,
+    "confidence": 0.9,
+    "trend": "stable",
+    "topFactors": [
+      "OpenSanctions match: TRANSPORTES AEREOS UNIDOS SELVA AMAZONICA S.A.",
+      "No compliance issues detected in recent news coverage."
+    ]
+  },
+  "geopolitical": {
+    "score": 0.3,
+    "confidence": 0.45,
+    "trend": "stable",
+    "topFactors": [
+      "Baseline country risk for unknown: 30%"
+    ]
+  },
+  "cyber": {
+    "score": 0.0938,
+    "confidence": 0.23,
+    "trend": "stable",
+    "topFactors": [
+      "Minor cyber activity noted \u2014 maintain standard security protocols."
+    ]
+  }
+}

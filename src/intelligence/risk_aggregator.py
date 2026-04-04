@@ -22,10 +22,11 @@ For signal-driven dimensions:
   3. Normalize:
        raw = weighted_sum / max(N, 1)
      where N = number of relevant signals.
-  4. Apply volume factor:
-       score = min(1.0, raw × 0.85 + N × 0.03)
-     The 0.03 per-signal bonus reflects that more independent sources
-     confirming risk are worse than a single mention.
+  4. Apply volume factor with severity-aware damping:
+       damping = 0.95 (critical) | 0.90 (high) | 0.85 (medium) | 0.75 (low)
+       score = min(1.0, raw × damping + N × 0.05)
+     The 0.05 per-signal bonus reflects that more independent sources
+     confirming risk compound the evidence meaningfully.
 
 Special dimension logic:
   - Financial: blends Altman Z-Score (if available) with signal score.
@@ -52,7 +53,13 @@ Special overrides:
 
 === OVERALL SCORE ===
 
-  overall = Σ (dimension_score × category_weight)
+  weighted_sum = Σ (dimension_score × category_weight)
+  max_dim      = max(dimension_scores)
+  overall      = 0.75 × weighted_sum + 0.25 × max_dim
+
+  The max-dimension component ensures that a single severe dimension (e.g.
+  critical compliance risk for a supplier with fraud allegations) cannot be
+  averaged away to zero by four other dimensions with no signals.
 
   Weights are category-specific (IT suppliers weight cyber higher, industrial
   suppliers weight operational higher, etc.) from supplier_categories.py.
@@ -79,6 +86,16 @@ _SEVERITY_WEIGHT = {
     "low": 0.15,
 }
 
+# Damping applied to raw score before volume bonus.
+# Lower damping for high-severity signals so critical evidence is not
+# excessively smoothed out by the averaging step.
+_SEVERITY_DAMPING = {
+    "critical": 0.95,
+    "high": 0.90,
+    "medium": 0.85,
+    "low": 0.75,
+}
+
 
 def _severity_weight(sev: str) -> float:
     """Map severity label to numeric weight [0, 1]."""
@@ -95,10 +112,16 @@ def _compute_signal_score(signals: list[Signal]) -> float:
 
     Formula:
       raw = Σ(severity_weight × sourceCredibility) / N
-      score = min(1.0, raw × 0.85 + N × 0.03)
+      score = min(1.0, raw × damping + N × 0.05)
 
-    The 0.03 per-signal volume bonus reflects that more independent
-    negative mentions compound the risk.
+    Damping is severity-aware: critical signals are dampened less than low ones
+    so that strong independent evidence compounds more aggressively.
+
+    Damping factors by dominant severity:
+      critical → 0.95   high → 0.90   medium → 0.85   low → 0.75
+
+    The 0.05 per-signal volume bonus (raised from 0.03) reflects that more
+    independent sources confirming the same risk compound it meaningfully.
     """
     if not signals:
         return 0.0
@@ -109,7 +132,12 @@ def _compute_signal_score(signals: list[Signal]) -> float:
         for s in signals
     )
     raw = weighted_sum / max(n, 1)
-    score = min(1.0, raw * 0.85 + n * 0.03)
+
+    # Use the dominant (highest-weighted) signal to pick the damping factor
+    dominant = max(signals, key=lambda s: _severity_weight(s.severity))
+    damping = _SEVERITY_DAMPING.get(dominant.severity, 0.85)
+
+    score = min(1.0, raw * damping + n * 0.05)
     return round(score, 4)
 
 
@@ -377,10 +405,12 @@ def aggregate(
         "cyber": cyber,
     }
 
-    overall = round(
-        sum(dimensions[dim].score * weights.get(dim, 0.0) for dim in dimensions),
-        4,
-    )
+    weighted_sum = sum(dimensions[dim].score * weights.get(dim, 0.0) for dim in dimensions)
+    max_dim_score = max(dimensions[dim].score for dim in dimensions)
+
+    # Blend weighted average with worst-case dimension so a single severe
+    # dimension cannot be averaged away by zero-signal dimensions.
+    overall = round(0.75 * weighted_sum + 0.25 * max_dim_score, 4)
 
     # ===== OVERALL CONFIDENCE =====
     # Weighted average of dimension confidences using the same category weights.

@@ -1,7 +1,7 @@
 {
-  "overall": 0.1041,
+  "overall": 0.0814,
   "overallLabel": "low",
-  "overallConfidence": 0.228,
+  "overallConfidence": 0.219,
   "financial": {
     "score": 0.1275,
     "confidence": 0.85,
@@ -12,19 +12,19 @@
     ]
   },
   "operational": {
+    "score": 0.1062,
+    "confidence": 0.23,
+    "trend": "worsening",
+    "topFactors": [
+      "This article is not relevant to the supplier's security services and does not contain any meaningful risk information."
+    ]
+  },
+  "reputational": {
     "score": 0.0,
     "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
-    ]
-  },
-  "reputational": {
-    "score": 0.3875,
-    "confidence": 0.39,
-    "trend": "stable",
-    "topFactors": [
-      "Reputational concerns raised \u2014 review supplier relationship policies. For a security services provider, this indicates o"
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {

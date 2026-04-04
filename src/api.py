@@ -11,18 +11,18 @@ Endpoints:
   GET  /api/changes            — all change events (date-sorted)
   GET  /api/health             — status check
 """
+from dotenv import load_dotenv
+load_dotenv()  # Must run before any src.* imports so os.getenv() reads .env values
+
 import os
 import uuid
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from dotenv import load_dotenv
 
 from src.pipeline import run_pipeline, run_single_supplier
 from src.domain.models import SupplierReport
 from src.data.watchlist import load_watchlist, save_to_watchlist
-
-load_dotenv()
 
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",

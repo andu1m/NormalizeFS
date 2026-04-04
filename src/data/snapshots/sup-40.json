@@ -1,39 +1,45 @@
 {
-  "overall": 0.0466,
-  "overallLabel": "low",
-  "overallConfidence": 0.202,
+  "overall": 0.405,
+  "overallLabel": "medium",
+  "overallConfidence": 0.3919,
   "financial": {
-    "score": 0.1252,
-    "confidence": 0.7249,
+    "score": 0.253,
+    "confidence": 0.7873,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 152.27 (safe)",
-      "Moderate financial concerns \u2014 monitor closely for escalation.",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "Severe financial distress detected \u2014 evaluate alternative suppliers immediately. For an IT/software supplier, this indic",
+      "This article suggests that Palantir, a key supplier, is performing better financially than its peers, which could impact",
+      "Palantir's financial performance and stability are important factors for supply chain managers to consider when evaluati"
     ]
   },
   "operational": {
-    "score": 0.0938,
-    "confidence": 0.23,
-    "trend": "stable",
+    "score": 0.7664,
+    "confidence": 0.6472,
+    "trend": "worsening",
     "topFactors": [
-      "Routine operational news \u2014 standard awareness only."
+      "This article presents an optimistic opinion about Palantir's business outlook, which may not reflect the operational ris",
+      "This partnership between Fedrigoni and Palantir could indicate operational changes and potential disruptions in Fedrigon",
+      "This lawsuit indicates potential operational risks and disruptions to the supplier's business, which could impact the re"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.4662,
+    "confidence": 0.5932,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "Major reputational crisis \u2014 associating with this supplier carries significant brand risk. For an IT/software supplier, ",
+      "Reputational concerns raised \u2014 review supplier relationship policies. For an IT/software supplier, this indicates data a",
+      "This article is an opinion piece by a media personality about a potential name change for the supplier, which is not a s"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.4325,
+    "confidence": 0.37,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "Compliance violation could result in legal exposure for your organization. For an IT/software supplier, this indicates d",
+      "This lawsuit against Palantir, a major AI software supplier, could indicate potential compliance issues or legal dispute"
     ]
   },
   "geopolitical": {
@@ -41,13 +47,13 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {
     "score": 0.0,
     "confidence": 0.0,
-    "trend": "stable",
+    "trend": "improving",
     "topFactors": [
       "No cyber incidents detected in recent news coverage."
     ]

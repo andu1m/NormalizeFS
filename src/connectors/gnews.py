@@ -4,6 +4,7 @@ Fetches articles from the Google News RSS feed and enriches them with CRED-1 cre
 """
 import urllib.request
 import urllib.parse
+import re
 from xml.etree import ElementTree as ET
 from datetime import datetime, timezone
 import dateutil.parser
@@ -55,10 +56,14 @@ class GNewsConnector:
 
                 credibility = get_credibility(source_url or link)
 
+                # RSS <description> contains the article snippet; strip HTML tags if present
+                raw_description = item.findtext("description", "") or ""
+                description = re.sub(r"<[^>]+>", " ", raw_description).strip() or title
+
                 enriched.append({
                     "title": title,
-                    "description": title, 
-                    "content": title,
+                    "description": description,
+                    "content": description,
                     "url": link,
                     "publishedAt": publishedAt,
                     "sourceName": source_name,

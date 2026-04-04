@@ -1,5 +1,5 @@
 {
-  "overall": 0.013,
+  "overall": 0.0423,
   "overallLabel": "low",
   "overallConfidence": 0.045,
   "financial": {
@@ -39,7 +39,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for GB: 13%"
     ]
   },
   "cyber": {

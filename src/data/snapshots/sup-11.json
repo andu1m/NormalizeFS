@@ -1,39 +1,43 @@
 {
-  "overall": 0.0572,
+  "overall": 0.3898,
   "overallLabel": "low",
-  "overallConfidence": 0.2455,
+  "overallConfidence": 0.4891,
   "financial": {
-    "score": 0.03,
-    "confidence": 0.85,
+    "score": 0.1465,
+    "confidence": 0.7127,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 7.81 (safe)",
-      "No public financial filings available for this private company."
+      "This supplier has filed for Chapter 7 bankruptcy, indicating significant financial distress that could disrupt supply an",
+      "This article discusses LinkedIn's business model and revenue sources, which is not directly relevant to assessing procur"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.1062,
+    "confidence": 0.35,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The change in LinkedIn's leadership may impact the continuity of service and relationship with the supplier, but does no"
     ]
   },
   "reputational": {
-    "score": 0.4372,
-    "confidence": 0.53,
-    "trend": "stable",
+    "score": 0.5448,
+    "confidence": 0.5713,
+    "trend": "improving",
     "topFactors": [
       "Reputational concerns raised \u2014 review supplier relationship policies. For an IT/software supplier, this indicates data a",
-      "Minor reputational mentions \u2014 unlikely to impact business relationship."
+      "Minor reputational mentions \u2014 unlikely to impact business relationship.",
+      "This article suggests potential reputational risks associated with the LinkedIn co-founder's ties to Jeffrey Epstein, wh"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.7766,
+    "confidence": 0.6827,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This lawsuit alleges that LinkedIn and Google intercepted and misused sensitive health insurance exchange data, which co",
+      "This signals potential legal and regulatory issues with the supplier's business practices, which could disrupt operation",
+      "This article indicates that LinkedIn is facing multiple lawsuits related to data tracking, which could result in financi"
     ]
   },
   "geopolitical": {
@@ -41,15 +45,15 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.1062,
+    "confidence": 0.32,
+    "trend": "worsening",
     "topFactors": [
-      "No cyber incidents detected in recent news coverage."
+      "This article indicates that LinkedIn has changed its default data usage policy to allow the use of user data for AI, whi"
     ]
   }
 }

@@ -1,14 +1,14 @@
 {
-  "overall": 0.0579,
+  "overall": 0.0897,
   "overallLabel": "low",
-  "overallConfidence": 0.1601,
+  "overallConfidence": 0.1925,
   "financial": {
-    "score": 0.2645,
-    "confidence": 0.688,
+    "score": 0.215,
+    "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.06 (grey zone)",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "No public financial filings available for this private company."
     ]
   },
   "operational": {

@@ -4,6 +4,11 @@ into structured Signal objects matching the frontend contract.
 
 Category-aware: adjusts severity and relevance based on the supplier's
 business category (IT, industrial, security, etc.).
+
+An article may produce signals in MORE THAN ONE category when its text
+strongly matches multiple keyword sets. This correctly propagates a single
+event (e.g. bank fraud) into all dimensions it affects (compliance,
+financial, reputational) rather than forcing a single-winner classification.
 """
 import uuid
 import re
@@ -21,6 +26,10 @@ _CATEGORY_KEYWORDS: dict[str, list[str]] = {
         "stock", "share price", "dividend", "liquidity", "cash flow",
         "write-off", "impairment", "audit", "sec filing", "investor",
         "market cap", "valuation", "funding", "ipo", "delisted",
+        # financial-crime terms that also carry direct financial risk
+        "fraud", "embezzlement", "misappropriation", "asset freeze",
+        "frozen accounts", "accounting irregularity", "insolvency",
+        "financial crime", "fictitious transactions", "bank fraud",
     ],
     "operational": [
         "factory", "shutdown", "strike", "supply chain", "production",
@@ -42,6 +51,7 @@ _CATEGORY_KEYWORDS: dict[str, list[str]] = {
         "tax evasion", "money laundering", "fraud", "indictment",
         "watchlist", "blacklist", "esg", "environmental",
         "sec inquiry", "fda warning", "gdpr", "ftc",
+        "fraudulent", "criminal charges", "arrested", "convicted",
     ],
     "geopolitical": [
         "war", "conflict", "political", "government", "tariff",
@@ -57,16 +67,22 @@ _CATEGORY_KEYWORDS: dict[str, list[str]] = {
     ],
 }
 
+# Minimum match strength for a category to produce a signal.
+# Primary category (highest count) always qualifies; secondary categories
+# need at least this strength so purely tangential mentions are ignored.
+_SECONDARY_CATEGORY_THRESHOLD = 0.15
+
 _SEVERITY_KEYWORDS: dict[str, list[str]] = {
     "critical": [
         "bankruptcy", "shutdown", "sanctions", "indictment", "breach",
         "ransomware", "suspended", "halted", "collapsed", "fraud",
-        "fatal", "explosion", "criminal", "arrested",
+        "fatal", "explosion", "criminal", "arrested", "convicted",
+        "fraudulent", "asset freeze", "frozen accounts",
     ],
     "high": [
         "lawsuit", "investigation", "downgrade", "strike", "recall",
         "scandal", "violation", "fine", "layoff", "accused",
-        "warning letter", "class action", "probe",
+        "warning letter", "class action", "probe", "allegation",
     ],
     "medium": [
         "concern", "delay", "declining", "warning", "review",
@@ -90,19 +106,18 @@ _EPISTEMIC_OPINION_INDICATORS = [
 ]
 
 
-def _match_keywords(text: str, keyword_map: dict[str, list[str]]) -> tuple[str, float]:
-    """Find best matching category from keyword map. Returns (category, match_strength)."""
+def _score_all_categories(text: str) -> dict[str, float]:
+    """
+    Score every category against the text and return a {category: strength} dict.
+    strength = min(keyword_count / 3, 1.0) — same normalisation as before.
+    """
     text_lower = text.lower()
-    best_category = ""
-    best_score = 0
-
-    for category, keywords in keyword_map.items():
+    scores: dict[str, float] = {}
+    for category, keywords in _CATEGORY_KEYWORDS.items():
         count = sum(1 for kw in keywords if kw in text_lower)
-        if count > best_score:
-            best_score = count
-            best_category = category
-
-    return best_category, min(best_score / 3.0, 1.0)  # Normalize to 0-1
+        if count > 0:
+            scores[category] = min(count / 3.0, 1.0)
+    return scores
 
 
 def _classify_source_type(source_name: str, url: str) -> str:
@@ -162,6 +177,15 @@ def _apply_category_severity_boost(
 
     rank_to_severity = {0: "low", 1: "medium", 2: "high", 3: "critical"}
     return rank_to_severity[best_rank]
+
+
+def _get_base_severity(text: str) -> str:
+    """Determine severity from keyword matches across severity tiers."""
+    text_lower = text.lower()
+    for severity in ("critical", "high", "medium"):
+        if any(kw in text_lower for kw in _SEVERITY_KEYWORDS[severity]):
+            return severity
+    return "low"
 
 
 def _generate_why_it_matters(
@@ -226,52 +250,21 @@ def _generate_why_it_matters(
     return base
 
 
-def classify(
+def _build_signal(
     article: dict,
     supplier_id: str,
-    category: str = "other",
-) -> Signal | None:
-    """
-    Classify a raw GNews article into a structured Signal.
-    Returns None if the article is deemed noise (no category match).
-
-    Args:
-        article: Raw enriched article dict from GNewsConnector
-        supplier_id: Internal supplier ID (e.g., "sup-1")
-        category: Business category slug (e.g., "it_software")
-    """
+    signal_category: str,
+    severity: str,
+    relevance: float,
+    epistemic: str,
+    epistemic_conf: float,
+    source_type: str,
+    why: str,
+) -> Signal:
+    """Assemble a Signal object from pre-computed fields."""
     title = article.get("title", "")
     description = article.get("description", "")
-    content = article.get("content", "")
-    full_text = f"{title} {description} {content}"
-
-    # Step 1: Determine category
-    signal_category, category_strength = _match_keywords(full_text, _CATEGORY_KEYWORDS)
-    if not signal_category or category_strength < 0.1:
-        return None
-
-    # Step 2: Determine severity (base + category boost)
-    severity_match, severity_strength = _match_keywords(full_text, _SEVERITY_KEYWORDS)
-    severity = severity_match if severity_match else "low"
-    severity = _apply_category_severity_boost(full_text, severity, category)
-
-    # Step 3: Classify epistemic status
-    epistemic, epistemic_conf = _classify_epistemic(full_text)
-
-    # Step 4: Source type
-    source_type = _classify_source_type(
-        article.get("sourceName", ""),
-        article.get("url", "")
-    )
-
-    # Step 5: Relevance score (category strength + source credibility)
     source_cred = article.get("sourceCredibility", 0.5)
-    relevance = min(1.0, (category_strength * 0.6 + source_cred * 0.4))
-
-    # Step 6: Generate explanation
-    why = _generate_why_it_matters(signal_category, severity, title, category)
-
-    # Step 7: Parse date
     raw_date = article.get("publishedAt", "")
     try:
         date_str = datetime.fromisoformat(raw_date.replace("Z", "+00:00")).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -295,3 +288,86 @@ def classify(
         epistemicConfidence=round(epistemic_conf, 2),
         whyItMatters=why,
     )
+
+
+def classify(
+    article: dict,
+    supplier_id: str,
+    category: str = "other",
+) -> list[Signal]:
+    """
+    Classify a raw GNews article into one or more structured Signals.
+
+    Returns a list (possibly empty if the article is noise). A single article
+    can produce signals in multiple risk categories when its text strongly
+    matches more than one keyword set — e.g. a bank-fraud article will produce
+    signals for both 'compliance' and 'financial' and 'reputational'.
+
+    Args:
+        article: Raw enriched article dict from GNewsConnector
+        supplier_id: Internal supplier ID (e.g., "sup-1")
+        category: Business category slug (e.g., "it_software")
+    """
+    title = article.get("title", "")
+    description = article.get("description", "")
+    content = article.get("content", "")
+    full_text = f"{title} {description} {content}"
+
+    # Score all categories against full article text
+    category_scores = _score_all_categories(full_text)
+    if not category_scores:
+        return []
+
+    # Determine the primary (highest-strength) category
+    primary_category = max(category_scores, key=lambda c: category_scores[c])
+    primary_strength = category_scores[primary_category]
+
+    # Collect all categories to produce signals for:
+    # - Always include primary
+    # - Include any secondary category that meets the threshold
+    matched_categories: list[tuple[str, float]] = []
+    for cat, strength in category_scores.items():
+        if cat == primary_category:
+            matched_categories.append((cat, strength))
+        elif strength >= _SECONDARY_CATEGORY_THRESHOLD:
+            matched_categories.append((cat, strength))
+
+    if not matched_categories:
+        return []
+
+    # Shared classification for the article
+    base_severity = _get_base_severity(full_text)
+    # Apply category boost using the primary category (supplier's domain)
+    severity = _apply_category_severity_boost(full_text, base_severity, category)
+    epistemic, epistemic_conf = _classify_epistemic(full_text)
+    source_type = _classify_source_type(
+        article.get("sourceName", ""),
+        article.get("url", "")
+    )
+    source_cred = article.get("sourceCredibility", 0.5)
+
+    signals: list[Signal] = []
+    for sig_category, strength in matched_categories:
+        # Secondary categories get a proportionally lower relevance score
+        # to reflect that the article is primarily about the primary category.
+        if sig_category == primary_category:
+            relevance = min(1.0, strength * 0.6 + source_cred * 0.4)
+        else:
+            # Discount secondary matches so they don't overshadow primary signals
+            relevance = min(1.0, (strength * 0.6 + source_cred * 0.4) * 0.75)
+
+        why = _generate_why_it_matters(sig_category, severity, title, category)
+
+        signals.append(_build_signal(
+            article=article,
+            supplier_id=supplier_id,
+            signal_category=sig_category,
+            severity=severity,
+            relevance=relevance,
+            epistemic=epistemic,
+            epistemic_conf=epistemic_conf,
+            source_type=source_type,
+            why=why,
+        ))
+
+    return signals

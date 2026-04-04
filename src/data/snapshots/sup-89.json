@@ -1,7 +1,7 @@
 {
-  "overall": 0.0228,
+  "overall": 0.3228,
   "overallLabel": "low",
-  "overallConfidence": 0.1925,
+  "overallConfidence": 0.5354,
   "financial": {
     "score": 0.0764,
     "confidence": 0.85,
@@ -12,27 +12,33 @@
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.5302,
+    "confidence": 0.6663,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This partnership between Palantir and Accenture Federal Services could impact the operational capabilities and service d",
+      "This partnership between Accenture and Palantir to modernize the U.S. government with AI could impact the operational ca",
+      "This contract award indicates that Accenture Federal Services has been selected to support the modernization of the Depa"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.37,
+    "confidence": 0.575,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This lawsuit alleges gender bias in Accenture's diversity hiring practices, which could damage the company's reputation ",
+      "This settlement indicates potential issues with Accenture's diversity, equity, and inclusion (DEI) practices, which coul",
+      "This article indicates that Accenture, a major IT services provider, was involved in a sex discrimination lawsuit relate"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.2492,
+    "confidence": 0.49,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "Significant lobbying expenditures by a major IT services supplier may indicate increased regulatory or compliance risks ",
+      "This article is about Marriott winning an appeal to block a class action lawsuit over a data breach, which is not direct",
+      "This article indicates that the 4th Circuit Court of Appeals has again denied class certification for lawsuits related t"
     ]
   },
   "geopolitical": {
@@ -40,15 +46,15 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.22,
+    "confidence": 0.32,
     "trend": "stable",
     "topFactors": [
-      "No cyber incidents detected in recent news coverage."
+      "This announcement indicates that Accenture Federal Services is enhancing its cybersecurity offerings for the government,"
     ]
   }
 }

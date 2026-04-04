@@ -13,10 +13,13 @@ from datetime import datetime
 from pathlib import Path
 from src.domain.models import Signal
 
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
-OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "anthropic/claude-3-haiku")
+# Read lazily inside llm_classify() so load_dotenv() in api.py always runs first.
+# OpenRouter model IDs do NOT use date suffixes (e.g. "anthropic/claude-3-haiku", not "...-20240307").
+# Override via OPENROUTER_MODEL in .env.
+_DEFAULT_MODEL = "anthropic/claude-3-haiku"
 
-_CACHE_DIR = Path(__file__).parent.parent.parent / "data" / "llm_cache"
+# Cache lives alongside the other data caches in src/data/
+_CACHE_DIR = Path(__file__).parent.parent / "data" / "llm_cache"
 
 
 def llm_classify(article: dict, supplier_id: str, category: str = "other") -> Signal | None:
@@ -28,7 +31,11 @@ def llm_classify(article: dict, supplier_id: str, category: str = "other") -> Si
     - The LLM determines the article is noise
     - Any API error occurs
     """
-    if not OPENROUTER_API_KEY:
+    # Read lazily so load_dotenv() in api.py always wins regardless of import order
+    api_key = os.getenv("OPENROUTER_API_KEY", "")
+    model = os.getenv("OPENROUTER_MODEL", _DEFAULT_MODEL)
+
+    if not api_key:
         return None
 
     title = article.get("title", "")
@@ -76,13 +83,15 @@ If it is noise, return:
         response = requests.post(
             "https://openrouter.ai/api/v1/chat/completions",
             headers={
-                "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+                "Authorization": f"Bearer {api_key}",
                 "Content-Type": "application/json"
             },
             json={
-                "model": OPENROUTER_MODEL,
+                "model": model,
                 "temperature": 0.1,
-                "response_format": {"type": "json_object"},
+                # response_format is intentionally omitted: it is an OpenAI-specific
+                # parameter that Claude and most OpenRouter models reject with 400.
+                # The system prompt already instructs strict JSON output.
                 "messages": [
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": f"Supplier Category: {category}\n\nArticle Text:\n{full_text}"}
@@ -90,7 +99,9 @@ If it is noise, return:
             },
             timeout=15
         )
-        response.raise_for_status()
+        if not response.ok:
+            print(f"  [LLM] HTTP {response.status_code}: {response.text[:200]}")
+            return None
 
         result_json = response.json()
         content_str = result_json["choices"][0]["message"]["content"]
@@ -124,8 +135,12 @@ If it is noise, return:
 
         return _build_signal(article, supplier_id, data)
 
+    except requests.exceptions.RequestException as e:
+        body = e.response.text[:200] if hasattr(e, "response") and e.response is not None else ""
+        print(f"  [LLM] Request error: {e} {body}")
+        return None
     except Exception as e:
-        print(f"  [LLM] Error calling OpenRouter: {e}")
+        print(f"  [LLM] Unexpected error: {e}")
         return None
 
 

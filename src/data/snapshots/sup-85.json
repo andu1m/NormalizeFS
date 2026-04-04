@@ -1,7 +1,7 @@
 {
-  "overall": 0.0343,
+  "overall": 0.0402,
   "overallLabel": "low",
-  "overallConfidence": 0.227,
+  "overallConfidence": 0.1925,
   "financial": {
     "score": 0.0764,
     "confidence": 0.85,
@@ -12,11 +12,11 @@
     ]
   },
   "operational": {
-    "score": 0.0938,
-    "confidence": 0.23,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Routine operational news \u2014 standard awareness only."
+      "No operational issues detected in recent news coverage."
     ]
   },
   "reputational": {

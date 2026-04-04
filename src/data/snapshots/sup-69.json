@@ -1,22 +1,26 @@
 {
-  "overall": 0.154,
+  "overall": 0.3102,
   "overallLabel": "low",
-  "overallConfidence": 0.2641,
+  "overallConfidence": 0.4665,
   "financial": {
-    "score": 0.389,
-    "confidence": 0.6925,
+    "score": 0.4221,
+    "confidence": 0.721,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 1.27 (distress)",
+      "The article expresses an opinion that the supplier's stock price may have risen too quickly, which could indicate financ",
+      "The article suggests that the supplier's use of debt is reasonable, which indicates a low financial risk that may not si",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.2903,
+    "confidence": 0.56,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This indicates potential operational disruptions for the supplier, as they may be forced to relocate or cease operations",
+      "This article is about an awards ceremony for the hotel industry in India, which is not directly relevant to the supply c",
+      "The article suggests that Leela Hotels has ambitious expansion plans despite the ongoing conflict in West Asia, which co"
     ]
   },
   "reputational": {
@@ -28,11 +32,13 @@
     ]
   },
   "compliance": {
-    "score": 0.0938,
-    "confidence": 0.23,
+    "score": 0.3563,
+    "confidence": 0.646,
     "trend": "stable",
     "topFactors": [
-      "Routine regulatory activity \u2014 no action required."
+      "This legal dispute indicates potential compliance issues that could disrupt the supplier's operations and ability to ful",
+      "This legal dispute between the supplier HLV Limited and the Airports Authority of India could indicate compliance issues",
+      "This article discusses a Supreme Court ruling on interest rates in arbitration agreements, which is relevant for ensurin"
     ]
   },
   "geopolitical": {
@@ -40,7 +46,8 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for IN: 38%"
+      "Geopolitical headwinds may disrupt Leela Hotels' operations and expansion plans, potentially impacting supply chain reli",
+      "Geopolitical shifts may impact the supplier's ability to operate and expand its luxury hotel business, which could disru"
     ]
   },
   "cyber": {

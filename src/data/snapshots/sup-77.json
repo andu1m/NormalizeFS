@@ -1,37 +1,43 @@
 {
-  "overall": 0.2945,
-  "overallLabel": "low",
-  "overallConfidence": 0.2655,
+  "overall": 0.7345,
+  "overallLabel": "high",
+  "overallConfidence": 0.4842,
   "financial": {
-    "score": 0.515,
-    "confidence": 0.39,
+    "score": 1.0,
+    "confidence": 0.5971,
     "trend": "stable",
     "topFactors": [
-      "Severe financial distress detected \u2014 evaluate alternative suppliers immediately. For a professional services firm, this "
+      "Severe financial distress detected \u2014 evaluate alternative suppliers immediately. For a professional services firm, this ",
+      "This indicates that the supplier has been formally classified as committing fraud, which poses a significant financial a",
+      "This indicates that the supplier's financial health and reputation are at risk, which could disrupt service delivery and"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.22,
+    "confidence": 0.35,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "The supplier has made significant operational changes that could disrupt service delivery and impact the timely completi"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.42,
+    "confidence": 0.515,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article indicates that the supplier's founder, Anil Ambani, has been involved in fraud proceedings, which could pos",
+      "If the supplier's leadership has been classified as fraudulent, it poses a significant reputational risk that could impa",
+      "The article indicates that Anil Ambani, a key figure associated with the supplier, has received interim relief from the "
     ]
   },
   "compliance": {
-    "score": 0.575,
-    "confidence": 0.55,
+    "score": 1.0,
+    "confidence": 0.595,
     "trend": "stable",
     "topFactors": [
-      "Compliance violation could result in legal exposure for your organization. For a professional services firm, this indica"
+      "Compliance violation could result in legal exposure for your organization. For a professional services firm, this indica",
+      "This indicates that the supplier's bank accounts have been tagged as fraudulent by multiple banks, which could disrupt t",
+      "This indicates that the supplier's owner, Anil Ambani, has had his accounts tagged as fraudulent by banks, which could p"
     ]
   },
   "geopolitical": {
@@ -39,7 +45,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for IN: 38%"
     ]
   },
   "cyber": {

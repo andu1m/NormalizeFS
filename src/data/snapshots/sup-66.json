@@ -1,13 +1,13 @@
 {
-  "overall": 0.0356,
+  "overall": 0.0431,
   "overallLabel": "low",
-  "overallConfidence": 0.0915,
+  "overallConfidence": 0.0225,
   "financial": {
-    "score": 0.0938,
-    "confidence": 0.23,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Minor financial activity noted \u2014 no immediate action required."
+      "No financial data available \u2014 no ticker mapped and no financial news found."
     ]
   },
   "operational": {
@@ -19,11 +19,11 @@
     ]
   },
   "reputational": {
-    "score": 0.0938,
-    "confidence": 0.23,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Minor reputational mentions \u2014 unlikely to impact business relationship."
+      "No reputational risks detected in recent news coverage."
     ]
   },
   "compliance": {
@@ -39,7 +39,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {

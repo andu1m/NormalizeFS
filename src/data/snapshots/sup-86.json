@@ -1,7 +1,7 @@
 {
-  "overall": 0.0077,
+  "overall": 0.0436,
   "overallLabel": "low",
-  "overallConfidence": 0.0225,
+  "overallConfidence": 0.075,
   "financial": {
     "score": 0.0,
     "confidence": 0.0,
@@ -27,19 +27,19 @@
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.1062,
+    "confidence": 0.35,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article discusses the ECB's partnership with 70 private-sector firms to develop a digital euro, which may impact th"
     ]
   },
   "geopolitical": {
-    "score": 0.1537,
+    "score": 0.11,
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for AT: 11%"
     ]
   },
   "cyber": {

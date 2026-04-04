@@ -1,38 +1,43 @@
 {
-  "overall": 0.0962,
+  "overall": 0.2284,
   "overallLabel": "low",
-  "overallConfidence": 0.3141,
+  "overallConfidence": 0.4818,
   "financial": {
-    "score": 0.03,
-    "confidence": 0.85,
+    "score": 0.1465,
+    "confidence": 0.715,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 10.95 (safe)",
-      "No public financial filings available for this private company."
+      "This article suggests that Spotify's 'bundling' move could significantly impact the revenue of music publishers, which c",
+      "This indicates a routine financial transaction related to an officer's restricted stock unit (RSU) tax obligations, whic"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.2169,
+    "confidence": 0.43,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article suggests that Spotify may be engaging in unfair practices that disadvantage other artists, which could lead",
+      "This purchase of a rowhouse by Spotify is unlikely to have a significant impact on the supplier's ability to provide adv"
     ]
   },
   "reputational": {
-    "score": 0.4914,
-    "confidence": 0.3775,
+    "score": 0.27,
+    "confidence": 0.4,
     "trend": "stable",
     "topFactors": [
-      "Reputational concerns raised \u2014 review supplier relationship policies."
+      "If the allegations of fake streams are true, it could damage Spotify's reputation and lead to legal liabilities, which c",
+      "This news article suggests that Spotify's core product offering of personalized music recommendations may be misleading,"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.3169,
+    "confidence": 0.56,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article suggests that Spotify's growth may be driven by practices that undercut songwriters, which could pose compl",
+      "This lawsuit against Spotify could lead to regulatory scrutiny and potential fines or penalties for the supplier, which ",
+      "This article indicates that Eminem's publisher and Spotify were able to resolve a copyright dispute, which suggests the "
     ]
   },
   "geopolitical": {

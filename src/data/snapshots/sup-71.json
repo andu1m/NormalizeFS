@@ -1,12 +1,13 @@
 {
-  "overall": 0.0532,
+  "overall": 0.1736,
   "overallLabel": "low",
-  "overallConfidence": 0.1005,
+  "overallConfidence": 0.1365,
   "financial": {
-    "score": 0.1537,
-    "confidence": 0.39,
+    "score": 0.2169,
+    "confidence": 0.37,
     "trend": "stable",
     "topFactors": [
+      "The auditor's findings on Infosys' financial performance in Q3 and the first 9 months of FY2025 could indicate potential",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
@@ -19,11 +20,12 @@
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.1562,
+    "confidence": 0.4,
+    "trend": "worsening",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This article is a press release about a company being recognized as a great workplace, which does not indicate any signi",
+      "This article highlights the supplier's recognition as a great workplace for women, which could signal positive employee "
     ]
   },
   "compliance": {

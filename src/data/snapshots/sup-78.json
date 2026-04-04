@@ -1,7 +1,7 @@
 {
-  "overall": 0.0075,
+  "overall": 0.1147,
   "overallLabel": "low",
-  "overallConfidence": 0.0225,
+  "overallConfidence": 0.14,
   "financial": {
     "score": 0.0,
     "confidence": 0.0,
@@ -11,11 +11,13 @@
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.2492,
+    "confidence": 0.47,
     "trend": "stable",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition could lead to operational changes or disruptions in the supplier's business, which may impact the relia",
+      "This article does not indicate any significant operational risks for the supplier, but rather suggests potential growth ",
+      "This article describes a product offering from Keyence, a supplier of measurement systems, which is not a significant ri"
     ]
   },
   "reputational": {
@@ -39,7 +41,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for US: 15%"
     ]
   },
   "cyber": {

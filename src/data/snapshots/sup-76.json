@@ -1,13 +1,15 @@
 {
-  "overall": 0.0437,
+  "overall": 0.1595,
   "overallLabel": "low",
-  "overallConfidence": 0.0845,
+  "overallConfidence": 0.1517,
   "financial": {
-    "score": 0.1237,
-    "confidence": 0.31,
+    "score": 0.335,
+    "confidence": 0.646,
     "trend": "stable",
     "topFactors": [
-      "Minor financial activity noted \u2014 no immediate action required."
+      "The labor code charge that trimmed Sonata Software's profits could indicate financial risks and operational challenges t",
+      "The article indicates that Sonata Software's consolidated profit after tax (PAT) grew by 10% quarter-over-quarter and th",
+      "The strong financial performance of Sonata Software indicates it is a stable and growing supplier, which is positive for"
     ]
   },
   "operational": {

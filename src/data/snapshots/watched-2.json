@@ -1,37 +1,40 @@
 {
-  "overall": 0.0477,
-  "overallLabel": "low",
-  "overallConfidence": 0.076,
+  "overall": 0.4442,
+  "overallLabel": "medium",
+  "overallConfidence": 0.3249,
   "financial": {
     "score": 0.0,
     "confidence": 0.0,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "No financial data available \u2014 no ticker mapped and no financial news found."
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.2063,
+    "confidence": 0.47,
     "trend": "improving",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article indicates that Bitdefender will continue to provide antimalware support for Windows 10 until October 2026, ",
+      "This article discusses a software update for Bitdefender's GravityZone product, which is not directly relevant to the su",
+      "A ransomware attack on a beer supplier could potentially disrupt the supply of a popular beverage, but the impact seems "
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.2913,
+    "confidence": 0.43,
     "trend": "improving",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "This lawsuit and the company's response could negatively impact Roblox's reputation and brand, which could lead to loss ",
+      "This news article indicates that Bitdefender, a cybersecurity company, has extended its partnership with Scuderia Ferrar"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "improving",
+    "score": 0.22,
+    "confidence": 0.29,
+    "trend": "worsening",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "If true, this could indicate a breach of privacy and data security commitments made by the supplier, which could pose co"
     ]
   },
   "geopolitical": {
@@ -39,16 +42,17 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for unknown: 30%"
     ]
   },
   "cyber": {
-    "score": 0.1769,
-    "confidence": 0.31,
-    "trend": "improving",
+    "score": 1.0,
+    "confidence": 0.6338,
+    "trend": "stable",
     "topFactors": [
-      "Cyber hygiene concerns \u2014 request supplier's latest security audit.",
-      "Minor cyber activity noted \u2014 maintain standard security protocols."
+      "Active cyber incident \u2014 supplier's data and systems may be compromised.",
+      "This malvertising campaign targeting Meta (Facebook) users and expanding to Android devices poses a significant cybersec",
+      "This article describes a new advanced persistent threat (APT) framework targeting a Philippine military company, which c"
     ]
   }
 }

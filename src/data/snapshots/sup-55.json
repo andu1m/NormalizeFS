@@ -1,7 +1,7 @@
 {
-  "overall": 0.132,
+  "overall": 0.2499,
   "overallLabel": "low",
-  "overallConfidence": 0.29,
+  "overallConfidence": 0.3623,
   "financial": {
     "score": 0.1431,
     "confidence": 0.85,
@@ -28,11 +28,13 @@
     ]
   },
   "compliance": {
-    "score": 0.3875,
-    "confidence": 0.39,
+    "score": 0.511,
+    "confidence": 0.679,
     "trend": "stable",
     "topFactors": [
-      "Regulatory attention on this supplier \u2014 review contractual indemnification clauses."
+      "This indicates the supplier may have a history of non-compliance with labor laws, which could pose reputational and lega",
+      "This supplier has been fined for failing to pay workers the legally required minimum wage, which indicates a compliance ",
+      "This supplier may have a history of non-compliance with labor laws, which could pose significant reputational and legal "
     ]
   },
   "geopolitical": {
@@ -40,7 +42,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Background geopolitical activity \u2014 standard monitoring sufficient."
+      "Baseline country risk for GB: 13%"
     ]
   },
   "cyber": {

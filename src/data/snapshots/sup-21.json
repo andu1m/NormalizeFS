@@ -1,7 +1,7 @@
 {
-  "overall": 0.0835,
+  "overall": 0.0715,
   "overallLabel": "low",
-  "overallConfidence": 0.107,
+  "overallConfidence": 0.125,
   "financial": {
     "score": 0.0,
     "confidence": 0.0,
@@ -11,11 +11,12 @@
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.1562,
+    "confidence": 0.4,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article indicates that Edenred France, a supplier of employee benefits, has moved into a new building, which may im",
+      "This article discusses a regulatory change in France related to meal vouchers, which may impact the operations of Edenre"
     ]
   },
   "reputational": {
@@ -27,11 +28,11 @@
     ]
   },
   "compliance": {
-    "score": 0.3575,
-    "confidence": 0.31,
+    "score": 0.0,
+    "confidence": 0.0,
     "trend": "stable",
     "topFactors": [
-      "Regulatory attention on this supplier \u2014 review contractual indemnification clauses."
+      "No compliance issues detected in recent news coverage."
     ]
   },
   "geopolitical": {

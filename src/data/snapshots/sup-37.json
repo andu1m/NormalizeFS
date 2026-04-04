@@ -1,7 +1,7 @@
 {
-  "overall": 0.0921,
+  "overall": 0.2253,
   "overallLabel": "low",
-  "overallConfidence": 0.196,
+  "overallConfidence": 0.4528,
   "financial": {
     "score": 0.1275,
     "confidence": 0.85,
@@ -12,27 +12,31 @@
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.2063,
+    "confidence": 0.48,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This article indicates that the security officers at Harvard have ratified a new union contract, which could impact the ",
+      "The retirement of the Helena City Manager may impact the operations and continuity of the security services supplier, bu",
+      "This article discusses California labor laws around split shifts, which is not directly relevant to the supplier's secur"
     ]
   },
   "reputational": {
-    "score": 0.3275,
-    "confidence": 0.23,
+    "score": 0.3575,
+    "confidence": 0.5338,
     "trend": "stable",
     "topFactors": [
-      "Reputational concerns raised \u2014 review supplier relationship policies. For a security services provider, this indicates o"
+      "This incident indicates that the supplier has failed to maintain appropriate security and privacy safeguards, which coul",
+      "This article indicates that Securitas, a major security services provider, has faced legal challenges related to sexual ",
+      "This article discusses an unrelated criminal case and does not contain any information relevant to the supplier's securi"
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.1062,
+    "confidence": 0.26,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article about lawsuits against the supplier may indicate compliance issues that could disrupt operations or increas"
     ]
   },
   "geopolitical": {

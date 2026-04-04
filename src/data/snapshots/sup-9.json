@@ -1,38 +1,44 @@
 {
-  "overall": 0.0468,
+  "overall": 0.3546,
   "overallLabel": "low",
-  "overallConfidence": 0.22,
+  "overallConfidence": 0.5444,
   "financial": {
-    "score": 0.0838,
-    "confidence": 0.7076,
+    "score": 0.3097,
+    "confidence": 0.7806,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 7.81 (safe)",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "Microsoft's strong cloud and AI performance in the first quarter indicates the company's financial health and ability to",
+      "A significant drop in Microsoft's stock price could indicate financial instability or strategic challenges that could im",
+      "This tax dispute indicates potential financial instability or legal issues with the supplier, which could disrupt their "
     ]
   },
   "operational": {
-    "score": 0.1505,
-    "confidence": 0.373,
+    "score": 0.3563,
+    "confidence": 0.645,
     "trend": "stable",
     "topFactors": [
-      "Routine operational news \u2014 standard awareness only."
+      "This article indicates that Microsoft is expanding its data center capacity in Mount Pleasant, which could impact the op",
+      "This article discusses Microsoft's AI capabilities for retail automation, which is not a valid risk signal for the suppl",
+      "This article describes a partnership between Pantone and Microsoft to leverage AI for creative exploration, which is not"
     ]
   },
   "reputational": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.1456,
+    "confidence": 0.335,
     "trend": "stable",
     "topFactors": [
-      "No reputational risks detected in recent news coverage."
+      "Minor reputational mentions \u2014 unlikely to impact business relationship."
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.4294,
+    "confidence": 0.7186,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This lawsuit alleges that Microsoft's acquisition of OpenAI could lead to anticompetitive practices, which could impact ",
+      "If the allegations are true, it could indicate a compliance risk for organizations using Microsoft Teams, as the unautho",
+      "This antitrust lawsuit against major tech companies could disrupt the supplier's operations and relationships, potential"
     ]
   },
   "geopolitical": {
@@ -44,11 +50,11 @@
     ]
   },
   "cyber": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.365,
+    "confidence": 0.365,
     "trend": "stable",
     "topFactors": [
-      "No cyber incidents detected in recent news coverage."
+      "This zero-day vulnerability in Microsoft SharePoint could allow attackers to gain unauthorized access and compromise the"
     ]
   }
 }

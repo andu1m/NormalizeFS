@@ -1,9 +1,9 @@
 {
-  "overall": 0.06,
+  "overall": 0.2347,
   "overallLabel": "low",
-  "overallConfidence": 0.0685,
+  "overallConfidence": 0.1277,
   "financial": {
-    "score": 0.2,
+    "score": 0.22,
     "confidence": 0.23,
     "trend": "stable",
     "topFactors": [
@@ -11,17 +11,19 @@
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.5744,
+    "confidence": 0.592,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "A major overhaul of the master plan for BGC, a key business district, could disrupt operations and supply chains for com",
+      "This article indicates a positive partnership between the supplier and an academic institution, which could signal opera",
+      "This article suggests potential operational changes at the supplier's facilities, which could impact service delivery an"
     ]
   },
   "reputational": {
     "score": 0.0,
     "confidence": 0.0,
-    "trend": "stable",
+    "trend": "improving",
     "topFactors": [
       "No reputational risks detected in recent news coverage."
     ]
@@ -39,7 +41,7 @@
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Geopolitical developments to watch \u2014 could affect future supply planning."
+      "Baseline country risk for PH: 40%"
     ]
   },
   "cyber": {

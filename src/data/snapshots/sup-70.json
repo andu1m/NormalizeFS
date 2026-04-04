@@ -1,22 +1,26 @@
 {
-  "overall": 0.033,
+  "overall": 0.3585,
   "overallLabel": "low",
-  "overallConfidence": 0.1745,
+  "overallConfidence": 0.5012,
   "financial": {
-    "score": 0.1275,
-    "confidence": 0.76,
+    "score": 0.3773,
+    "confidence": 0.7915,
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96 (safe)",
-      "Minor financial activity noted \u2014 no immediate action required."
+      "This article suggests that Infosys, a major IT services provider, is optimistic about a rebound in IT spending, which co",
+      "The strong revenue outlook and price target hike for Infosys, a major IT services provider, suggests the company is perf",
+      "This indicates that Infosys, a major IT services provider, is seeing increased technology spending from its clients, whi"
     ]
   },
   "operational": {
-    "score": 0.0,
-    "confidence": 0.0,
-    "trend": "stable",
+    "score": 0.3356,
+    "confidence": 0.581,
+    "trend": "worsening",
     "topFactors": [
-      "No operational issues detected in recent news coverage."
+      "This acquisition signals Infosys' strategic expansion into the Australian market, which could impact the company's opera",
+      "This indicates potential operational instability at the supplier, which could disrupt the supply of critical IT software",
+      "The LPG shortage may disrupt the operations of the IT giants, potentially impacting their ability to deliver services to"
     ]
   },
   "reputational": {
@@ -28,27 +32,29 @@
     ]
   },
   "compliance": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.4486,
+    "confidence": 0.7034,
     "trend": "stable",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "This article indicates that the supplier's business model may be impacted by new regulations around H-1B visas, which co",
+      "This article suggests potential legal issues and compliance risks for Infosys, which could disrupt their operations and ",
+      "This settlement indicates potential legal and compliance risks associated with Infosys' operations in the US, which coul"
     ]
   },
   "geopolitical": {
-    "score": 0.15,
+    "score": 0.1535,
     "confidence": 0.45,
     "trend": "stable",
     "topFactors": [
-      "Baseline country risk for US: 15%"
+      "Background geopolitical activity \u2014 standard monitoring sufficient."
     ]
   },
   "cyber": {
-    "score": 0.0,
-    "confidence": 0.0,
+    "score": 0.365,
+    "confidence": 0.365,
     "trend": "stable",
     "topFactors": [
-      "No cyber incidents detected in recent news coverage."
+      "This data breach incident could lead to significant financial and reputational risks for Cognizant, which may impact its"
     ]
   }
 }
