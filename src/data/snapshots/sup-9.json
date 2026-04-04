@@ -1,24 +1,24 @@
 {
-  "overall": 0.395,
-  "overallLabel": "low",
+  "overall": 0.403,
+  "overallLabel": "medium",
   "financial": {
     "score": 0.118,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 7.81",
-      "This article suggests Microsoft is planning a significant investment in Japan, which could impact the supplier's financi",
-      "This article is about the stock price and forecast for Microsoft (MSFT), which is not directly relevant to the supplier'"
+      "This article suggests Microsoft is planning a significant investment in Japan's AI industry, which could impact the supp",
+      "This article is about the stock price and forecast for Microsoft (MSFT), which is not relevant to evaluating the risk of"
     ]
   },
   "operational": {
-    "score": 0.42,
-    "confidence": 0.733,
+    "score": 0.47,
+    "confidence": 0.714,
     "trend": "stable",
     "topFactors": [
-      "This news article suggests a potential operational impact on Sakura Internet due to Microsoft's $10 billion AI investmen",
-      "This article suggests that Microsoft's Copilot product development was influenced by analyst input, which could indicate",
-      "This investment by Microsoft in Japan may indicate increased competition and market dynamics in the IT software industry"
+      "This news article suggests a potential operational risk for Sakura Internet due to its partnership with Microsoft and So",
+      "This article suggests that Microsoft's Copilot AI product development was influenced by analyst input, which could indic",
+      "This investment by Microsoft in Japan's AI data centers may indicate increased competition and market opportunities for "
     ]
   },
   "reputational": {
@@ -40,9 +40,9 @@
   "geopolitical": {
     "score": 0.17,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "This investment by Microsoft in Japan is unlikely to pose a significant risk to the supply chain, as it indicates Micros"
+      "This investment by Microsoft in Japan indicates a strengthening of their strategic partnership, which could impact the a"
     ]
   },
   "cyber": {

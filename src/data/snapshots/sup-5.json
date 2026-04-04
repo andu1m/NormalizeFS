@@ -12,9 +12,9 @@
   "operational": {
     "score": 0.17,
     "confidence": 0.6,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "This article discusses the USMCA trade agreement and its impact on North American economic competitiveness, but does not"
+      "This article discusses the USMCA trade agreement and its potential impact on the North American economy, which is not di"
     ]
   },
   "reputational": {
@@ -28,7 +28,7 @@
   "compliance": {
     "score": 0.37,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This article indicates that the audit firm responsible for this supplier has recently faced disciplinary actions from th"
     ]
@@ -36,7 +36,7 @@
   "geopolitical": {
     "score": 0.35,
     "confidence": 0.6,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Baseline country risk for MX: 35%"
     ]

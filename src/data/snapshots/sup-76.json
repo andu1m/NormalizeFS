@@ -1,24 +1,24 @@
 {
-  "overall": 0.435,
+  "overall": 0.442,
   "overallLabel": "medium",
   "financial": {
     "score": 0.27,
     "confidence": 0.767,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "The supplier's financial performance has improved, indicating a stable financial position, which is important for supply",
-      "The positive financial performance of Sonata Software may indicate a stable and growing supplier, which is a positive si",
+      "The supplier's profitability has increased, which may indicate financial stability and ability to continue providing ser",
       "Minor financial activity noted \u2014 no immediate action required."
     ]
   },
   "operational": {
-    "score": 0.37,
+    "score": 0.42,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "The inauguration of an advanced technology center by the supplier Sonata Software in Hyderabad indicates operational exp",
-      "This partnership between Denodo and Sonata could improve the supplier's ability to deliver data management solutions to ",
-      "This partnership between Freshworks and Sonata Software could impact the operational capabilities and service delivery o"
+      "The inauguration of an advanced technology center by the supplier Sonata Software in Hyderabad indicates potential opera",
+      "This strategic partnership between Freshworks and Sonata Software could impact the operational capabilities and service ",
+      "This partnership between Denodo and Sonata could help the supplier improve its data management capabilities, which could"
     ]
   },
   "reputational": {

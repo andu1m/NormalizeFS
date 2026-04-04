@@ -3,34 +3,34 @@
   "overallLabel": "low",
   "financial": {
     "score": 0.32,
-    "confidence": 0.6,
-    "trend": "improving",
+    "confidence": 0.625,
+    "trend": "stable",
     "topFactors": [
-      "This article provides analyst opinions and price targets for HLV Limited, which is not directly relevant to assessing pr",
+      "This article provides analyst opinions and price targets for HLV Limited, which is not a critical supplier and does not ",
       "This article expresses an opinion that the supplier's stock price may have risen too quickly, which could indicate finan",
-      "The article suggests that the supplier HLV uses debt responsibly, which indicates a low financial risk that may not requ"
+      "The article suggests that the supplier's use of debt is reasonable, which indicates a low financial risk that may not si"
     ]
   },
   "operational": {
     "score": 0.17,
     "confidence": 0.8,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "This ruling indicates potential operational disruptions for The Leela hotel, which could impact its ability to reliably "
+      "This indicates a potential disruption in the supplier's operations due to a legal dispute over their use of airport land"
     ]
   },
   "reputational": {
     "score": 0.17,
     "confidence": 0.6,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "The dispute between ITC and Hotel Leela may indicate reputational risks and potential disruptions in the supply chain, w"
+      "The dispute between ITC and Hotel Leela may indicate potential reputational risks and operational disruptions for the su"
     ]
   },
   "compliance": {
     "score": 0.37,
     "confidence": 0.775,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This legal dispute indicates potential compliance issues that could disrupt the supplier's operations and ability to ful",
       "The re-appointment of an independent director through a postal ballot suggests the company is following proper corporate",

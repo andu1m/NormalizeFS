@@ -7,26 +7,27 @@
     "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.76",
-      "The Adecco Group's Q2 revenue increase signals positive momentum, which is relevant for supply chain managers considerin",
-      "The revenue increase suggests the supplier is financially stable, which is important for ensuring continuity of service "
+      "The positive revenue momentum signals financial stability and growth potential for this key staffing supplier, which is ",
+      "The revenue increase indicates the supplier's financial health is stable, which is important for maintaining a reliable "
     ]
   },
   "operational": {
-    "score": 0.45,
-    "confidence": 0.86,
+    "score": 0.42,
+    "confidence": 0.875,
     "trend": "stable",
     "topFactors": [
-      "This acquisition could impact the supplier's operational capabilities and capacity to serve the client, which is importa",
-      "This acquisition could impact Adecco's ability to provide consistent staffing services to your organization, as integrat",
+      "This acquisition could impact the supplier's ability to meet staffing needs for your organization, as it may lead to cha",
+      "This acquisition could impact Adecco's ability to provide consistent staffing services to your organization, as it may r",
       "This article indicates a partnership between RC Lens and Adecco, a staffing and HR services provider, which may impact t"
     ]
   },
   "reputational": {
-    "score": 0.17,
-    "confidence": 0.9,
-    "trend": "improving",
+    "score": 0.22,
+    "confidence": 0.85,
+    "trend": "stable",
     "topFactors": [
-      "This article highlights a long-standing partnership between Adecco and Roland-Garros, which may be seen as a positive re"
+      "This article highlights a long-standing partnership between Adecco and Roland-Garros, which may be seen as a positive re",
+      "This article does not contain any information about risks or issues with the supplier. It appears to be a biographical p"
     ]
   },
   "compliance": {
@@ -35,7 +36,7 @@
     "trend": "stable",
     "topFactors": [
       "A major data breach at Adecco France could expose sensitive employee and customer information, leading to regulatory fin",
-      "If the ban on temporary work in Tunisia is implemented, it could disrupt the operations of major staffing firms like Ade"
+      "If the ban on temporary work in Tunisia is implemented, it could disrupt the operations of major staffing providers like"
     ]
   },
   "geopolitical": {

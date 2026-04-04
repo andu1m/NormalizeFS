@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.337,
     "confidence": 0.633,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "The auditor's findings on Infosys' financial performance in Q3 and the first 9 months of FY2025 could indicate potential",
       "Minor financial activity noted \u2014 no immediate action required."
@@ -20,11 +20,11 @@
   },
   "reputational": {
     "score": 0.22,
-    "confidence": 0.9,
-    "trend": "improving",
+    "confidence": 0.85,
+    "trend": "stable",
     "topFactors": [
-      "This article is a press release about a company being recognized as a great workplace, which does not indicate any signi",
-      "This article highlights the supplier's recognition as a great workplace for women, which could be a positive signal for "
+      "This article is a positive news announcement about the supplier being recognized as a great workplace, which is unlikely",
+      "This article indicates that the supplier has been recognized as a great workplace for women, which could be a positive s"
     ]
   },
   "compliance": {

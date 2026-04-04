@@ -22,6 +22,7 @@ class GNewsConnector:
         Each article is enriched with source credibility from CRED-1.
         """
         query = query_override if query_override else f'"{supplier_name}"'
+        query += ' when:1y'
         encoded_query = urllib.parse.quote(query)
         url = f"{self.BASE_URL}?q={encoded_query}&hl=en-US&gl=US&ceid=US:en"
 

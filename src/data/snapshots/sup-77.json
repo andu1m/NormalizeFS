@@ -1,14 +1,14 @@
 {
-  "overall": 0.578,
+  "overall": 0.572,
   "overallLabel": "medium",
   "financial": {
-    "score": 0.63,
-    "confidence": 0.85,
-    "trend": "worsening",
+    "score": 0.7,
+    "confidence": 0.9,
+    "trend": "stable",
     "topFactors": [
-      "This article indicates potential financial fraud and instability at the highest levels of the supplier's organization, w",
-      "This indicates that the supplier has been formally classified as committing fraud by a major bank, which poses a signifi",
-      "If BDO India is seeking growth capital from private equity, it could indicate financial instability or a need for additi"
+      "This article indicates potential financial irregularities and fraud allegations against the supplier's leadership, which",
+      "This indicates that the supplier's bank accounts have been tagged as fraudulent by multiple banks, which could severely ",
+      "This indicates that the supplier has been formally classified as committing fraud by a major bank, which poses a signifi"
     ]
   },
   "operational": {
@@ -22,19 +22,19 @@
   "reputational": {
     "score": 0.37,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This news article indicates that the supplier's founder, Anil Ambani, has been granted interim relief by the Bombay High"
     ]
   },
   "compliance": {
-    "score": 0.78,
-    "confidence": 0.9,
-    "trend": "worsening",
+    "score": 0.714,
+    "confidence": 0.85,
+    "trend": "stable",
     "topFactors": [
-      "The court's decision to remove the stay on fraud tags against Anil Ambani's bank accounts by three banks indicates poten",
       "This indicates potential compliance issues with the supplier's financial reporting and accounting practices, which could",
-      "This indicates that the supplier's owner, Anil Ambani, is facing legal issues related to fraud allegations, which could "
+      "This indicates that the supplier's owner, Anil Ambani, is facing legal issues related to fraud allegations, which could ",
+      "This article indicates that the supplier's owner, Anil Ambani, has been accused of fraudulent accounts, which could pose"
     ]
   },
   "geopolitical": {

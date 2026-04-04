@@ -1,25 +1,24 @@
 {
-  "overall": 0.426,
-  "overallLabel": "medium",
+  "overall": 0.359,
+  "overallLabel": "low",
   "financial": {
     "score": 0.252,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96",
-      "Infosys is a major IT services provider, and its financial performance could impact the availability and quality of serv",
+      "The earnings call transcript indicates potential financial performance issues at Infosys, which could impact the supplie",
       "This acquisition signals Infosys' strategic expansion into the healthcare IT services market, which could impact the sup",
-      "Infosys is a major IT services provider, and its financial performance and guidance could impact the supply chain manage"
+      "Infosys is a major IT services supplier, and their financial performance and guidance could impact the stability and rel"
     ]
   },
   "operational": {
-    "score": 0.337,
-    "confidence": 0.833,
+    "score": 0.22,
+    "confidence": 0.75,
     "trend": "improving",
     "topFactors": [
-      "The article suggests that Infosys' use of AI technology is helping to maintain its revenue, which could be a positive si",
-      "The article announces the upcoming Q4 2026 earnings release dates for major IT services providers, which is not a signif",
-      "A new director filing an initial insider report may indicate changes in the company's leadership or operations, which co"
+      "The article suggests that Infosys' use of AI has helped maintain its revenue, which may indicate operational stability, ",
+      "The article announces the upcoming Q4 2026 earnings release dates for major Indian IT services firms, which is not a sig"
     ]
   },
   "reputational": {
@@ -31,11 +30,11 @@
     ]
   },
   "compliance": {
-    "score": 0.5,
-    "confidence": 0.1,
-    "trend": "stable",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "improving",
     "topFactors": [
-      "No compliance issues detected in recent news coverage."
+      "The filing of an initial insider report by a new director at Infosys indicates a change in the company's leadership, whi"
     ]
   },
   "geopolitical": {

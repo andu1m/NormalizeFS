@@ -8,13 +8,17 @@ class TwelveDataConnector:
         """Fetch quote data for a symbol and return price/change summary."""
         try:
             ticker = yf.Ticker(symbol)
-            info = ticker.info
+            fast = ticker.fast_info
+            
+            curr_price = fast.last_price if hasattr(fast, "last_price") and fast.last_price is not None else 0
+            prev_close = fast.previous_close if hasattr(fast, "previous_close") and fast.previous_close is not None else 0
+            change = ((curr_price - prev_close) / prev_close) * 100 if prev_close else 0
             
             return {
-                "price": info.get("currentPrice", 0) or info.get("regularMarketPrice", 0),
-                "change": info.get("regularMarketChangePercent", 0),
-                "currency": info.get("currency", "USD"),
-                "exchange": info.get("exchange", "Unknown")
+                "price": curr_price,
+                "change": change,
+                "currency": fast.currency if hasattr(fast, "currency") else "USD",
+                "exchange": fast.exchange if hasattr(fast, "exchange") else "Unknown"
             }
         except Exception as e:
             print(f"[yfinance] Error fetching quote for symbol '{symbol}': {e}")
@@ -29,7 +33,7 @@ class TwelveDataConnector:
         """Fetch real financial data for a symbol using yfinance to compute Altman Z-score components."""
         try:
             ticker = yf.Ticker(symbol)
-            info = ticker.info
+            fast = ticker.fast_info
             
             bs = ticker.balance_sheet
             inc = ticker.income_stmt
@@ -40,6 +44,11 @@ class TwelveDataConnector:
             recent_bs = bs.iloc[:, 0] if not bs.empty else {}
             recent_inc = inc.iloc[:, 0] if inc is not None and not inc.empty else {}
             
+            curr_price = fast.last_price if hasattr(fast, "last_price") and fast.last_price is not None else 0
+            prev_close = fast.previous_close if hasattr(fast, "previous_close") and fast.previous_close is not None else 0
+            change = ((curr_price - prev_close) / prev_close) * 100 if prev_close else 0
+            market_cap = fast.market_cap if hasattr(fast, "market_cap") else 0
+            
             return {
                 "current_assets": recent_bs.get("Current Assets", 0),
                 "total_assets": recent_bs.get("Total Assets", 0),
@@ -48,11 +57,11 @@ class TwelveDataConnector:
                 "retained_earnings": recent_bs.get("Retained Earnings", 0),
                 "ebit": recent_inc.get("EBIT", 0) or recent_inc.get("Operating Income", 0),
                 "total_revenue": recent_inc.get("Total Revenue", 0),
-                "market_cap": info.get("marketCap", 0),
-                "price": info.get("currentPrice", 0) or info.get("regularMarketPrice", 0),
-                "change": info.get("regularMarketChangePercent", 0),
-                "currency": info.get("currency", "USD"),
-                "exchange": info.get("exchange", "Unknown")
+                "market_cap": market_cap,
+                "price": curr_price,
+                "change": change,
+                "currency": fast.currency if hasattr(fast, "currency") else "USD",
+                "exchange": fast.exchange if hasattr(fast, "exchange") else "Unknown"
             }
         except Exception as e:
             print(f"[yfinance] Error fetching financials for symbol '{symbol}': {e}")

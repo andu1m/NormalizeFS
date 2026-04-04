@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.32,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.76",
       "No public financial filings available for this private company."
@@ -21,7 +21,7 @@
   "reputational": {
     "score": 0.17,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This award recognition indicates that Adecco USA Inc. and Marsh LLC have a strong risk management team, which is a posit"
     ]
@@ -29,7 +29,7 @@
   "compliance": {
     "score": 0.726,
     "confidence": 0.811,
-    "trend": "worsening",
+    "trend": "stable",
     "topFactors": [
       "This lawsuit alleges non-compliance with labor laws around overtime pay and PPE reimbursement, which could indicate oper",
       "If the allegations of underpaying workers and not providing proper PPE are true, it could indicate compliance issues and",

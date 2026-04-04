@@ -2,40 +2,40 @@
   "overall": 0.343,
   "overallLabel": "low",
   "financial": {
-    "score": 0.098,
+    "score": 0.198,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 10.95",
-      "This article suggests there may be ongoing legal and financial risks related to Spotify's royalty payments, which could "
+      "This court win for Spotify could impact the royalties paid to music artists, which could affect the supplier's financial",
+      "This signals that the supplier may face financial risks related to royalty disputes, which could impact their ability to"
     ]
   },
   "operational": {
-    "score": 0.32,
-    "confidence": 0.85,
-    "trend": "improving",
+    "score": 0.17,
+    "confidence": 0.9,
+    "trend": "stable",
     "topFactors": [
-      "If Spotify is allowing bots to artificially inflate streams for certain artists, it could lead to unfair royalty payouts",
-      "The opening of a new regional sales office by Spotify in Birmingham indicates potential expansion and growth, which coul"
+      "The opening of a new regional sales office by Spotify in Birmingham indicates potential changes in their sales and distr"
     ]
   },
   "reputational": {
-    "score": 0.32,
+    "score": 0.42,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "This class action lawsuit alleges that Spotify's automatic renewal policy is deceptive, which could damage the company's",
-      "This copyright dispute between Eminem's publisher and Spotify, while resolved, could indicate potential legal and reputa"
+      "This article suggests that Spotify may be engaging in unfair practices that favor certain artists over others, which cou",
+      "This class action lawsuit alleges deceptive practices by Spotify, which could damage the company's reputation and lead t"
     ]
   },
   "compliance": {
-    "score": 0.53,
-    "confidence": 0.887,
+    "score": 0.48,
+    "confidence": 0.863,
     "trend": "stable",
     "topFactors": [
-      "This lawsuit poses a significant compliance risk for Spotify, as it alleges the company failed to properly compensate so",
-      "This signals that Spotify has successfully defended itself against a lawsuit related to royalty payments, indicating pot",
-      "This settlement indicates that Spotify has faced legal issues related to copyright infringement, which could pose compli"
+      "This lawsuit alleges that Spotify failed to properly license and pay royalties to songwriters, which could result in sig",
+      "This settlement indicates that Spotify has faced legal issues related to copyright infringement, which could pose compli",
+      "This article indicates that Eminem's publisher and Spotify were able to resolve a copyright dispute, which suggests the "
     ]
   },
   "geopolitical": {

@@ -20,8 +20,8 @@
   },
   "reputational": {
     "score": 0.37,
-    "confidence": 0.72,
-    "trend": "improving",
+    "confidence": 0.66,
+    "trend": "stable",
     "topFactors": [
       "This article discusses a dispute over the use of the Pinkerton name in a video game, which is unlikely to have a signifi",
       "This article discusses a legal dispute over the use of the Pinkerton brand in Rockstar's Red Dead 2 game, which is unlik",
@@ -30,11 +30,11 @@
   },
   "compliance": {
     "score": 0.45,
-    "confidence": 0.8,
+    "confidence": 0.76,
     "trend": "stable",
     "topFactors": [
-      "The lawsuit indicates potential legal issues and compliance risks for the supplier, which could disrupt their operations",
-      "The use of Pinkerton's name in the Red Dead Redemption video game without permission could lead to legal action and pote",
+      "The Pinkerton Detective Agency is suing Rockstar Games over the use of their name and likeness in the Red Dead Redemptio",
+      "The use of Pinkerton's name in the Red Dead Redemption video game without permission could lead to legal issues and repu",
       "The dismissal of lawsuits between Pinkerton and Take-Two/Rockstar indicates a resolution of legal disputes, which is a p"
     ]
   },

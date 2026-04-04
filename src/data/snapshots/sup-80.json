@@ -1,41 +1,42 @@
 {
-  "overall": 0.449,
+  "overall": 0.524,
   "overallLabel": "medium",
   "financial": {
     "score": 0.42,
     "confidence": 0.9,
     "trend": "stable",
     "topFactors": [
-      "This investment signals that the supplier, Ryan, has strong financial backing and growth potential, which could impact t",
-      "This minority investment from a major private equity firm signals potential changes in the supplier's financial structur"
+      "This investment signals that Ryan, a professional services supplier, has strong financial backing and growth potential, ",
+      "This minority investment from a major private equity firm could signal changes in the supplier's financial stability, ow"
     ]
   },
   "operational": {
     "score": 0.22,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "This acquisition could strengthen the supplier's capabilities in Texas property tax services, which may be relevant for ",
-      "This acquisition may impact the supplier's focus and ability to serve their existing customers in the professional servi"
+      "This acquisition could strengthen the supplier's capabilities in Texas property tax services, which may be relevant if t",
+      "This acquisition may impact the supplier's focus and ability to serve your company's needs, but the overall risk appears"
     ]
   },
   "reputational": {
     "score": 0.17,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This obituary does not contain any information relevant to the supplier's business operations or financial health, and i"
     ]
   },
   "compliance": {
-    "score": 0.75,
+    "score": 1.0,
     "confidence": 0.95,
     "trend": "stable",
     "topFactors": [
       "OpenSanctions match: Asatryan Limited Liability Company",
-      "This article indicates that the supplier may be involved in a legal dispute related to microcaptive insurance reporting ",
-      "This article signals a potential compliance risk for the supplier if they have been using non-compete agreements, which ",
-      "This article discusses a tax consulting firm's ability to challenge a regulation, which is not directly relevant to a su"
+      "OpenSanctions match: Asatryan Limited Liability Company",
+      "This article indicates that a legal challenge to a microcaptive insurance reporting rule has been partially successful, ",
+      "This article signals that the FTC is taking action to restrict the use of non-compete agreements, which could impact the",
+      "This article indicates that the supplier's tax consulting services may be impacted by regulatory changes, but the overal"
     ]
   },
   "geopolitical": {

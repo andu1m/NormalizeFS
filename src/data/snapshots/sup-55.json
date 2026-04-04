@@ -1,10 +1,10 @@
 {
-  "overall": 0.514,
+  "overall": 0.499,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 2.76",
       "No public financial filings available for this private company."
@@ -27,13 +27,13 @@
     ]
   },
   "compliance": {
-    "score": 0.7,
-    "confidence": 0.938,
-    "trend": "worsening",
+    "score": 0.64,
+    "confidence": 0.925,
+    "trend": "stable",
     "topFactors": [
-      "This indicates a pattern of non-compliance with labor laws, which could pose legal and reputational risks for the suppli",
       "This supplier has been fined for failing to pay workers the legally required minimum wage, indicating a compliance risk ",
-      "This indicates the supplier may have a history of non-compliance with labor laws, which could pose significant legal and"
+      "This supplier has been fined a significant amount for non-compliance with minimum wage laws, indicating potential issues",
+      "This indicates that the supplier may have compliance issues with labor laws, which could pose a risk to the supply chain"
     ]
   },
   "geopolitical": {

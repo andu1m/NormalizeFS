@@ -1,5 +1,5 @@
 {
-  "overall": 0.487,
+  "overall": 0.481,
   "overallLabel": "medium",
   "financial": {
     "score": 0.5,
@@ -10,30 +10,30 @@
     ]
   },
   "operational": {
-    "score": 0.487,
+    "score": 0.453,
     "confidence": 0.817,
     "trend": "stable",
     "topFactors": [
-      "This article indicates a regulatory change in France's meal voucher system, which could impact the operations and compli",
-      "This acquisition could impact the supplier's ability to deliver employee benefits services to the company, potentially d",
-      "This certification indicates that Edenred France has a strong employee value proposition and is able to attract and reta"
+      "The acquisition of EnjoyMonCSE by Edenred, a major employee benefits provider, could impact the operational capabilities",
+      "This certification indicates that Edenred France has a strong employee value proposition and is able to attract and reta",
+      "This article indicates that Edenred France, a supplier of employee benefits, has moved into a new building, which may im"
     ]
   },
   "reputational": {
     "score": 0.22,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This article highlights Edenred's charitable donations, which could be seen as a positive reputational signal for the co",
-      "This article indicates that the supplier has made record donations to a charitable organization, which could be seen as "
+      "This article indicates that the supplier has made record donations to the French Red Cross, which could be seen as a pos"
     ]
   },
   "compliance": {
     "score": 0.66,
-    "confidence": 0.95,
-    "trend": "worsening",
+    "confidence": 0.925,
+    "trend": "stable",
     "topFactors": [
-      "This indicates that the supplier's industry has been fined for anticompetitive practices, which could pose compliance ri",
+      "This supplier may face significant regulatory fines and penalties, which could disrupt their operations and financial st",
       "This fine for anticompetitive practices by the major meal voucher issuers in France could impact the reliability and cos"
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "overall": 0.44,
+  "overall": 0.428,
   "overallLabel": "medium",
   "financial": {
     "score": 0.32,
@@ -15,25 +15,25 @@
     "confidence": 0.85,
     "trend": "stable",
     "topFactors": [
-      "This supplier was involved in a major operational failure that resulted in a $517 million settlement, indicating signifi",
-      "This article discusses general trends in technology innovation and does not contain any specific information about the s",
+      "This indicates that the security services provider was involved in a major incident that resulted in significant financi",
+      "This article does not contain any valid risk signals about the supplier's operations, finances, reputation, or complianc",
       "This article indicates that the supplier has secured a contract to provide security services for parks and facilities in"
     ]
   },
   "reputational": {
-    "score": 0.53,
-    "confidence": 0.912,
+    "score": 0.47,
+    "confidence": 0.9,
     "trend": "stable",
     "topFactors": [
-      "This signals potential sexual harassment issues at the supplier, which could damage the company's reputation and lead to",
-      "This incident could damage the reputation of the security services provider Securitas, which may impact their ability to",
-      "This case indicates potential issues with Securitas' employment practices and could damage the company's reputation, whi"
+      "This signals potential reputational risk for the supplier Securitas, as they have been blocked from using arbitration to",
+      "The news article indicates that a former employee of Securitas, a security services provider, has been charged with voye",
+      "This case indicates potential issues with Securitas' employment practices and could damage their reputation, which may i"
     ]
   },
   "compliance": {
     "score": 0.37,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This class action settlement indicates potential compliance issues with Securitas Security Services USA, which could imp"
     ]

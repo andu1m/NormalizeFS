@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.23,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 4.44",
       "No public financial filings available for this private company."
@@ -17,7 +17,7 @@
     "topFactors": [
       "This contract win indicates that Accenture Federal Services has the capability and expertise to modernize critical weath",
       "This contract win for Accenture Federal Services to modernize veteran health records for the Department of Veterans Affa",
-      "The acquisition of Cognosante by Accenture Federal Services could impact the supplier's operational capabilities and ser"
+      "The acquisition of Cognosante by Accenture Federal Services could impact the supplier's operational capabilities and int"
     ]
   },
   "reputational": {
@@ -25,16 +25,16 @@
     "confidence": 0.9,
     "trend": "stable",
     "topFactors": [
-      "This settlement indicates potential issues with Accenture's diversity, equity, and inclusion (DEI) practices, which coul",
-      "This lawsuit over diversity goals could indicate potential issues with Accenture's internal culture and hiring practices"
+      "This settlement could indicate potential issues with Accenture's diversity, equity, and inclusion (DEI) practices, which",
+      "This lawsuit over diversity goals could indicate potential issues with Accenture's hiring and promotion practices, which"
     ]
   },
   "compliance": {
     "score": 0.37,
     "confidence": 0.9,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
-      "Accenture's significant lobbying expenditures may indicate increased regulatory scrutiny or compliance risks that could "
+      "Accenture's significant lobbying expenditures may indicate increased regulatory or compliance risks that could impact th"
     ]
   },
   "geopolitical": {

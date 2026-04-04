@@ -4,9 +4,9 @@
   "financial": {
     "score": 0.61,
     "confidence": 0.9,
-    "trend": "worsening",
+    "trend": "stable",
     "topFactors": [
-      "If Dali Philippines faces insolvency, it could disrupt the supply of critical professional services, potentially impacti"
+      "If Dali Philippines faces insolvency risk due to widening losses, it could pose a significant financial risk to the supp"
     ]
   },
   "operational": {
@@ -14,18 +14,18 @@
     "confidence": 0.7,
     "trend": "stable",
     "topFactors": [
-      "The article suggests potential changes to BGC's master plan, which could impact the supplier's operations and ability to",
-      "The hiring of SGV to update the Bonifacio master plan indicates potential changes in the supplier's scope of work, which",
+      "The article suggests potential disruptions to BGC's operations during a master plan refresh, which could impact service ",
+      "The hiring of SGV to update the Bonifacio master plan indicates a routine operational change that is unlikely to signifi",
       "This article suggests BGC is undergoing a development plan, which could indicate operational changes that may impact ser"
     ]
   },
   "reputational": {
     "score": 0.27,
-    "confidence": 0.867,
-    "trend": "improving",
+    "confidence": 0.9,
+    "trend": "stable",
     "topFactors": [
       "This article announces award winners, which does not indicate any significant risk to the supplier's operations or reput",
-      "This article highlights the longevity and reputation of the supplier, which may be a positive signal for supply chain ma",
+      "The supplier has been in business for 75 years, which suggests it has a stable and reputable history, reducing reputatio",
       "The advanced age of the founder may signal potential leadership transition or operational risks for the supplier."
     ]
   },

@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.17,
     "confidence": 0.5,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Minor financial activity noted \u2014 no immediate action required."
     ]
@@ -12,17 +12,17 @@
   "operational": {
     "score": 0.17,
     "confidence": 0.3,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This article discusses general market trends in video streaming software, which is not directly relevant to the supplier"
     ]
   },
   "reputational": {
     "score": 0.17,
-    "confidence": 0.7,
-    "trend": "improving",
+    "confidence": 0.6,
+    "trend": "stable",
     "topFactors": [
-      "This article is a list of influential people in Silicon Valley and does not contain any information that would be releva"
+      "This article is a list of influential people in Silicon Valley and does not contain any information relevant to the supp"
     ]
   },
   "compliance": {

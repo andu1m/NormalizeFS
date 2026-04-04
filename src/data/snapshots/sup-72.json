@@ -4,7 +4,7 @@
   "financial": {
     "score": 0.23,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "Altman Z-Score: 8.96",
       "No public financial filings available for this private company."
@@ -12,7 +12,7 @@
   },
   "operational": {
     "score": 0.47,
-    "confidence": 0.9,
+    "confidence": 0.886,
     "trend": "stable",
     "topFactors": [
       "This announcement indicates that Infosys is investing in developing new AI-powered enterprise solutions, which could imp",

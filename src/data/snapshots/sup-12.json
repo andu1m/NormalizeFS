@@ -1,5 +1,5 @@
 {
-  "overall": 0.277,
+  "overall": 0.337,
   "overallLabel": "low",
   "financial": {
     "score": 0.23,
@@ -13,7 +13,7 @@
   "operational": {
     "score": 0.22,
     "confidence": 0.85,
-    "trend": "improving",
+    "trend": "stable",
     "topFactors": [
       "This article discusses technical details about PacBio HiFi sequencing, which is not directly relevant to a supply chain ",
       "This article discusses a technical advancement in detecting genetic variants, which is not directly relevant to a supply"
@@ -28,11 +28,11 @@
     ]
   },
   "compliance": {
-    "score": 0.17,
-    "confidence": 0.8,
-    "trend": "improving",
+    "score": 0.37,
+    "confidence": 0.9,
+    "trend": "stable",
     "topFactors": [
-      "This article indicates that Agilent, a supplier of lab and scientific equipment, has successfully defended a patent rela"
+      "This article indicates that Agilent, a key supplier in the lab and scientific equipment industry, is involved in a paten"
     ]
   },
   "geopolitical": {
