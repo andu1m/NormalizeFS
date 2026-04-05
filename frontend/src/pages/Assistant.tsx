@@ -19,7 +19,7 @@ const EXAMPLE_PROMPTS = [
   { label: '🔴 Critical risks', q: 'Which suppliers are at critical or high risk right now?' },
   { label: '🔄 Find alternatives', q: 'Find me lower-risk alternatives for our top at-risk suppliers.' },
   { label: '📰 Latest alerts', q: 'Show me the latest critical and high severity signals.' },
-  { label: '💻 IT replacements', q: 'I want to replace all HP laptops — which IT/software suppliers do we have as alternatives?' },
+  { label: '💻 IT replacements', q: 'I want to change the laptops in the company, what laptop suppliers do you reccomend?' },
   { label: '⚖️ Sanctions check', q: 'Which of our suppliers might have sanctions exposure?' },
 ];
 
