@@ -44,10 +44,25 @@
 
 .sh-meta {
   display: flex;
-  align-items: center;
-  gap: 16px;
+  flex-direction: column;
+  gap: 6px;
   color: var(--color-text-secondary);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
+}
+
+.sh-contact-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sh-contact-line a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.sh-contact-line a:hover {
+  text-decoration: underline;
 }
 
 .sh-stats {

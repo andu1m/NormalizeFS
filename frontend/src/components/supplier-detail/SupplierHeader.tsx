@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ChevronLeft, Scale, Download, Trash2 } from 'lucide-react';
+import { ChevronLeft, Scale, Download, Trash2, MapPin, Globe, Phone } from 'lucide-react';
 import { Supplier } from '../../types';
 import { deleteSupplier } from '../../data/api';
 import { Badge } from '../common/Badge';
@@ -49,8 +49,23 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
         <div className="sh-info">
           <h2 className="sh-name">{supplier.name}</h2>
           <div className="sh-meta">
-            <span className="sh-parent">Subsidiary of {supplier.parentName}</span>
-            <span className="sh-location">{supplier.city}, {supplier.countryName}</span>
+            {supplier.parentName && <span className="sh-parent">Subsidiary of {supplier.parentName}</span>}
+            <span className="sh-contact-line">
+              <MapPin size={14} />
+              {[supplier.street, supplier.city, supplier.countryName].filter(Boolean).join(', ')}
+            </span>
+            {supplier.websiteUrl && (
+              <span className="sh-contact-line">
+                <Globe size={14} />
+                <a href={supplier.websiteUrl} target="_blank" rel="noopener noreferrer">{supplier.websiteUrl}</a>
+              </span>
+            )}
+            {supplier.phone && (
+              <span className="sh-contact-line">
+                <Phone size={14} />
+                {supplier.phone}
+              </span>
+            )}
           </div>
         </div>
 

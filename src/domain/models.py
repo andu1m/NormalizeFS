@@ -95,6 +95,8 @@ class SupplierReport(BaseModel):
     changes: list[ChangeEvent] = Field(default_factory=list)
     filteredArticles: list[FilteredArticle] = Field(default_factory=list)
     financialMetrics: Optional[FinancialMetrics] = None
+    websiteUrl: str = ""
+    phone: str = ""
 
 
 def risk_label(score: float) -> Literal["low", "medium", "high", "critical"]:

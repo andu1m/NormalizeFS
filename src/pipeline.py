@@ -27,6 +27,7 @@ from src.intelligence.llm_classifier import llm_classify
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
 from src.domain.models import SupplierReport, Signal, FinancialMetrics, FilteredArticle
+from src.connectors.contact_scraper import ContactScraper
 from src.db import supabase_client
 
 _EXCHANGE_RATES_TO_EUR = {
@@ -243,7 +244,11 @@ def _process_supplier(
     # --- 7. Save new snapshot ---
     save_profile(supplier_id, risk_profile)
 
-    # --- 8. Assemble SupplierReport ---
+    # --- 8. Fetch contact information (website + phone) ---
+    scraper = ContactScraper()
+    contact_info = scraper.fetch_contact_data(supplier_name, ticker)
+
+    # --- 9. Assemble SupplierReport ---
     report = SupplierReport(
         id=supplier_id,
         name=supplier_name,
@@ -258,9 +263,11 @@ def _process_supplier(
         changes=changes,
         filteredArticles=filtered_articles,
         financialMetrics=financial_metrics,
+        websiteUrl=contact_info.get("website", ""),
+        phone=contact_info.get("phone", ""),
     )
     
-    # --- 9. SAP Integration PoC Sync ---
+    # --- 10. SAP Integration PoC Sync ---
     # Trigger SAP Business Partner update with the new risk profile
     sap.push_risk_assessment(report)
 

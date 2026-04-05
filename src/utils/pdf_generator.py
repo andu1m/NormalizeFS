@@ -122,7 +122,12 @@ def generate_supplier_pdf(report: SupplierReport) -> bytes:
         elements.append(Paragraph(f"Parent Entity: {report.parentName}", subtitle_style))
     
     elements.append(Paragraph(f"<b>Category:</b> {report.category.title() if report.category else 'N/A'}", normal_style))
-    elements.append(Paragraph(f"<b>Location:</b> {report.countryName or report.country or 'N/A'}", normal_style))
+    address_parts = [p for p in [report.street, report.city, report.countryName or report.country] if p]
+    elements.append(Paragraph(f"<b>Address:</b> {', '.join(address_parts) or 'N/A'}", normal_style))
+    if report.websiteUrl:
+        elements.append(Paragraph(f"<b>Website:</b> {report.websiteUrl}", normal_style))
+    if report.phone:
+        elements.append(Paragraph(f"<b>Phone:</b> {report.phone}", normal_style))
     elements.append(Spacer(1, 20))
     
     # Overall Risk

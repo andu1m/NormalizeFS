@@ -15,6 +15,8 @@ export interface Supplier {
   countryName: string;
   city: string;
   street: string;
+  websiteUrl: string;
+  phone: string;
   riskProfile: RiskProfile;
   signals: Signal[];
   changes: ChangeEvent[];
