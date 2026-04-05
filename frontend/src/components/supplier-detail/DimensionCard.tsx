@@ -2,15 +2,22 @@ import React from 'react';
 import { RiskDimension } from '../../types';
 import { ConfidenceBar } from '../common/ConfidenceBar';
 import { TrendArrow } from '../common/TrendArrow';
-import { Activity, ShieldCheck, Globe, DollarSign, Fingerprint, RefreshCcw } from 'lucide-react';
+import { Activity, ShieldCheck, Globe, DollarSign, Fingerprint, RefreshCcw, Sparkles } from 'lucide-react';
+import { useAssistant } from '../../context/AssistantContext';
 import './DimensionCard.css';
 
 interface DimensionCardProps {
   name: string;
   dimension: RiskDimension;
+  supplierName?: string;
+  supplierId?: string;
 }
 
-export const DimensionCard: React.FC<DimensionCardProps> = ({ name, dimension }) => {
+export const DimensionCard: React.FC<DimensionCardProps> = ({
+  name, dimension, supplierName, supplierId,
+}) => {
+  const { open } = useAssistant();
+
   const getIcon = () => {
     switch(name) {
       case 'Financial': return <DollarSign size={18} />;
@@ -28,6 +35,23 @@ export const DimensionCard: React.FC<DimensionCardProps> = ({ name, dimension })
   else if (dimension.score > 0.6) color = 'var(--color-danger)';
   else if (dimension.score > 0.4) color = 'var(--color-warning)';
 
+  const handleAskAI = () => {
+    const dimLower = name.toLowerCase();
+    const scoreStr = `${(dimension.score * 100).toFixed(0)}%`;
+    const confStr = `${(dimension.confidence * 100).toFixed(0)}%`;
+    const factors = dimension.topFactors.length > 0
+      ? dimension.topFactors.join('; ')
+      : 'no specific factors identified';
+
+    const supplier = supplierName ? ` for **${supplierName}**` : '';
+    const q = `Why is the **${name}** risk score${supplier} at ${scoreStr}? ` +
+      `Confidence is ${confStr} and the trend is **${dimension.trend}**. ` +
+      `Key factors identified: ${factors}. ` +
+      `Please explain what's driving this score and whether it needs immediate attention.`;
+
+    open(q);
+  };
+
   return (
     <div className="dim-card">
       <div className="dim-card-header">
@@ -35,8 +59,18 @@ export const DimensionCard: React.FC<DimensionCardProps> = ({ name, dimension })
           <div className="dim-card-icon">{getIcon()}</div>
           <h3>{name}</h3>
         </div>
-        <div className="dim-card-score" style={{ color }}>
-          {(dimension.score * 100).toFixed(0)}
+        <div className="dim-card-header-right">
+          <div className="dim-card-score" style={{ color }}>
+            {(dimension.score * 100).toFixed(0)}
+          </div>
+          <button
+            className="dim-card-ask-ai"
+            onClick={handleAskAI}
+            title={`Ask AI why ${name} risk is ${(dimension.score * 100).toFixed(0)}%`}
+          >
+            <Sparkles size={12} />
+            Ask AI
+          </button>
         </div>
       </div>
       
@@ -61,3 +95,4 @@ export const DimensionCard: React.FC<DimensionCardProps> = ({ name, dimension })
     </div>
   );
 };
+

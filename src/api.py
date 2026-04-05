@@ -18,12 +18,14 @@ import os
 import uuid
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from src.pipeline import run_pipeline, run_single_supplier
 from src.domain.models import SupplierReport
 from src.data.watchlist import load_watchlist, save_to_watchlist
 from src.intelligence.alternative_finder import find_internal_alternatives, suggest_llm_alternatives
+from src.intelligence.assistant_engine import run_assistant_stream, load_conversation
 
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",
@@ -42,6 +44,25 @@ app.add_middleware(
 
 # In-memory cache of the latest pipeline results
 _cached_reports: list[SupplierReport] = []
+
+
+def _ensure_assistant_table() -> None:
+    """Create assistant_conversations table in Supabase if it doesn't exist."""
+    try:
+        from src.db import supabase_client
+        client = supabase_client._get_client()
+        if client:
+            client.rpc("exec_sql", {"query": """
+                CREATE TABLE IF NOT EXISTS assistant_conversations (
+                  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+                  session_id TEXT NOT NULL UNIQUE,
+                  messages JSONB NOT NULL DEFAULT '[]',
+                  created_at TIMESTAMPTZ DEFAULT NOW(),
+                  updated_at TIMESTAMPTZ DEFAULT NOW()
+                );
+            """}).execute()
+    except Exception:
+        pass  # table may already exist or RPC not available — that's fine
 
 
 class AnalyzeRequest(BaseModel):
@@ -76,6 +97,7 @@ def _run_watchlist_reports() -> list[SupplierReport]:
 async def startup():
     """Run the pipeline once on startup to populate the cache."""
     global _cached_reports
+    _ensure_assistant_table()
     print("[API] Running initial pipeline...")
     try:
         supplier_reports = run_pipeline()
@@ -239,6 +261,71 @@ async def health_check():
         "suppliers_loaded": len(_cached_reports),
         "has_openrouter_key": bool(os.getenv("OPENROUTER_API_KEY")),
     }
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# AI Assistant endpoints
+# ─────────────────────────────────────────────────────────────────────────────
+
+class AssistantMessage(BaseModel):
+    role: str        # 'user' | 'assistant'
+    content: str
+
+
+class AssistantRequest(BaseModel):
+    messages: list[AssistantMessage]
+    session_id: str = ""
+
+
+@app.post("/api/assistant/chat")
+async def assistant_chat(req: AssistantRequest):
+    """
+    SSE streaming endpoint for the AI assistant.
+
+    Send a conversation history and receive a stream of Server-Sent Events:
+      data: {"type": "thinking", "tool": "...", "message": "..."}
+      data: {"type": "token",    "text": "..."}
+      data: {"type": "done",     "fullText": "..."}
+      data: {"type": "error",    "message": "..."}
+    """
+    import json as _json
+
+    messages = [{"role": m.role, "content": m.content} for m in req.messages]
+
+    def new_report_callback(report: SupplierReport):
+        global _cached_reports
+        _cached_reports = [r for r in _cached_reports if r.id != report.id] + [report]
+
+    async def event_stream():
+        try:
+            async for event in run_assistant_stream(
+                messages=messages,
+                cached_reports=_cached_reports,
+                session_id=req.session_id,
+                new_report_callback=new_report_callback,
+            ):
+                yield f"data: {_json.dumps(event)}\n\n"
+        except Exception as exc:
+            err = {"type": "error", "message": str(exc)}
+            yield f"data: {_json.dumps(err)}\n\n"
+        finally:
+            yield "data: [DONE]\n\n"
+
+    return StreamingResponse(
+        event_stream(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
+        },
+    )
+
+
+@app.get("/api/assistant/history/{session_id}")
+async def get_assistant_history(session_id: str):
+    """Load previous conversation messages from Supabase for a given session."""
+    messages = load_conversation(session_id)
+    return {"session_id": session_id, "messages": messages}
 
 
 if __name__ == "__main__":

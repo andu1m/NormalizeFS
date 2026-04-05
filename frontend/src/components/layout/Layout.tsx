@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sidebar } from './Sidebar';
 import { TopBar } from './TopBar';
+import { AssistantPopup } from '../assistant/AssistantPopup';
 import './Layout.css';
 
 interface LayoutProps {
@@ -17,6 +18,9 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
           {children}
         </main>
       </div>
+      {/* AI assistant popup — globally accessible from every page */}
+      <AssistantPopup />
     </div>
   );
 };
+

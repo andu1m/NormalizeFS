@@ -33,9 +33,38 @@
   font-weight: 600;
 }
 
+.dim-card-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
 .dim-card-score {
   font-weight: 700;
   font-size: 1.25rem;
+}
+
+/* Ask AI button on each dimension card */
+.dim-card-ask-ai {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  background: rgba(99, 102, 241, 0.07);
+  color: var(--color-primary);
+  transition: background 0.15s, transform 0.12s, border-color 0.15s;
+  white-space: nowrap;
+}
+.dim-card-ask-ai:hover {
+  background: rgba(99, 102, 241, 0.16);
+  border-color: rgba(99, 102, 241, 0.5);
+  transform: translateY(-1px);
 }
 
 .dim-card-factors {
