@@ -48,9 +48,9 @@ function renderContent(text: string, navigate: ReturnType<typeof useNavigate>): 
   if (last < text.length) parts.push(text.slice(last));
 
   // Now split on newlines and render bullet lists
-  const lines = parts.flatMap((p, pi) => {
+  const lines = parts.flatMap<React.ReactNode>((p, pi) => {
     if (typeof p !== 'string') return [p];
-    return p.split('\n').flatMap((line, li) => {
+    return p.split('\n').flatMap<React.ReactNode>((line, li) => {
       const key = `${pi}-${li}`;
       if (line.startsWith('- ') || line.startsWith('* ')) {
         return [<li key={key}>{line.slice(2)}</li>];

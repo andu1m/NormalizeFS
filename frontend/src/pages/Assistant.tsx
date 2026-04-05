@@ -43,9 +43,9 @@ function renderMarkdown(text: string, navigate: ReturnType<typeof useNavigate>):
   }
   if (last < text.length) parts.push(text.slice(last));
 
-  const lines = parts.flatMap((p, pi) => {
+  const lines = parts.flatMap<React.ReactNode>((p, pi) => {
     if (typeof p !== 'string') return [p];
-    return p.split('\n').flatMap((line, li) => {
+    return p.split('\n').flatMap<React.ReactNode>((line, li) => {
       const key = `l${pi}-${li}`;
       if (line.startsWith('- ') || line.startsWith('* '))
         return [<li key={key}>{line.slice(2)}</li>];
