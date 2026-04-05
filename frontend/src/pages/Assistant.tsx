@@ -24,40 +24,48 @@ const EXAMPLE_PROMPTS = [
 // ─── Markdown renderer ───────────────────────────────────────────────────────
 
 function renderMarkdown(text: string, navigate: ReturnType<typeof useNavigate>): React.ReactNode {
-  const parts: React.ReactNode[] = [];
+  const parts: React.ReactElement[] = [];
   const pattern = /\*\*(.+?)\*\*|\[([^\]]+)\]\((\/[^)]*)\)/g;
   let last = 0;
   let match: RegExpExecArray | null;
+  let keyIdx = 0;
+
   while ((match = pattern.exec(text)) !== null) {
-    if (match.index > last) parts.push(text.slice(last, match.index));
+    if (match.index > last) parts.push(<span key={`txt-${keyIdx++}`}>{text.slice(last, match.index)}</span>);
     if (match[1] !== undefined) {
-      parts.push(<strong key={match.index}>{match[1]}</strong>);
+      parts.push(<strong key={`b-${keyIdx++}`}>{match[1]}</strong>);
     } else {
       parts.push(
-        <button key={match.index} className="ai-inline-link" onClick={() => navigate(match![3])}>
+        <button key={`lnk-${keyIdx++}`} className="ai-inline-link" onClick={() => navigate(match![3])}>
           {match[2]} <ChevronRight size={12} />
         </button>
       );
     }
     last = pattern.lastIndex;
   }
-  if (last < text.length) parts.push(text.slice(last));
+  if (last < text.length) parts.push(<span key={`txt-${keyIdx++}`}>{text.slice(last)}</span>);
 
-  const lines = parts.flatMap((p, pi) => {
-    if (typeof p !== 'string') return [p];
-    return p.split('\n').flatMap((line, li) => {
+  const lines: React.ReactElement[] = [];
+  parts.forEach((part, pi) => {
+    const str = typeof (part.props as any).children === 'string' ? (part.props as any).children as string : null;
+    if (!str || part.type !== 'span') { lines.push(part); return; }
+    str.split('\n').forEach((line: string, li: number) => {
       const key = `l${pi}-${li}`;
       if (line.startsWith('- ') || line.startsWith('* '))
-        return [<li key={key}>{line.slice(2)}</li>];
-      if (line.trim() === '') return [<br key={key} />];
-      return [<span key={key}>{line}</span>, <br key={`${key}br`} />];
+        lines.push(<li key={key}>{line.slice(2)}</li>);
+      else if (line.trim() === '')
+        lines.push(<br key={key} />);
+      else {
+        lines.push(<span key={key}>{line}</span>);
+        lines.push(<br key={`${key}br`} />);
+      }
     });
   });
 
-  const result: React.ReactNode[] = [];
-  let ulBuf: React.ReactNode[] = [];
+  const result: React.ReactElement[] = [];
+  let ulBuf: React.ReactElement[] = [];
   lines.forEach((node, i) => {
-    if (React.isValidElement(node) && (node as any).type === 'li') {
+    if (node.type === 'li') {
       ulBuf.push(node);
     } else {
       if (ulBuf.length) { result.push(<ul key={`ul${i}`}>{ulBuf}</ul>); ulBuf = []; }
@@ -67,6 +75,7 @@ function renderMarkdown(text: string, navigate: ReturnType<typeof useNavigate>):
   if (ulBuf.length) result.push(<ul key="ul-end">{ulBuf}</ul>);
   return <>{result}</>;
 }
+
 
 // ─── Page component ───────────────────────────────────────────────────────────
 

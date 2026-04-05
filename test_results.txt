@@ -1,0 +1,144 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Andu\Desktop\NormalizeFS_New
+plugins: anyio-4.13.0
+collecting ... collected 17 items
+
+tests/connectors/test_twelvedata.py::test_get_altman_inputs FAILED       [  5%]
+tests/data/test_loader.py::test_loads_all_suppliers PASSED               [ 11%]
+tests/data/test_loader.py::test_supplier_has_required_fields PASSED      [ 17%]
+tests/data/test_loader.py::test_no_null_supplier_names PASSED            [ 23%]
+tests/data/test_risk_profiles.py::test_country_risk_has_expected_countries PASSED [ 29%]
+tests/data/test_risk_profiles.py::test_country_risk_values_in_range PASSED [ 35%]
+tests/data/test_risk_profiles.py::test_default_country_risk_in_range PASSED [ 41%]
+tests/data/test_risk_profiles.py::test_high_risk_countries_score_higher PASSED [ 47%]
+tests/domain/test_models.py::test_risk_dimension_defaults PASSED         [ 52%]
+tests/domain/test_models.py::test_risk_dimension_validation PASSED       [ 58%]
+tests/domain/test_models.py::test_risk_profile_has_overall_confidence PASSED [ 64%]
+tests/domain/test_models.py::test_risk_profile_defaults PASSED           [ 70%]
+tests/domain/test_models.py::test_risk_label PASSED                      [ 76%]
+tests/domain/test_models.py::test_signal_creation PASSED                 [ 82%]
+tests/domain/test_models.py::test_supplier_report_creation FAILED        [ 88%]
+tests/intelligence/test_financial_risk.py::test_high_distress_z_score PASSED [ 94%]
+tests/intelligence/test_financial_risk.py::test_safe_z_score PASSED      [100%]
+
+================================== FAILURES ===================================
+___________________________ test_get_altman_inputs ____________________________
+
+args = (), keywargs = {}
+
+    @wraps(func)
+    def patched(*args, **keywargs):
+>       with self.decoration_helper(patched,
+                                    args,
+                                    keywargs) as (newargs, newkeywargs):
+
+C:\Python314\Lib\unittest\mock.py:1429: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Python314\Lib\contextlib.py:141: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+C:\Python314\Lib\unittest\mock.py:1411: in decoration_helper
+    arg = exit_stack.enter_context(patching)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\contextlib.py:530: in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+C:\Python314\Lib\unittest\mock.py:1487: in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'src.connectors.twelvedata.requests'
+
+    def resolve_name(name):
+        """
+        Resolve a name to an object.
+    
+        It is expected that `name` will be a string in one of the following
+        formats, where W is shorthand for a valid Python identifier and dot stands
+        for a literal period in these pseudo-regexes:
+    
+        W(.W)*
+        W(.W)*:(W(.W)*)?
+    
+        The first form is intended for backward compatibility only. It assumes that
+        some part of the dotted name is a package, and the rest is an object
+        somewhere within that package, possibly nested inside other objects.
+        Because the place where the package stops and the object hierarchy starts
+        can't be inferred by inspection, repeated attempts to import must be done
+        with this form.
+    
+        In the second form, the caller makes the division point clear through the
+        provision of a single colon: the dotted name to the left of the colon is a
+        package to be imported, and the dotted name to the right is the object
+        hierarchy within that package. Only one import is needed in this form. If
+        it ends with the colon, then a module object is returned.
+    
+        The function will return an object (which might be a module), or raise one
+        of the following exceptions:
+    
+        ValueError - if `name` isn't in a recognised format
+        ImportError - if an import failed when it shouldn't have
+        AttributeError - if a failure occurred when traversing the object hierarchy
+                         within the imported package to get to the desired object.
+        """
+        global _NAME_PATTERN
+        if _NAME_PATTERN is None:
+            # Lazy import to speedup Python startup time
+            import re
+            dotted_words = r'(?!\d)(\w+)(\.(?!\d)(\w+))*'
+            _NAME_PATTERN = re.compile(f'^(?P<pkg>{dotted_words})'
+                                       f'(?P<cln>:(?P<obj>{dotted_words})?)?$',
+                                       re.UNICODE)
+    
+        m = _NAME_PATTERN.match(name)
+        if not m:
+            raise ValueError(f'invalid format: {name!r}')
+        gd = m.groupdict()
+        if gd.get('cln'):
+            # there is a colon - a one-step import is all that's needed
+            mod = importlib.import_module(gd['pkg'])
+            parts = gd.get('obj')
+            parts = parts.split('.') if parts else []
+        else:
+            # no colon - have to iterate to find the package boundary
+            parts = name.split('.')
+            modname = parts.pop(0)
+            # first part *must* be a module/package.
+            mod = importlib.import_module(modname)
+            while parts:
+                p = parts[0]
+                s = f'{modname}.{p}'
+                try:
+                    mod = importlib.import_module(s)
+                    parts.pop(0)
+                    modname = s
+                except ImportError:
+                    break
+        # if we reach this point, mod is the module, already imported, and
+        # parts is the list of parts in the object hierarchy to be traversed, or
+        # an empty list if just the module is wanted.
+        result = mod
+        for p in parts:
+>           result = getattr(result, p)
+                     ^^^^^^^^^^^^^^^^^^
+E           AttributeError: module 'src.connectors.twelvedata' has no attribute 'requests'
+
+C:\Python314\Lib\pkgutil.py:473: AttributeError
+________________________ test_supplier_report_creation ________________________
+
+    def test_supplier_report_creation():
+>       report = SupplierReport(id="sup-1", name="Test Corp")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for RiskProfile
+E       overall
+E         Field required [type=missing, input_value={}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.12/v/missing
+
+tests\domain\test_models.py:58: ValidationError
+=========================== short test summary info ===========================
+FAILED tests/connectors/test_twelvedata.py::test_get_altman_inputs - Attribut...
+FAILED tests/domain/test_models.py::test_supplier_report_creation - pydantic_...
+======================== 2 failed, 15 passed in 1.72s =========================

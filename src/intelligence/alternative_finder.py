@@ -95,6 +95,7 @@ def suggest_llm_alternatives(
     category: str,
     risk_label: str,
     existing_names: list[str],
+    product_hint: str = None,
     max_results: int = 5,
 ) -> list[dict]:
     """
@@ -133,19 +134,23 @@ def suggest_llm_alternatives(
         return []
 
     category_label = CATEGORY_LABELS.get(category, category.replace("_", " ").title())
+    # Use product_hint if provided — it reflects the user's actual intent
+    # (e.g. 'HP laptops' rather than the database category 'industrial_engineering')
+    effective_subject = product_hint if product_hint else f"{supplier_name} ({category_label} industry)"
     existing_str = ", ".join(existing_names[:20]) if existing_names else "none"
 
     prompt = f"""You are a procurement advisor helping a buyer find alternative suppliers.
 
-The buyer's current supplier "{supplier_name}" (industry: {category_label}) has been 
-flagged as {risk_label.upper()} risk and may need to be replaced.
+The buyer wants to replace: {effective_subject}
+The current supplier "{supplier_name}" has been flagged as {risk_label.upper()} risk.
 
-Suggest exactly {max_results} alternative companies in the {category_label} industry 
-that could serve as reliable replacement suppliers. Focus on established, reputable companies.
+Suggest exactly {max_results} alternative REAL companies that directly supply "{effective_subject}". 
+Focus on the actual product/service category described above — NOT the supplier's database classification.
+Only suggest established, reputable companies with a real presence in this market.
 
 For each alternative, provide:
 - name: the company's legal or trading name
-- rationale: a 1-sentence explanation of why they're a suitable alternative
+- rationale: a 1-sentence explanation of why they supply the same product/service
 - website: the company's main website URL (use your best knowledge, or "" if unsure)
 
 Exclude these companies already in the buyer's portfolio: {existing_str}

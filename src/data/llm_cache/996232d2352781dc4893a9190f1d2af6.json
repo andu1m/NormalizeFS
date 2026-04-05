@@ -1,1 +1,0 @@
-{"relevanceScore": 0.7, "category": "cyber", "severity": "medium", "epistemic": "inference", "epistemicConfidence": 0.8, "whyItMatters": "This article describes a technique used by malware to evade detection and persist on systems by hiding within Hyper-V virtual machines, which could pose a cybersecurity risk to the supplier's systems and operations."}

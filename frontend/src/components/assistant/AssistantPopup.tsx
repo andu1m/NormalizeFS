@@ -15,56 +15,59 @@ import './AssistantPopup.css';
 function renderContent(text: string, navigate: ReturnType<typeof useNavigate>): React.ReactNode {
   if (!text) return null;
 
-  // Split on internal links [label](/path) and **bold**
-  const parts: React.ReactNode[] = [];
-  // Regex: match **bold** or [text](/path)
+  const parts: React.ReactElement[] = [];
   const pattern = /\*\*(.+?)\*\*|\[([^\]]+)\]\((\/[^)]*)\)/g;
   let last = 0;
   let match: RegExpExecArray | null;
+  let keyIdx = 0;
 
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > last) {
-      parts.push(text.slice(last, match.index));
+      parts.push(<span key={`txt-${keyIdx++}`}>{text.slice(last, match.index)}</span>);
     }
     if (match[1] !== undefined) {
-      // **bold**
-      parts.push(<strong key={match.index}>{match[1]}</strong>);
+      parts.push(<strong key={`b-${keyIdx++}`}>{match[1]}</strong>);
     } else {
-      // [link](/path)
       const label = match[2];
       const path = match[3];
       parts.push(
-        <button
-          key={match.index}
-          className="ap-inline-link"
-          onClick={() => navigate(path)}
-        >
+        <button key={`lnk-${keyIdx++}`} className="ap-inline-link" onClick={() => navigate(path)}>
           {label} <ChevronRight size={12} />
         </button>
       );
     }
     last = pattern.lastIndex;
   }
-  if (last < text.length) parts.push(text.slice(last));
+  if (last < text.length) {
+    parts.push(<span key={`txt-${keyIdx++}`}>{text.slice(last)}</span>);
+  }
 
-  // Now split on newlines and render bullet lists
-  const lines = parts.flatMap((p, pi) => {
-    if (typeof p !== 'string') return [p];
-    return p.split('\n').flatMap((line, li) => {
+  // Expand each part's text into line-level elements
+  const lines: React.ReactElement[] = [];
+  parts.forEach((part, pi) => {
+    const str = typeof (part.props as any).children === 'string' ? (part.props as any).children as string : null;
+    if (!str || part.type !== 'span') {
+      lines.push(part);
+      return;
+    }
+    str.split('\n').forEach((line: string, li: number) => {
       const key = `${pi}-${li}`;
       if (line.startsWith('- ') || line.startsWith('* ')) {
-        return [<li key={key}>{line.slice(2)}</li>];
+        lines.push(<li key={key}>{line.slice(2)}</li>);
+      } else if (line.trim() === '') {
+        lines.push(<br key={key} />);
+      } else {
+        lines.push(<span key={key}>{line}</span>);
+        lines.push(<br key={`${key}-br`} />);
       }
-      if (line.trim() === '') return [<br key={key} />];
-      return [<span key={key}>{line}</span>, <br key={`${key}-br`} />];
     });
   });
 
   // Group consecutive <li> into <ul>
-  const result: React.ReactNode[] = [];
-  let ulBuf: React.ReactNode[] = [];
+  const result: React.ReactElement[] = [];
+  let ulBuf: React.ReactElement[] = [];
   lines.forEach((node, i) => {
-    if (React.isValidElement(node) && (node as any).type === 'li') {
+    if (node.type === 'li') {
       ulBuf.push(node);
     } else {
       if (ulBuf.length) {

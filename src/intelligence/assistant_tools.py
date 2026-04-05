@@ -379,8 +379,16 @@ def find_alternatives(
     cached_reports: list[SupplierReport],
     supplier_id: str = "",
     supplier_name: str = "",
+    product_hint: str = "",
 ) -> dict:
-    """Find lower-risk alternative suppliers in the same category."""
+    """
+    Find lower-risk alternative suppliers.
+
+    product_hint: optional free-text describing what the user actually
+    wants to replace (e.g. 'HP laptops', 'contract cleaning'). When
+    provided it overrides the database category for LLM suggestions so
+    the results stay relevant to the user's intent.
+    """
     from src.intelligence.alternative_finder import find_internal_alternatives, suggest_llm_alternatives
 
     if supplier_name and not supplier_id:
@@ -389,11 +397,14 @@ def find_alternatives(
             supplier_id = m.id
 
     if not supplier_id:
-        return {"error": f"Supplier not found: '{supplier_name}'"}
+        return {"error": f"Supplier not found: '{supplier_name}'. Try analyze_company first."}
 
     target = next((r for r in cached_reports if r.id == supplier_id), None)
     if not target:
         return {"error": f"Supplier '{supplier_id}' not found"}
+
+    # Use product_hint as the effective search category label when provided
+    effective_label = product_hint.strip() if product_hint else None
 
     internal = find_internal_alternatives(supplier_id, target.category, cached_reports)
     suggestions = suggest_llm_alternatives(
@@ -402,6 +413,7 @@ def find_alternatives(
         category=target.category,
         risk_label=target.riskProfile.overallLabel,
         existing_names=[r.parentName or r.name for r in cached_reports],
+        product_hint=effective_label,
     )
     compare_ids = [supplier_id] + [a["id"] for a in internal[:3]]
 
@@ -410,6 +422,7 @@ def find_alternatives(
         "internalAlternatives": internal,
         "suggestedAlternatives": suggestions,
         "compareUrl": f"/compare?ids={','.join(compare_ids)}",
+        "note": f"Alternatives scoped to: '{effective_label or CATEGORY_LABELS.get(target.category, target.category)}'"
     }
 
 
@@ -664,12 +677,19 @@ TOOL_SCHEMAS = [
         "type": "function",
         "function": {
             "name": "find_alternatives",
-            "description": "Find lower-risk replacement suppliers in the same category. Returns internal portfolio matches AND LLM-suggested companies outside the portfolio.",
+            "description": (
+                "Find lower-risk replacement suppliers. "
+                "IMPORTANT: always supply 'product_hint' describing what the user actually wants to "
+                "replace (e.g. 'HP laptops', 'cleaning services', 'chemical raw materials'). "
+                "The hint overrides the database category so suggestions are relevant to the user's intent "
+                "rather than potentially incorrect database metadata."
+            ),
             "parameters": {
                 "type": "object",
                 "properties": {
                     "supplier_id": _prop("string", "ID of the supplier to replace."),
                     "supplier_name": _prop("string", "Name of the supplier to replace (fuzzy)."),
+                    "product_hint": _prop("string", "What the user wants to replace, e.g. 'HP laptops', 'office cleaning contracts'. Always include this."),
                 },
             },
         },
