@@ -7,6 +7,7 @@ import { RiskRadarChart } from '../components/supplier-detail/RiskRadarChart';
 import { DimensionCard } from '../components/supplier-detail/DimensionCard';
 import { SignalTimeline } from '../components/supplier-detail/SignalTimeline';
 import { ChangeLog } from '../components/supplier-detail/ChangeLog';
+import { AlternativesPanel } from '../components/supplier-detail/AlternativesPanel';
 import { EmptyState } from '../components/common/EmptyState';
 import './SupplierDetail.css';
 
@@ -71,6 +72,20 @@ export const SupplierDetail: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {/* Alternatives — shown only when supplier is high or critical risk */}
+      {(riskProfile.overallLabel === 'high' || riskProfile.overallLabel === 'critical') && (
+        <div className="sd-section">
+          <h3 className="section-title">Alternative Suppliers</h3>
+          <p className="section-subtitle">
+            This supplier carries elevated risk. Consider these alternatives in the same category.
+          </p>
+          <AlternativesPanel
+            supplierId={supplier.id}
+            supplierName={supplier.parentName || supplier.name}
+          />
+        </div>
+      )}
 
       <div className="sd-section">
         <h3 className="section-title">Change Detection</h3>

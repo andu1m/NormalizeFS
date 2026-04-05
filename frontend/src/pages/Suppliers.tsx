@@ -1,12 +1,13 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { fetchSuppliers } from '../data/api';
 import { SupplierCard } from '../components/suppliers/SupplierCard';
 import { SupplierRow } from '../components/suppliers/SupplierRow';
 import { FilterBar } from '../components/suppliers/FilterBar';
 import { EmptyState } from '../components/common/EmptyState';
 import { Supplier } from '../types';
-import { Loader } from 'lucide-react';
+import { Loader, Scale } from 'lucide-react';
+import '../components/compare/compare.css';
 
 const CATEGORY_LABELS: Record<string, string> = {
   'it_software': 'IT / Software',
@@ -32,18 +33,26 @@ const getCategoryLabel = (category?: string) => {
 
 export const Suppliers: React.FC = () => {
   const location = useLocation();
+  const navigate = useNavigate();
   const searchParams = new URLSearchParams(location.search);
   const initialRisk = searchParams.get('risk');
   const initialSort = searchParams.get('sort');
 
   const [suppliersData, setSuppliersData] = useState<Supplier[]>([]);
   const [loading, setLoading] = useState(true);
+  const [compareSelection, setCompareSelection] = useState<string[]>([]);
 
   const [search, setSearch] = useState('');
   const [selectedCountries, setSelectedCountries] = useState<string[]>([]);
   const [selectedRisks, setSelectedRisks] = useState<string[]>(initialRisk ? [initialRisk] : []);
   const [viewMode, setViewMode] = useState<'grid' | 'table'>('grid');
   const [sortOption, setSortOption] = useState(initialSort === 'risk' ? 'risk-desc' : 'name');
+
+  const toggleCompareSelect = (id: string) => {
+    setCompareSelection(prev =>
+      prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]
+    );
+  };
 
   useEffect(() => {
     let mounted = true;
@@ -156,7 +165,13 @@ export const Suppliers: React.FC = () => {
                 </h2>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '24px' }}>
                   {group.suppliers.map(sup => (
-                    <SupplierCard key={sup.id} supplier={sup} />
+                    <SupplierCard
+                      key={sup.id}
+                      supplier={sup}
+                      selectable
+                      selected={compareSelection.includes(sup.id)}
+                      onToggleSelect={toggleCompareSelect}
+                    />
                   ))}
                 </div>
               </div>
@@ -167,6 +182,7 @@ export const Suppliers: React.FC = () => {
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left' }}>
               <thead>
                 <tr style={{ backgroundColor: 'var(--color-bg)', borderBottom: '1px solid var(--color-border)' }}>
+                  <th style={{ padding: '16px', color: 'var(--color-text-secondary)', fontWeight: 600, width: '40px' }}></th>
                   <th style={{ padding: '16px', color: 'var(--color-text-secondary)', fontWeight: 600 }}>Supplier</th>
                   <th style={{ padding: '16px', color: 'var(--color-text-secondary)', fontWeight: 600 }}>Location</th>
                   <th style={{ padding: '16px', color: 'var(--color-text-secondary)', fontWeight: 600 }}>Score</th>
@@ -178,12 +194,18 @@ export const Suppliers: React.FC = () => {
                 {groupedSuppliers.map(group => (
                   <React.Fragment key={group.key}>
                     <tr style={{ backgroundColor: 'rgba(0,0,0,0.02)' }}>
-                      <td colSpan={5} style={{ padding: '12px 16px', fontWeight: 600, color: 'var(--color-text-primary)' }}>
+                      <td colSpan={6} style={{ padding: '12px 16px', fontWeight: 600, color: 'var(--color-text-primary)' }}>
                         {group.label} ({group.suppliers.length})
                       </td>
                     </tr>
                     {group.suppliers.map(sup => (
-                      <SupplierRow key={sup.id} supplier={sup} />
+                      <SupplierRow
+                        key={sup.id}
+                        supplier={sup}
+                        selectable
+                        selected={compareSelection.includes(sup.id)}
+                        onToggleSelect={toggleCompareSelect}
+                      />
                     ))}
                   </React.Fragment>
                 ))}
@@ -191,6 +213,25 @@ export const Suppliers: React.FC = () => {
             </table>
           </div>
         )
+      )}
+      {/* Floating Compare Bar */}
+      {compareSelection.length >= 2 && (
+        <div className="compare-floating-bar">
+          <Scale size={18} />
+          <span className="compare-floating-bar-text">{compareSelection.length} suppliers selected</span>
+          <button
+            className="compare-floating-bar-btn"
+            onClick={() => navigate(`/compare?ids=${compareSelection.join(',')}`)}
+          >
+            Compare
+          </button>
+          <button
+            className="compare-floating-bar-clear"
+            onClick={() => setCompareSelection([])}
+          >
+            Clear
+          </button>
+        </div>
       )}
     </div>
   );

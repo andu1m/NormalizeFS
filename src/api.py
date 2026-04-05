@@ -23,6 +23,7 @@ from pydantic import BaseModel
 from src.pipeline import run_pipeline, run_single_supplier
 from src.domain.models import SupplierReport
 from src.data.watchlist import load_watchlist, save_to_watchlist
+from src.intelligence.alternative_finder import find_internal_alternatives, suggest_llm_alternatives
 
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",
@@ -99,6 +100,48 @@ async def get_supplier(supplier_id: str):
         if report.id == supplier_id:
             return report
     raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+
+
+@app.get("/api/suppliers/{supplier_id}/alternatives")
+async def get_alternatives(supplier_id: str):
+    """
+    Return alternative suppliers for a given supplier.
+
+    Response shape:
+      {
+        "internal":    [{id, name, parentName, category, overallScore, overallLabel, country, countryName}],
+        "suggestions": [{name, rationale, website}]
+      }
+
+    Tier 1 (internal) is computed instantly from the in-memory cache.
+    Tier 2 (LLM suggestions) is served from the Supabase cache when available,
+    or generated fresh via OpenRouter and then cached for 7 days.
+    """
+    # Find the target supplier
+    target = next((r for r in _cached_reports if r.id == supplier_id), None)
+    if not target:
+        raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+
+    category = target.category or "other"
+
+    # Tier 1 — portfolio matches
+    internal = find_internal_alternatives(
+        supplier_id=supplier_id,
+        category=category,
+        cached_reports=_cached_reports,
+    )
+
+    # Tier 2 — LLM suggestions (cached)
+    existing_names = [r.parentName or r.name for r in _cached_reports]
+    suggestions = suggest_llm_alternatives(
+        supplier_id=supplier_id,
+        supplier_name=target.parentName or target.name,
+        category=category,
+        risk_label=target.riskProfile.overallLabel,
+        existing_names=existing_names,
+    )
+
+    return {"internal": internal, "suggestions": suggestions}
 
 
 @app.post("/api/suppliers/refresh", response_model=list[SupplierReport])

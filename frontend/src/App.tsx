@@ -12,6 +12,7 @@ import { Signals } from './pages/Signals';
 import { Changes } from './pages/Changes';
 import { Assistant } from './pages/Assistant';
 import { Analyze } from './pages/Analyze';
+import { Compare } from './pages/Compare';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/suppliers" element={<Suppliers />} />
             <Route path="/suppliers/:id" element={<SupplierDetail />} />
+            <Route path="/compare" element={<Compare />} />
             <Route path="/risk-radar" element={<RiskRadar />} />
             <Route path="/signals" element={<Signals />} />
             <Route path="/changes" element={<Changes />} />

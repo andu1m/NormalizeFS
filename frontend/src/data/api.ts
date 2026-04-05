@@ -127,3 +127,13 @@ export async function addToWatchlist(
   invalidateCache();
   return supplier;
 }
+
+/**
+ * Fetch alternative supplier recommendations for a given supplier ID.
+ * Returns internal portfolio matches + LLM-generated suggestions.
+ */
+export async function fetchAlternatives(supplierId: string): Promise<import('../types').AlternativesResponse> {
+  const res = await fetch(`${API_BASE}/api/suppliers/${supplierId}/alternatives`);
+  if (!res.ok) throw new Error(`Alternatives fetch failed: ${res.status}`);
+  return res.json();
+}

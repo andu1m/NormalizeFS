@@ -1,16 +1,21 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
+import { Check, Scale } from 'lucide-react';
 import { Supplier } from '../../types';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
 import { TrendArrow } from '../common/TrendArrow';
+import '../compare/compare.css';
 import './SupplierCard.css';
 
 interface SupplierCardProps {
   supplier: Supplier;
+  selectable?: boolean;
+  selected?: boolean;
+  onToggleSelect?: (id: string) => void;
 }
 
-export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
+export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier, selectable, selected, onToggleSelect }) => {
   const navigate = useNavigate();
   const { riskProfile } = supplier;
 
@@ -30,6 +35,7 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
 
   return (
     <div className="supplier-card" onClick={() => navigate(`/suppliers/${supplier.id}`)}>
+
       <div className="sc-header">
         <div className="sc-titles">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -78,6 +84,19 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier }) => {
       <div className="sc-footer">
         <ConfidenceBar score={riskProfile.financial.confidence} label="Data Confidence" />
       </div>
+
+      {selectable && (
+        <div style={{ display: 'flex', justifyContent: 'center' }}>
+          <button
+            className={`sc-compare-btn ${selected ? 'sc-compare-btn--active' : ''}`}
+            onClick={e => { e.stopPropagation(); onToggleSelect?.(supplier.id); }}
+          >
+            <Check size={13} style={{ opacity: selected ? 1 : 0, position: 'absolute', left: '10px' }} />
+            <Scale size={13} />
+            {selected ? 'In comparison' : 'Compare'}
+          </button>
+        </div>
+      )}
     </div>
   );
 };

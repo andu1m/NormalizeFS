@@ -13,8 +13,10 @@ export const TopBar: React.FC = () => {
       case '/suppliers': return 'Suppliers Directory';
       case '/risk-radar': return 'Portfolio Risk Radar';
       case '/signals': return 'Signal Feed';
+      case '/compare': return 'Supplier Compare';
       case '/changes': return 'Change Detection';
       case '/assistant': return 'AI Assistant';
+      case '/analyze': return 'Analyze Company';
       default:
         if (location.pathname.startsWith('/suppliers/')) return 'Supplier Details';
         return 'Overview';

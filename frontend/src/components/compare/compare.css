@@ -1,0 +1,643 @@
+/* ── CompareRadarChart ─────────────────────────────────────── */
+
+.compare-radar-wrapper {
+  width: 100%;
+  min-height: 450px;
+}
+
+.compare-radar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 12px 0 0;
+}
+
+.compare-radar-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-text-primary);
+}
+
+.compare-radar-legend-swatch {
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.compare-radar-legend-name {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── CompareSlotCard ──────────────────────────────────────── */
+
+.compare-slot {
+  min-width: 220px;
+  max-width: 280px;
+  flex-shrink: 0;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.compare-slot--empty {
+  border-style: dashed;
+  cursor: pointer;
+  justify-content: center;
+  color: var(--color-text-tertiary);
+  gap: 8px;
+}
+
+.compare-slot--empty:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.compare-slot--loading {
+  justify-content: center;
+  color: var(--color-text-secondary);
+  gap: 8px;
+}
+
+.compare-slot-color {
+  width: 4px;
+  height: 36px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.compare-slot-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.compare-slot-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-slot-detail {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-slot-remove {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  color: var(--color-text-tertiary);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  transition: all 0.15s ease;
+}
+
+.compare-slot-remove:hover {
+  color: var(--color-danger);
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+/* ── CompareSupplierSearch ────────────────────────────────── */
+
+.compare-search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+}
+
+.compare-search-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 100;
+  width: 340px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.compare-search-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.compare-search-tab {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: all 0.15s ease;
+}
+
+.compare-search-tab--active {
+  color: var(--color-primary);
+  box-shadow: inset 0 -2px 0 var(--color-primary);
+}
+
+.compare-search-body {
+  padding: 12px;
+}
+
+.compare-search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease;
+}
+
+.compare-search-input:focus {
+  border-color: var(--color-primary);
+}
+
+.compare-search-list {
+  max-height: 240px;
+  overflow-y: auto;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.compare-search-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.compare-search-item:hover {
+  background-color: var(--color-primary-light);
+}
+
+.compare-search-item-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.compare-search-item-meta {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+}
+
+.compare-search-analyze-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.compare-search-analyze-btn {
+  padding: 10px 16px;
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.compare-search-analyze-btn:hover {
+  opacity: 0.9;
+}
+
+.compare-search-analyze-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.compare-search-empty {
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+/* ── CompareMetadataRow ───────────────────────────────────── */
+
+.compare-metadata-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.compare-metadata-col {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.compare-metadata-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.compare-metadata-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.compare-metadata-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-metadata-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.compare-metadata-label {
+  color: var(--color-text-secondary);
+}
+
+.compare-metadata-value {
+  color: var(--color-text-primary);
+  font-weight: 500;
+  text-align: right;
+}
+
+.compare-metadata-score {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ── CompareDimensionTable ────────────────────────────────── */
+
+.compare-dim-table-wrap {
+  overflow-x: auto;
+}
+
+.compare-dim-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.compare-dim-table th,
+.compare-dim-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 13px;
+}
+
+.compare-dim-table thead th {
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  background-color: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.compare-dim-table th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: var(--color-bg);
+  min-width: 140px;
+}
+
+.compare-dim-table td:first-child {
+  position: sticky;
+  left: 0;
+  background-color: var(--color-card);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.compare-dim-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.compare-dim-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.compare-dim-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compare-dim-score-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.compare-dim-score {
+  font-size: 15px;
+  font-weight: 700;
+  min-width: 36px;
+}
+
+.compare-dim-factor {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+  line-height: 1.3;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-dim-best {
+  background-color: rgba(5, 150, 105, 0.06);
+}
+
+.compare-dim-worst {
+  background-color: rgba(220, 38, 38, 0.06);
+}
+
+.compare-dim-col-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.compare-dim-col-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.compare-dim-col-name {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── CompareSignalSummary ─────────────────────────────────── */
+
+.compare-signal-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.compare-signal-col {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.compare-signal-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.compare-signal-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.compare-signal-severity-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.compare-signal-count {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* ── CompareChangeSummary ─────────────────────────────────── */
+
+.compare-change-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.compare-change-col {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.compare-change-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.compare-change-type-row {
+  display: flex;
+  gap: 12px;
+}
+
+.compare-change-type {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background-color: var(--color-bg);
+}
+
+.compare-change-type-count {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.compare-change-type-label {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+}
+
+.compare-change-latest {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  padding: 10px 12px;
+  background-color: var(--color-bg);
+  border-radius: 8px;
+}
+
+.compare-change-latest strong {
+  color: var(--color-text-primary);
+}
+
+/* ── Floating Compare Bar (Suppliers page) ────────────────── */
+
+.compare-floating-bar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.compare-floating-bar-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.compare-floating-bar-btn {
+  padding: 10px 20px;
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.compare-floating-bar-btn:hover {
+  opacity: 0.9;
+}
+
+.compare-floating-bar-clear {
+  padding: 10px 16px;
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.compare-floating-bar-clear:hover {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+/* ── Compare Checkbox (on SupplierCard / SupplierRow) ─────── */
+
+.compare-checkbox {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  background-color: var(--color-card);
+  z-index: 2;
+}
+
+.compare-checkbox:hover {
+  border-color: var(--color-primary);
+}
+
+.compare-checkbox--checked {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.compare-checkbox--checked svg {
+  color: #fff;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .compare-dim-table th:first-child,
+  .compare-dim-table td:first-child {
+    min-width: 120px;
+  }
+
+  .compare-slot {
+    min-width: 180px;
+  }
+
+  .compare-search-popover {
+    width: 280px;
+  }
+}

@@ -60,3 +60,25 @@ export interface ChangeEvent {
   explanation: string;     // why should the buyer care
   severity: 'low' | 'medium' | 'high' | 'critical';
 }
+
+export interface InternalAlternative {
+  id: string;
+  name: string;
+  parentName: string;
+  category: string;
+  overallScore: number;
+  overallLabel: 'low' | 'medium' | 'high' | 'critical';
+  country: string;
+  countryName: string;
+}
+
+export interface LLMSuggestion {
+  name: string;
+  rationale: string;
+  website: string;
+}
+
+export interface AlternativesResponse {
+  internal: InternalAlternative[];
+  suggestions: LLMSuggestion[];
+}

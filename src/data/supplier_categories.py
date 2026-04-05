@@ -183,8 +183,8 @@ CATEGORY_DIMENSION_WEIGHTS: dict[str, dict[str, float]] = {
         "compliance": 0.25, "geopolitical": 0.05, "cyber": 0.10,
     },
     "professional_services": {
-        "financial": 0.20, "operational": 0.10, "reputational": 0.25,
-        "compliance": 0.30, "geopolitical": 0.05, "cyber": 0.10,
+        "financial": 0.60, "operational": 0.05, "reputational": 0.15,
+        "compliance": 0.10, "geopolitical": 0.05, "cyber": 0.05,
     },
     "industrial_engineering": {
         "financial": 0.25, "operational": 0.30, "reputational": 0.10,

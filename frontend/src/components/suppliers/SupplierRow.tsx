@@ -1,14 +1,18 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
+import { Check } from 'lucide-react';
 import { Supplier } from '../../types';
 import { Badge } from '../common/Badge';
 import { TrendArrow } from '../common/TrendArrow';
 
 interface SupplierRowProps {
   supplier: Supplier;
+  selectable?: boolean;
+  selected?: boolean;
+  onToggleSelect?: (id: string) => void;
 }
 
-export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier }) => {
+export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier, selectable, selected, onToggleSelect }) => {
   const navigate = useNavigate();
   const { riskProfile } = supplier;
 
@@ -24,6 +28,17 @@ export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier }) => {
       onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-bg)'}
       onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
     >
+      {selectable && (
+        <td style={{ padding: '16px', width: '40px' }}>
+          <div
+            className={`compare-checkbox ${selected ? 'compare-checkbox--checked' : ''}`}
+            style={{ position: 'relative', top: 'auto', right: 'auto' }}
+            onClick={e => { e.stopPropagation(); onToggleSelect?.(supplier.id); }}
+          >
+            {selected && <Check size={14} />}
+          </div>
+        </td>
+      )}
       <td style={{ padding: '16px', fontWeight: 600, color: 'var(--color-text)' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
           {supplier.name}

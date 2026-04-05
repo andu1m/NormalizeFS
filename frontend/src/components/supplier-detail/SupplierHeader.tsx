@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ChevronLeft } from 'lucide-react';
+import { ChevronLeft, Scale } from 'lucide-react';
 import { Supplier } from '../../types';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
@@ -46,6 +46,13 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
           <div className="sh-confidence">
             <ConfidenceBar score={aggregateConfidence} label="Data Confidence" />
           </div>
+          <button
+            className="sh-compare-btn"
+            onClick={() => navigate(`/compare?ids=${supplier.id}`)}
+          >
+            <Scale size={15} />
+            Compare with...
+          </button>
         </div>
       </div>
     </div>
