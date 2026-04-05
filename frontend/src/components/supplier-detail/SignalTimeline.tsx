@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Signal } from '../../types';
 import { Badge } from '../common/Badge';
 import { FilterChips } from '../common/FilterChips';
-import { Globe, FileText, Rss, MessageCircle, AlertCircle } from 'lucide-react';
+import { Globe, FileText, Rss, MessageCircle, AlertCircle, ExternalLink } from 'lucide-react';
 import './SignalTimeline.css';
 
 interface SignalTimelineProps {
@@ -58,7 +58,13 @@ export const SignalTimeline: React.FC<SignalTimelineProps> = ({ signals }) => {
                   </div>
                 </div>
                 
-                <h4 className="st-title">{signal.title}</h4>
+                {signal.url ? (
+                  <a href={signal.url} target="_blank" rel="noopener noreferrer" className="st-title-link">
+                    <h4 className="st-title">{signal.title}</h4>
+                  </a>
+                ) : (
+                  <h4 className="st-title">{signal.title}</h4>
+                )}
                 <p className="st-summary">{signal.summary}</p>
                 
                 <div className="st-matters">
@@ -68,7 +74,13 @@ export const SignalTimeline: React.FC<SignalTimelineProps> = ({ signals }) => {
                 <div className="st-footer">
                   <div className="st-source">
                     {getSourceIcon(signal.sourceType)}
-                    <span>{signal.source}</span>
+                    {signal.url ? (
+                      <a href={signal.url} target="_blank" rel="noopener noreferrer" className="st-source-link">
+                        {signal.source} <ExternalLink size={12} className="st-external-icon" />
+                      </a>
+                    ) : (
+                      <span>{signal.source}</span>
+                    )}
                   </div>
                   <div className="st-relevance">
                     Relevance: {Math.round(signal.relevanceScore * 100)}%

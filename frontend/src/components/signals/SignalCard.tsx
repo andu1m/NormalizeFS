@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Signal } from '../../types';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
-import { Globe, FileText, Rss, MessageCircle, AlertCircle, ShieldCheck, ShieldAlert } from 'lucide-react';
+import { Globe, FileText, Rss, MessageCircle, AlertCircle, ShieldCheck, ShieldAlert, ExternalLink } from 'lucide-react';
 import './SignalCard.css';
 
 interface SignalCardProps {
@@ -33,13 +33,25 @@ export const SignalCard: React.FC<SignalCardProps> = ({ signal, supplierName }) 
         <div className="sig-date">{new Date(signal.date).toLocaleDateString()}</div>
       </div>
 
-      <h3 className="sig-title">{signal.title}</h3>
+      {signal.url ? (
+        <a href={signal.url} target="_blank" rel="noopener noreferrer" className="sig-title-link">
+          <h3 className="sig-title">{signal.title}</h3>
+        </a>
+      ) : (
+        <h3 className="sig-title">{signal.title}</h3>
+      )}
       <p className="sig-summary">{signal.summary}</p>
 
       <div className="sig-meta-row">
         <div className="sig-source">
           {getSourceIcon(signal.sourceType)}
-          <span>{signal.source}</span>
+          {signal.url ? (
+            <a href={signal.url} target="_blank" rel="noopener noreferrer" className="sig-source-link">
+              {signal.source} <ExternalLink size={12} className="sig-external-icon" />
+            </a>
+          ) : (
+            <span>{signal.source}</span>
+          )}
           {['official_filing', 'news_wire'].includes(signal.sourceType) 
             ? <span title="Verified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldCheck size={14} color="var(--color-success)" /></span>
             : <span title="Unverified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldAlert size={14} color="var(--color-warning)" /></span>
