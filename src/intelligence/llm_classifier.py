@@ -16,7 +16,7 @@ from src.db import supabase_client
 # Read lazily inside llm_classify() so load_dotenv() in api.py always runs first.
 # OpenRouter model IDs do NOT use date suffixes (e.g. "anthropic/claude-3-haiku", not "...-20240307").
 # Override via OPENROUTER_MODEL in .env.
-_DEFAULT_MODEL = "anthropic/claude-3-haiku"
+_DEFAULT_MODEL = "anthropic/claude-sonnet-4-5"
 
 
 

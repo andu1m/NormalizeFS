@@ -2,12 +2,14 @@
  * /assistant page — full-screen version of the AI assistant.
  * Shares state with the floating popup via AssistantContext.
  */
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Send, User, Bot, Trash2, Loader, ChevronRight,
 } from 'lucide-react';
 import { useAssistant } from '../context/AssistantContext';
+import { ChatComponent } from '../components/assistant/ChatComponents';
+import type { ChatAction } from '../components/assistant/ChatComponents';
 import './Assistant.css';
 
 // ─── Example prompts ─────────────────────────────────────────────────────────
@@ -96,6 +98,11 @@ export const Assistant: React.FC = () => {
     sendMessage(t);
   };
 
+  const handleAction = useCallback((action: ChatAction) => {
+    if (action.type === 'send') sendMessage(action.text);
+    else if (action.type === 'navigate') navigate(action.path);
+  }, [sendMessage, navigate]);
+
   return (
     <div className="ai-page">
       {/* Header */}
@@ -149,10 +156,22 @@ export const Assistant: React.FC = () => {
                   ))}
                 </div>
               )}
-              <div className={`ai-bubble ${msg.isStreaming ? 'ai-bubble--streaming' : ''}`}>
-                {renderMarkdown(msg.content, navigate)}
-                {msg.isStreaming && !msg.content && <span className="ai-cursor">▋</span>}
-              </div>
+              {/* Rich components */}
+              {msg.components && msg.components.length > 0 && msg.components.map((c, ci) => (
+                <ChatComponent key={ci} kind={c.kind} payload={c.payload} onAction={handleAction} />
+              ))}
+              {/* Text bubble */}
+              {msg.content && (
+                <div className={`ai-bubble ${msg.isStreaming ? 'ai-bubble--streaming' : ''}`}>
+                  {renderMarkdown(msg.content, navigate)}
+                  {msg.isStreaming && !msg.content && <span className="ai-cursor">▋</span>}
+                </div>
+              )}
+              {msg.isStreaming && !msg.content && !msg.components?.length && (
+                <div className="ai-bubble ai-bubble--streaming">
+                  <span className="ai-cursor">▋</span>
+                </div>
+              )}
             </div>
           </div>
         ))}

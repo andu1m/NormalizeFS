@@ -23,15 +23,37 @@ logger = logging.getLogger(__name__)
 # ─────────────────────────────────────────────────────────────────────────────
 
 def _fuzzy_find(name: str, reports: list[SupplierReport]) -> Optional[SupplierReport]:
-    """Case-insensitive match on name or parentName, exact then partial."""
+    """
+    Case-insensitive supplier name match — three tiers:
+      1. Exact match on name or parentName
+      2. Whole-word match (regex \\b boundaries) — prevents "HP" matching "HPV Engineering"
+      3. Proportional substring — needle must cover ≥ 40 % of the candidate string
+         length to avoid short abbreviations matching long unrelated names.
+    """
+    import re
     needle = name.lower().strip()
+
+    # Tier 1 — exact
     for r in reports:
         if r.name.lower() == needle or (r.parentName and r.parentName.lower() == needle):
             return r
+
+    # Tier 2 — whole-word boundary (e.g. "HP" must be a standalone word)
+    pattern = re.compile(r'\b' + re.escape(needle) + r'\b', re.IGNORECASE)
     for r in reports:
-        if needle in r.name.lower() or (r.parentName and needle in r.parentName.lower()):
+        if pattern.search(r.name) or (r.parentName and pattern.search(r.parentName)):
             return r
+
+    # Tier 3 — proportional substring (guards against "HP" ⊂ "HPV Engineering")
+    MIN_RATIO = 0.40   # needle must be ≥ 40 % of the candidate field's length
+    for r in reports:
+        candidates = [r.name.lower(), (r.parentName or '').lower()]
+        for c in candidates:
+            if c and needle in c and len(needle) / len(c) >= MIN_RATIO:
+                return r
+
     return None
+
 
 
 def _dim_dict(d) -> dict:
@@ -384,46 +406,75 @@ def find_alternatives(
     """
     Find lower-risk alternative suppliers.
 
-    product_hint: optional free-text describing what the user actually
-    wants to replace (e.g. 'HP laptops', 'contract cleaning'). When
-    provided it overrides the database category for LLM suggestions so
-    the results stay relevant to the user's intent.
+    Works in two modes:
+      A) Supplier IS in portfolio → internal (same-category) + LLM-suggested external
+      B) Supplier NOT in portfolio → internal is empty, LLM-suggested based on product_hint
+
+    Always returns an alternatives_panel shape — never raises an error for "not found".
+    The product_hint drives LLM suggestions so they match the user's actual intent.
     """
     from src.intelligence.alternative_finder import find_internal_alternatives, suggest_llm_alternatives
 
-    if supplier_name and not supplier_id:
+    # Try to resolve supplier from portfolio
+    target = None
+    if supplier_id:
+        target = next((r for r in cached_reports if r.id == supplier_id), None)
+    elif supplier_name:
         m = _fuzzy_find(supplier_name, cached_reports)
         if m:
             supplier_id = m.id
+            target = m
 
-    if not supplier_id:
-        return {"error": f"Supplier not found: '{supplier_name}'. Try analyze_company first."}
-
-    target = next((r for r in cached_reports if r.id == supplier_id), None)
-    if not target:
-        return {"error": f"Supplier '{supplier_id}' not found"}
-
-    # Use product_hint as the effective search category label when provided
     effective_label = product_hint.strip() if product_hint else None
 
-    internal = find_internal_alternatives(supplier_id, target.category, cached_reports)
-    suggestions = suggest_llm_alternatives(
-        supplier_id=supplier_id,
-        supplier_name=target.parentName or target.name,
-        category=target.category,
-        risk_label=target.riskProfile.overallLabel,
-        existing_names=[r.parentName or r.name for r in cached_reports],
-        product_hint=effective_label,
-    )
-    compare_ids = [supplier_id] + [a["id"] for a in internal[:3]]
+    if target:
+        # Mode A — supplier found in portfolio
+        internal = find_internal_alternatives(supplier_id, target.category, cached_reports)
+        # Use a stable cache key even when product_hint overrides category
+        cache_key = f"{supplier_id}-{effective_label or target.category}"
+        suggestions = suggest_llm_alternatives(
+            supplier_id=cache_key,
+            supplier_name=target.parentName or target.name,
+            category=target.category,
+            risk_label=target.riskProfile.overallLabel,
+            existing_names=[r.parentName or r.name for r in cached_reports],
+            product_hint=effective_label,
+        )
+        compare_ids = [supplier_id] + [a["id"] for a in internal[:3]]
+        return {
+            "targetSupplier": _summary(target),
+            "internalAlternatives": internal,
+            "suggestedAlternatives": suggestions,
+            "compareUrl": f"/compare?ids={','.join(compare_ids)}",
+            "note": f"Alternatives scoped to: '{effective_label or CATEGORY_LABELS.get(target.category, target.category)}'",
+        }
+    else:
+        # Mode B — supplier NOT in portfolio, derive suggestions purely from product_hint
+        if not effective_label:
+            effective_label = supplier_name or "the requested product"
 
-    return {
-        "targetSupplier": _summary(target),
-        "internalAlternatives": internal,
-        "suggestedAlternatives": suggestions,
-        "compareUrl": f"/compare?ids={','.join(compare_ids)}",
-        "note": f"Alternatives scoped to: '{effective_label or CATEGORY_LABELS.get(target.category, target.category)}'"
-    }
+        # Stable cache key based on product hint
+        import hashlib
+        cache_key = f"noportfolio-{hashlib.md5(effective_label.lower().encode()).hexdigest()[:8]}"
+
+        suggestions = suggest_llm_alternatives(
+            supplier_id=cache_key,
+            supplier_name=supplier_name or effective_label,
+            category="",   # no database category — use product_hint
+            risk_label="unknown",
+            existing_names=[r.parentName or r.name for r in cached_reports],
+            product_hint=effective_label,
+        )
+        return {
+            "targetSupplier": None,
+            "notInPortfolio": True,
+            "searchedFor": supplier_name or effective_label,
+            "internalAlternatives": [],
+            "suggestedAlternatives": suggestions,
+            "compareUrl": "",
+            "note": f"'{supplier_name or effective_label}' is not in your portfolio. Showing external alternatives for: {effective_label}",
+        }
+
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -678,22 +729,26 @@ TOOL_SCHEMAS = [
         "function": {
             "name": "find_alternatives",
             "description": (
-                "Find lower-risk replacement suppliers. "
+                "Find lower-risk replacement suppliers for a supplier that IS in the portfolio. "
                 "IMPORTANT: always supply 'product_hint' describing what the user actually wants to "
-                "replace (e.g. 'HP laptops', 'cleaning services', 'chemical raw materials'). "
-                "The hint overrides the database category so suggestions are relevant to the user's intent "
-                "rather than potentially incorrect database metadata."
+                "replace (e.g. 'HP laptops', 'cleaning services'). "
+                "If this returns {\"error\": \"Supplier not found\"}, the supplier is NOT in the "
+                "portfolio — do NOT retry with a different name. Instead, call search_suppliers "
+                "with the relevant category slug (e.g. category='it_software' for laptops) to show "
+                "what equivalent suppliers we DO have, then suggest real external manufacturers "
+                "by name for the user to analyze."
             ),
             "parameters": {
                 "type": "object",
                 "properties": {
                     "supplier_id": _prop("string", "ID of the supplier to replace."),
-                    "supplier_name": _prop("string", "Name of the supplier to replace (fuzzy)."),
+                    "supplier_name": _prop("string", "Name of the supplier to replace (exact or close match only — do not abbreviate)."),
                     "product_hint": _prop("string", "What the user wants to replace, e.g. 'HP laptops', 'office cleaning contracts'. Always include this."),
                 },
             },
         },
     },
+
     {
         "type": "function",
         "function": {

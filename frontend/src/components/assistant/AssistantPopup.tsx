@@ -4,10 +4,12 @@
  * Always rendered in the Layout.  Toggled via AssistantContext.
  * Renders markdown-style content: **bold**, links, bullet lists.
  */
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Sparkles, X, Send, Trash2, Bot, User, Loader, ChevronRight } from 'lucide-react';
 import { useAssistant } from '../../context/AssistantContext';
+import { ChatComponent } from './ChatComponents';
+import type { ChatAction } from './ChatComponents';
 import './AssistantPopup.css';
 
 // ─── Markdown-lite renderer ──────────────────────────────────────────────────
@@ -117,6 +119,11 @@ export const AssistantPopup: React.FC = () => {
     }
   };
 
+  const handleAction = useCallback((action: ChatAction) => {
+    if (action.type === 'send') sendMessage(action.text);
+    else if (action.type === 'navigate') navigate(action.path);
+  }, [sendMessage, navigate]);
+
   return (
     <>
       {/* FAB — always visible when popup is closed */}
@@ -168,13 +175,25 @@ export const AssistantPopup: React.FC = () => {
                     ))}
                   </div>
                 )}
-                {/* Message content */}
-                <div className={`ap-bubble ${msg.isStreaming ? 'ap-bubble--streaming' : ''}`}>
-                  {renderContent(msg.content, navigate)}
-                  {msg.isStreaming && !msg.content && (
+                {/* Rich components */}
+                {msg.components && msg.components.length > 0 && msg.components.map((c, ci) => (
+                  <ChatComponent key={ci} kind={c.kind} payload={c.payload} onAction={handleAction} />
+                ))}
+                {/* Message text bubble */}
+                {msg.content && (
+                  <div className={`ap-bubble ${msg.isStreaming ? 'ap-bubble--streaming' : ''}`}>
+                    {renderContent(msg.content, navigate)}
+                    {msg.isStreaming && !msg.content && (
+                      <span className="ap-cursor-blink">▋</span>
+                    )}
+                  </div>
+                )}
+                {/* Streaming cursor when no content yet */}
+                {msg.isStreaming && !msg.content && !msg.components?.length && (
+                  <div className="ap-bubble ap-bubble--streaming">
                     <span className="ap-cursor-blink">▋</span>
-                  )}
-                </div>
+                  </div>
+                )}
               </div>
             </div>
           ))}

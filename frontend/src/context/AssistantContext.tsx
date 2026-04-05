@@ -20,12 +20,18 @@ const SESSION_KEY = 'ai_assistant_session_id';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
+export interface AssistantComponent {
+  kind: string;
+  payload: any;
+}
+
 export interface AssistantMsg {
   id: string;
   role: 'user' | 'assistant';
   content: string;         // final text (may be partial during streaming)
   isStreaming?: boolean;
   thinkingSteps?: string[];
+  components?: AssistantComponent[];
 }
 
 interface AssistantContextValue {
@@ -159,6 +165,12 @@ export const AssistantProvider: React.FC<{ children: React.ReactNode }> = ({ chi
           setMessages(prev => prev.map(m =>
             m.id === assistantId
               ? { ...m, thinkingSteps: [...(m.thinkingSteps || []), event.message] }
+              : m
+          ));
+        } else if (event.type === 'component') {
+          setMessages(prev => prev.map(m =>
+            m.id === assistantId
+              ? { ...m, components: [...(m.components || []), { kind: event.kind, payload: event.payload }] }
               : m
           ));
         } else if (event.type === 'token') {
