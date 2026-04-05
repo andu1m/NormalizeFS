@@ -60,6 +60,18 @@ class ChangeEvent(BaseModel):
     severity: Literal["low", "medium", "high", "critical"] = "medium"
 
 
+class FinancialMetrics(BaseModel):
+    ticker: Optional[str] = None
+    currency: str = "EUR"
+    price: float = 0.0
+    change: float = 0.0
+    market_cap: float = 0.0
+    total_revenue: float = 0.0
+    ebit: float = 0.0
+    total_assets: float = 0.0
+    total_liabilities: float = 0.0
+
+
 class SupplierReport(BaseModel):
     id: str
     name: str
@@ -72,6 +84,7 @@ class SupplierReport(BaseModel):
     riskProfile: RiskProfile = Field(default_factory=RiskProfile)
     signals: list[Signal] = Field(default_factory=list)
     changes: list[ChangeEvent] = Field(default_factory=list)
+    financialMetrics: Optional[FinancialMetrics] = None
 
 
 def risk_label(score: float) -> Literal["low", "medium", "high", "critical"]:

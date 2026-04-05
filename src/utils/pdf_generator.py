@@ -10,6 +10,23 @@ import plotly.graph_objects as go
 
 from src.domain.models import SupplierReport
 
+def format_currency(value: float, currency: str = "EUR") -> str:
+    if value == 0:
+        return "N/A"
+    abs_val = abs(value)
+    if abs_val >= 1_000_000_000:
+        formatted = f"{value / 1_000_000_000:.1f}B"
+    elif abs_val >= 1_000_000:
+        formatted = f"{value / 1_000_000:.1f}M"
+    elif abs_val >= 1_000:
+        formatted = f"{value / 1_000:.1f}K"
+    else:
+        formatted = f"{value:.2f}"
+    
+    # Add currency symbol loosely
+    sym = "€" if currency == "EUR" else ("$" if currency == "USD" else currency + " ")
+    return f"{sym}{formatted}"
+
 def create_radar_chart(report: SupplierReport) -> BytesIO:
     categories = ['Financial', 'Operational', 'Reputational', 'Compliance', 'Geopolitical', 'Cyber']
     
@@ -133,6 +150,32 @@ def generate_supplier_pdf(report: SupplierReport) -> bytes:
     elements.append(risk_table)
     elements.append(Spacer(1, 20))
     
+    # Financial Summary
+    if getattr(report, "financialMetrics", None) and report.financialMetrics.ticker:
+        elements.append(Paragraph("Financial Summary (Converted to EUR)", heading_style))
+        fm = report.financialMetrics
+        fin_data = [
+            ["Financial Metric", "Value", "Financial Metric", "Value"],
+            ["Ticker Symbol", fm.ticker, "Total Revenue", format_currency(fm.total_revenue, fm.currency)],
+            ["Current Price", format_currency(fm.price, fm.currency) + f" ({fm.change:+.2f}%)", "EBIT", format_currency(fm.ebit, fm.currency)],
+            ["Market Cap", format_currency(fm.market_cap, fm.currency), "Total Assets", format_currency(fm.total_assets, fm.currency)],
+            ["Currency", fm.currency, "Total Liabilities", format_currency(fm.total_liabilities, fm.currency)]
+        ]
+        
+        fin_table = Table(fin_data, colWidths=[110, 100, 110, 100], hAlign='LEFT')
+        fin_table.setStyle(TableStyle([
+            ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#f3f4f6')),
+            ('TEXTCOLOR', (0, 0), (-1, 0), colors.HexColor('#1f2937')),
+            ('FONTNAME', (0, 0), (-1, 0), 'Helvetica-Bold'),
+            ('FONTNAME', (0, 1), (0, -1), 'Helvetica-Bold'),
+            ('FONTNAME', (2, 1), (2, -1), 'Helvetica-Bold'),
+            ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
+            ('BOTTOMPADDING', (0, 0), (-1, 0), 10),
+            ('GRID', (0, 0), (-1, -1), 1, colors.HexColor('#e5e7eb')),
+        ]))
+        elements.append(fin_table)
+        elements.append(Spacer(1, 20))
+    
     # Plotly Radar Chart
     elements.append(Paragraph("Risk Dimensions Profile", heading_style))
     try:
@@ -206,7 +249,7 @@ def generate_supplier_pdf(report: SupplierReport) -> bytes:
     elements.append(Paragraph("<b>CONFIDENTIAL - INITIAL RISK ASSESSMENT</b>", contact_style))
     elements.append(Paragraph("NormalizeFS Procurement Intelligence Team", contact_style))
     elements.append(Paragraph("Email: procurement-risk@normalizefs.com | Phone: +1 (800) 555-0199", contact_style))
-    elements.append(Paragraph("123 Enterprise Blvd, Suite 400, Tech District", contact_style))
+    elements.append(Paragraph("Splaiul Independenţei nr. 313, sector 6, Bucureşti, ROMANIA", contact_style))
 
     doc.build(elements)
     pdf_bytes = buffer.getvalue()

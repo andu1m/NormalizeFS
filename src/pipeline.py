@@ -26,8 +26,19 @@ from src.intelligence.signal_classifier import classify
 from src.intelligence.llm_classifier import llm_classify
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
-from src.domain.models import SupplierReport, Signal
+from src.domain.models import SupplierReport, Signal, FinancialMetrics
 from src.db import supabase_client
+
+_EXCHANGE_RATES_TO_EUR = {
+    "USD": 0.92,
+    "GBP": 1.17,
+    "CHF": 1.03,
+    "SEK": 0.088,
+    "JPY": 0.006,
+    "EUR": 1.0,
+    "CAD": 0.68,
+    "AUD": 0.61
+}
 
 # Only suppliers with known tickers get Altman Z-Score financial analysis.
 # Private companies rely solely on news signals for financial scoring.
@@ -147,6 +158,7 @@ def _process_supplier(
 
     # --- 3. Fetch financial data via yfinance ---
     altman_z: float | None = None
+    financial_metrics: FinancialMetrics | None = None
     ticker = _TICKER_MAP.get(supplier_name.upper()) or _TICKER_MAP.get((parent_name or "").upper())
     if not ticker:
         ticker = resolve_ticker(supplier_name)
@@ -173,6 +185,20 @@ def _process_supplier(
                         x5 = tr / ta
                         altman_z = 1.2 * x1 + 1.4 * x2 + 3.3 * x3 + 0.6 * x4 + 1.0 * x5
                     # If ta or tl is 0, altman_z stays None → aggregator handles gracefully
+                    
+                    currency = financials.get("currency", "USD").upper()
+                    rate = _EXCHANGE_RATES_TO_EUR.get(currency, 0.92)  # default to USD rate
+                    financial_metrics = FinancialMetrics(
+                        ticker=ticker,
+                        currency="EUR",
+                        price=float(financials.get("price", 0)) * rate,
+                        change=float(financials.get("change", 0)),
+                        market_cap=sc_mc * rate,
+                        total_revenue=tr * rate,
+                        ebit=ebit * rate,
+                        total_assets=ta * rate,
+                        total_liabilities=tl * rate,
+                    )
                 except (ValueError, TypeError) as e:
                     print(f"  [yfinance] Error computing Z-score for {ticker}: {e}")
         except Exception as e:
@@ -210,6 +236,7 @@ def _process_supplier(
         riskProfile=risk_profile,
         signals=signals,
         changes=changes,
+        financialMetrics=financial_metrics,
     )
     
     # --- 9. SAP Integration PoC Sync ---
