@@ -18,7 +18,7 @@ import concurrent.futures
 from datetime import datetime, timezone
 from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
-from src.connectors.gnews import GNewsConnector
+from src.connectors.gnews import GNewsConnector, GNewsRateLimitError
 from src.connectors.twelvedata import TwelveDataConnector, resolve_ticker
 from src.connectors.sap import SapConnector
 from src.data.supplier_categories import get_category, get_category_risk_keywords
@@ -64,10 +64,64 @@ _TICKER_MAP: dict[str, str | None] = {
     "RS GROUP PLC": "RS1.L",
 }
 
+import re as _re
+_LEGAL_SUFFIX_RE = _re.compile(
+    r'\b(?:SAS|SARL|SRL|SC|S\.R\.O\.?|SRO|SP\.?\s*Z\.?\s*O\.?\s*O\.?|SPZOO|'
+    r'GMBH|LLP|LLC|INC\.?|CORP\.?|LTD\.?|SA|NV|KFT|AS|KG|SPA|AG|AB|PLC|'
+    r'SPOL\.?\s*S\.?\s*R\.?\s*O\.?|S\.P\.A\.?)\s*$',
+    _re.IGNORECASE
+)
+
+
+def _build_query_variants(supplier_name: str, parent_name: str) -> list[tuple[str, str]]:
+    """
+    Build an ordered list of (level_label, query_string) for the GNews cascade.
+
+    Levels:
+      L1: Exact phrase match  — '"MARKEM IMAJE SAS"'
+      L2: Strip legal suffix  — 'MARKEM IMAJE'
+      L3: Parent company name — 'Markem-Imaje'
+      L4: First 2 significant words — 'Markem Imaje'
+    """
+    variants: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    def _add(label: str, query: str) -> None:
+        q = query.strip()
+        if len(q) < 4:
+            return
+        key = q.lower()
+        if key in seen:
+            return
+        seen.add(key)
+        variants.append((label, q))
+
+    # L1 — exact phrase (quoted)
+    _add("L1-exact", f'"{supplier_name}"')
+
+    # L2 — strip legal suffix and trailing '&'
+    stripped = _LEGAL_SUFFIX_RE.sub('', supplier_name).strip().rstrip('&').strip()
+    if stripped.lower() != supplier_name.lower():
+        _add("L2-no-suffix", stripped)
+
+    # L3 — parent company name
+    if parent_name:
+        _add("L3-parent", parent_name)
+
+    # L4 — first 2 significant words (skip 1-char tokens)
+    words = [w for w in supplier_name.split() if len(w) > 1]
+    if len(words) >= 2:
+        _add("L4-short", " ".join(words[:2]))
+
+    return variants
+
 
 def _load_cached_articles(supplier_id: str) -> list[dict] | None:
     """
-    Load cached GNews articles from Supabase if they exist and are < 24h old.
+    Load cached GNews articles from Supabase.
+    TTL policy:
+      - Articles found → 24h (stable news doesn't change fast)
+      - Empty results  →  2h (retry the cascade sooner)
     Falls back to None on any error (treated as a cache miss).
     """
     entry = supabase_client.gnews_cache_get(supplier_id)
@@ -75,7 +129,8 @@ def _load_cached_articles(supplier_id: str) -> list[dict] | None:
         return None
     articles, fetched_at = entry
     age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
-    if age_hours > 24:
+    ttl = 24 if articles else 2  # shorter TTL for empty results
+    if age_hours > ttl:
         return None  # Stale — will be refreshed
     return articles
 
@@ -110,23 +165,41 @@ def _process_supplier(
 
     print(f"[Pipeline] Processing {idx + 1}/{total}: {supplier_name} (Category: {category})")
 
-    # --- 1. Fetch news articles + classify into Signals ---
+    # --- 1. Fetch news articles via query cascade + classify into Signals ---
     signals: list[Signal] = []
+    rate_limited = False
     cached = _load_cached_articles(supplier_id)
     if cached is not None:
         all_articles = cached
     else:
-        try:
-            # General name query — broad coverage
-            query = f'"{supplier_name}"'
-            general_articles = gnews.fetch_articles(supplier_name, max_results=15, query_override=query)
+        all_articles = []
+        query_variants = _build_query_variants(supplier_name, parent_name)
+        winning_query: str | None = None
 
-            # Risk-targeted query — uses category-specific keywords so that
-            # e.g. IT suppliers surface breach/CVE and professional services
-            # surface fraud/SEC articles rather than a one-size-fits-all query.
-            risk_articles = gnews.fetch_risk_articles(supplier_name, max_results=10, category=category)
+        for level, query in query_variants:
+            try:
+                general_articles = gnews.fetch_articles(supplier_name, max_results=15, query_override=query)
+            except GNewsRateLimitError:
+                print(f"  [GNews] Rate-limited at {level} for {supplier_name}")
+                rate_limited = True
+                break
 
-            # Merge and deduplicate by URL so the same article isn't classified twice
+            if not general_articles:
+                print(f"  [GNews] {level} returned 0 articles for '{query}' — trying next level")
+                continue
+
+            # Found articles — also fetch risk-targeted articles with the same query term
+            winning_query = query
+            try:
+                risk_articles = gnews.fetch_risk_articles(
+                    supplier_name, max_results=10, category=category,
+                    query_term_override=winning_query,
+                )
+            except GNewsRateLimitError:
+                risk_articles = []
+                rate_limited = True  # partial success — keep general articles
+
+            # Merge and deduplicate by URL
             seen_urls: set[str] = {a["url"] for a in general_articles}
             for art in risk_articles:
                 if art["url"] not in seen_urls:
@@ -134,10 +207,17 @@ def _process_supplier(
                     seen_urls.add(art["url"])
 
             all_articles = general_articles
+            print(f"  [GNews] {level} found {len(all_articles)} articles for '{query}'")
+            break
+
+        # Cache policy:
+        #   - Articles found  → cache (24h TTL in loader)
+        #   - Empty, no rate-limit → cache empty [] (2h TTL in loader)
+        #   - Rate-limited     → don't cache (retry next run immediately)
+        if all_articles:
             _save_cached_articles(supplier_id, all_articles)
-        except Exception as e:
-            print(f"  [GNews] Error: {e}")
-            all_articles = []
+        elif not rate_limited:
+            _save_cached_articles(supplier_id, [])
 
     filtered_articles: list[FilteredArticle] = []
 
@@ -236,6 +316,7 @@ def _process_supplier(
         country=country,
         previous_profile=prev_profile,
         category=category,
+        news_fetch_failed=rate_limited,
     )
 
     # --- 6. Detect changes ---
@@ -265,6 +346,7 @@ def _process_supplier(
         financialMetrics=financial_metrics,
         websiteUrl=contact_info.get("website", ""),
         phone=contact_info.get("phone", ""),
+        rateLimited=rate_limited,
     )
     
     # --- 10. SAP Integration PoC Sync ---
@@ -274,10 +356,20 @@ def _process_supplier(
     return report
 
 
-def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
+def run_pipeline(max_workers: int = 3) -> list[SupplierReport]:
     """
     Run the full data pipeline for all suppliers in the Excel file.
     Uses ThreadPoolExecutor for parallel processing (up to max_workers at a time).
+
+    max_workers defaults to 3.  Combined with the global 1.5s throttle in the
+    GNews connector, this keeps request rate at ~0.7 req/s — well under
+    Google's rate-limit threshold.  Cached suppliers process instantly, so
+    the parallelism still helps with non-GNews steps (sanctions, yfinance, etc).
+
+    After the parallel pass, any supplier that ended up with 0 articles
+    (news_fetch_failed or genuinely empty) is retried sequentially with a short
+    delay, so transient 503s don't permanently suppress a supplier's risk profile.
+
     Returns a list of SupplierReport objects ready for the React frontend.
     """
     gnews = GNewsConnector()
@@ -303,6 +395,34 @@ def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
 
     # Sort by numeric ID for consistent ordering
     reports.sort(key=lambda r: int(r.id.split('-')[1]))
+
+    # Retry pass: suppliers that came back with 0 signals AND no financial data
+    # were likely rate-limited.  Re-run them sequentially with a small delay so
+    # Google's rate window resets.
+    import time as _time
+    retry_indices = [
+        i for i, r in enumerate(reports)
+        if r.rateLimited
+    ]
+    if retry_indices:
+        print(f"\n[Pipeline] Retrying {len(retry_indices)} suppliers with insufficient data (rate-limit recovery)...")
+        _time.sleep(5)  # Give Google a moment before the retry burst
+        for list_idx, report_idx in enumerate(retry_indices):
+            r = reports[report_idx]
+            # Extract original supplier index from the report ID (sup-N → N-1)
+            try:
+                raw_idx = int(r.id.split('-')[1]) - 1
+                sup = raw_suppliers[raw_idx]
+            except (IndexError, ValueError):
+                continue
+            print(f"  Retrying {list_idx + 1}/{len(retry_indices)}: {r.name}")
+            try:
+                retried = _process_supplier(raw_idx, sup, total, gnews, td, sap)
+                reports[report_idx] = retried
+            except Exception as exc:
+                print(f"  [Pipeline] Retry failed for {r.name}: {exc}")
+            if list_idx < len(retry_indices) - 1:
+                _time.sleep(2)  # Throttle retries
 
     print(f"\n[Pipeline] Done. {len(reports)} reports generated.")
     return reports

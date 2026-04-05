@@ -15,8 +15,7 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
   const navigate = useNavigate();
   const { riskProfile } = supplier;
 
-  // Let's assume an aggregate confidence based on financial/operational
-  const aggregateConfidence = (riskProfile.financial.confidence + riskProfile.operational.confidence) / 2;
+  const aggregateConfidence = riskProfile.overallConfidence;
 
   let riskVariant: any = 'success';
   if (riskProfile.overallLabel === 'critical') riskVariant = 'critical';
@@ -73,9 +72,11 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
           <div className="sh-badge-wrapper">
             <span className="sh-label">Overall Risk:</span>
             <Badge label={riskProfile.overallLabel} variant={riskVariant} />
+            {riskProfile.dataQuality === 'insufficient' && <Badge label="Insufficient Data" variant="insufficient" />}
+            {riskProfile.dataQuality === 'limited' && <Badge label="Limited Data" variant="warning" />}
           </div>
           <div className="sh-confidence">
-            <ConfidenceBar score={aggregateConfidence} label="Data Confidence" />
+            <ConfidenceBar score={aggregateConfidence} label="Data Confidence" dataQuality={riskProfile.dataQuality} />
           </div>
           <div style={{ display: 'flex', gap: '8px' }}>
             <button

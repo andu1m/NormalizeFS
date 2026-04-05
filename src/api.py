@@ -139,7 +139,12 @@ async def startup():
         age_hours = (datetime.now(timezone.utc) - saved_at).total_seconds() / 3600
         if age_hours < supabase_client._REPORT_TTL_HOURS:
             try:
-                fresh.append(SupplierReport(**report_dict))
+                r = SupplierReport(**report_dict)
+                # Don't serve insufficient-data reports from cache — force a re-run
+                if r.riskProfile.dataQuality == "insufficient" and len(r.signals) == 0:
+                    stale_ids.add(sid)
+                else:
+                    fresh.append(r)
             except Exception:
                 stale_ids.add(sid)
         else:
@@ -163,9 +168,17 @@ async def startup():
 
     try:
         supplier_reports = run_pipeline()
-        # Persist every freshly computed report back to Supabase
+        # Persist freshly computed reports — but skip insufficient-data ones so that
+        # a rate-limited/failed GNews fetch doesn't freeze an empty result in the cache
+        # for 24 hours.  Those suppliers will be re-run on the next pipeline cycle.
+        cached_count = 0
         for report in supplier_reports:
-            supabase_client.full_report_set(report.id, report.model_dump())
+            if report.riskProfile.dataQuality != "insufficient" or len(report.signals) > 0:
+                supabase_client.full_report_set(report.id, report.model_dump())
+                cached_count += 1
+            else:
+                print(f"  [API] Skipping disk cache for {report.name} (insufficient data — will retry next run)")
+        print(f"  [API] Cached {cached_count}/{len(supplier_reports)} reports to disk.")
 
         watchlist_reports = _run_watchlist_reports()
 

@@ -22,6 +22,10 @@ class RiskProfile(BaseModel):
     overall: float = Field(ge=0.0, le=1.0)
     overallLabel: Literal["low", "medium", "high", "critical"] = "low"
     overallConfidence: float = Field(ge=0.0, le=1.0, default=0.0, description="Weighted aggregate of dimension confidences")
+    dataQuality: Literal["sufficient", "limited", "insufficient"] = Field(
+        default="insufficient",
+        description="Data coverage indicator: sufficient (5+ signals or financial data), limited (1-4 signals), insufficient (no signals and no financial data)",
+    )
     financial: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
     operational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
     reputational: RiskDimension = Field(default_factory=lambda: RiskDimension(score=0.0, confidence=0.0))
@@ -97,6 +101,7 @@ class SupplierReport(BaseModel):
     financialMetrics: Optional[FinancialMetrics] = None
     websiteUrl: str = ""
     phone: str = ""
+    rateLimited: bool = Field(default=False, description="True when GNews hit 429/503 — eligible for retry")
 
 
 def risk_label(score: float) -> Literal["low", "medium", "high", "critical"]:

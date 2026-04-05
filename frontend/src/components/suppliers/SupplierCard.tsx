@@ -60,7 +60,10 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier, selectable
           <span className="sc-risk-value" style={{ color: riskColor }}>{(riskProfile.overall * 100).toFixed(0)}</span>
           <TrendArrow trend={riskProfile.overall > 0.6 ? 'worsening' : 'stable'} />
         </div>
-        <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+        <div style={{ display: 'flex', gap: '6px', alignItems: 'center' }}>
+          <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+          {riskProfile.dataQuality === 'insufficient' && <Badge label="No Data" variant="insufficient" />}
+        </div>
       </div>
 
       <div className="sc-dimensions">
@@ -82,7 +85,7 @@ export const SupplierCard: React.FC<SupplierCardProps> = ({ supplier, selectable
       </div>
 
       <div className="sc-footer">
-        <ConfidenceBar score={riskProfile.financial.confidence} label="Data Confidence" />
+        <ConfidenceBar score={riskProfile.overallConfidence} label="Data Confidence" dataQuality={riskProfile.dataQuality} />
       </div>
 
       {selectable && (

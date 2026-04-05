@@ -27,6 +27,7 @@ export interface RiskProfile {
   overall: number;          // 0-1
   overallLabel: 'low' | 'medium' | 'high' | 'critical';
   overallConfidence: number; // 0-1 (weighted aggregate of dimension confidences)
+  dataQuality: 'sufficient' | 'limited' | 'insufficient'; // data coverage indicator
   financial: RiskDimension;
   operational: RiskDimension;
   reputational: RiskDimension;

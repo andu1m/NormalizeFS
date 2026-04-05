@@ -246,6 +246,31 @@ def _normalize_altman(z_score: float | None) -> float:
 # Main aggregation
 # ---------------------------------------------------------------------------
 
+def _compute_data_quality(
+    total_signals: int,
+    has_financial_data: bool,
+    has_sanctions_data: bool,
+    news_fetch_failed: bool = False,
+) -> str:
+    """
+    Classify data coverage so the frontend can distinguish "verified safe"
+    from "we don't know".
+
+      sufficient:   5+ signals OR financial data with any signals
+      limited:      1-4 signals (no financial data)
+      insufficient: 0 signals and no financial data, OR news fetch failed with no other data
+    """
+    # If news fetching failed, downgrade quality since the absence of signals
+    # is due to an API error, not genuinely clean news coverage.
+    if news_fetch_failed and total_signals == 0 and not has_financial_data:
+        return "insufficient"
+    if total_signals >= 5 or (has_financial_data and total_signals >= 1):
+        return "sufficient"
+    if total_signals >= 1 or has_financial_data or has_sanctions_data:
+        return "limited"
+    return "insufficient"
+
+
 def aggregate(
     signals: list[Signal],
     sanctions_hits: list[dict],
@@ -253,17 +278,19 @@ def aggregate(
     country: str = "",
     previous_profile: RiskProfile | None = None,
     category: str = "other",
+    news_fetch_failed: bool = False,
 ) -> RiskProfile:
     """
     Aggregate all data sources into a single RiskProfile.
 
     Data flow:
-      signals      → operational, reputational, cyber, (partial) financial/compliance/geopolitical
-      sanctions    → compliance boost
-      altman_z     → financial (hard data)
-      country      → geopolitical baseline
-      category     → dimension weight selection
-      prev_profile → trend detection
+      signals          → operational, reputational, cyber, (partial) financial/compliance/geopolitical
+      sanctions        → compliance boost
+      altman_z         → financial (hard data)
+      country          → geopolitical baseline
+      category         → dimension weight selection
+      prev_profile     → trend detection
+      news_fetch_failed → flag when GNews returned an error (vs. genuinely no news)
     """
     prev = previous_profile
 
@@ -275,6 +302,14 @@ def aggregate(
     geopolitical_signals = [s for s in signals if s.category == "geopolitical"]
     cyber_signals = [s for s in signals if s.category == "cyber"]
 
+    # ===== DATA QUALITY =====
+    data_quality = _compute_data_quality(
+        total_signals=len(signals),
+        has_financial_data=altman_z is not None,
+        has_sanctions_data=len(sanctions_hits) > 0,
+        news_fetch_failed=news_fetch_failed,
+    )
+
     # ===== FINANCIAL =====
     # Two data sources: Altman Z-Score (structured) + news signals (unstructured)
     fin_signal_score = _compute_signal_score(financial_signals)
@@ -285,10 +320,14 @@ def aggregate(
     altman_risk = _normalize_altman(altman_z)
 
     if altman_z is not None:
-        # Blend: 60% Altman (hard accounting data) + 40% news signals
-        fin_score = altman_risk * 0.6 + fin_signal_score * 0.4
-        # Altman data is high confidence; blend with signal confidence if signals exist
-        fin_conf = 0.85 if not financial_signals else (0.85 * 0.7 + fin_signal_conf * 0.3)
+        if financial_signals:
+            # Both data sources: 60% Altman + 40% news signals
+            fin_score = altman_risk * 0.6 + fin_signal_score * 0.4
+            fin_conf = 0.85 * 0.7 + fin_signal_conf * 0.3
+        else:
+            # Altman only — trust it more heavily (no news to dilute with)
+            fin_score = altman_risk * 0.90
+            fin_conf = 0.80
         fin_factors = [f"Altman Z-Score: {altman_z:.2f} ({'safe' if altman_z > 2.99 else 'grey zone' if altman_z > 1.81 else 'distress'})"] + fin_factors
     else:
         # No ticker data — rely solely on news signals
@@ -416,23 +455,44 @@ def aggregate(
     overall = round(0.75 * weighted_sum + 0.25 * max_dim_score, 4)
 
     # ===== OVERALL CONFIDENCE =====
-    # Weighted average of dimension confidences using the same category weights.
-    # This means dimensions that contribute more to the overall score also
-    # contribute more to the overall confidence.
-    overall_confidence = round(
-        sum(dimensions[dim].confidence * weights.get(dim, 0.0) for dim in dimensions),
-        4,
-    )
+    # Weighted-average of dimension confidences, but only from dimensions that
+    # have some data.  Dimensions with zero confidence (= no data) are excluded
+    # so they don't dilute the metric.  If NO dimension has data, confidence = 0.
+    dims_with_data = {dim: d for dim, d in dimensions.items() if d.confidence > 0}
+    if dims_with_data:
+        data_weight_sum = sum(weights.get(dim, 0.0) for dim in dims_with_data)
+        if data_weight_sum > 0:
+            overall_confidence = round(
+                sum(dimensions[dim].confidence * weights.get(dim, 0.0) for dim in dims_with_data) / data_weight_sum,
+                4,
+            )
+        else:
+            overall_confidence = 0.0
+    else:
+        overall_confidence = 0.0
 
-    # Safety floor: a supplier with any dimension in critical/high territory
-    # cannot be labelled as "low" risk overall, regardless of other zeros.
-    if max_dim_score >= 0.70:
-        overall = max(overall, 0.40)
+    # ===== SAFETY FLOORS =====
+    # Graduated floors so a single severe dimension cannot be averaged to "low".
+    if max_dim_score >= 0.80:
+        overall = max(overall, 0.50)       # At least medium
+    elif max_dim_score >= 0.60:
+        overall = max(overall, 0.35)       # Near-medium
+
+    # ===== UNCERTAINTY FLOOR =====
+    # When we have insufficient data, "unknown" is not the same as "safe".
+    # Apply a modest floor so these suppliers don't appear deceptively green.
+    if data_quality == "insufficient":
+        # No signals, no financial data — we genuinely don't know the risk.
+        # Floor at 0.25 (low-end but not zero) so the UI doesn't show "0% safe".
+        overall = max(overall, 0.25)
+        if overall_confidence == 0.0:
+            overall_confidence = 0.05  # Tiny confidence: "we have almost nothing"
 
     return RiskProfile(
-        overall=overall,
+        overall=round(overall, 4),
         overallLabel=risk_label(overall),
-        overallConfidence=overall_confidence,
+        overallConfidence=round(overall_confidence, 4),
+        dataQuality=data_quality,
         financial=financial,
         operational=operational,
         reputational=reputational,

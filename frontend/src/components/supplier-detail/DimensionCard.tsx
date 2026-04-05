@@ -30,8 +30,11 @@ export const DimensionCard: React.FC<DimensionCardProps> = ({
     }
   };
 
+  const noData = dimension.confidence === 0 && dimension.score === 0;
+
   let color = 'var(--color-success)';
-  if (dimension.score > 0.8) color = 'var(--color-critical)';
+  if (noData) color = 'var(--color-text-tertiary, #9ca3af)';
+  else if (dimension.score > 0.8) color = 'var(--color-critical)';
   else if (dimension.score > 0.6) color = 'var(--color-danger)';
   else if (dimension.score > 0.4) color = 'var(--color-warning)';
 
@@ -58,10 +61,11 @@ export const DimensionCard: React.FC<DimensionCardProps> = ({
         <div className="dim-card-title">
           <div className="dim-card-icon">{getIcon()}</div>
           <h3>{name}</h3>
+          {noData && <span style={{ fontSize: '0.65rem', fontWeight: 600, padding: '2px 6px', borderRadius: '4px', backgroundColor: 'rgba(217, 119, 6, 0.1)', color: 'var(--color-warning)', marginLeft: '6px' }}>No Data</span>}
         </div>
         <div className="dim-card-header-right">
           <div className="dim-card-score" style={{ color }}>
-            {(dimension.score * 100).toFixed(0)}
+            {noData ? '--' : (dimension.score * 100).toFixed(0)}
           </div>
           <button
             className="dim-card-ask-ai"

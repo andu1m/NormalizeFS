@@ -59,10 +59,13 @@ export const SupplierRow: React.FC<SupplierRowProps> = ({ supplier, selectable, 
         </div>
       </td>
       <td style={{ padding: '16px' }}>
-        <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+        <div style={{ display: 'flex', gap: '6px', alignItems: 'center' }}>
+          <Badge label={riskProfile.overallLabel} variant={riskProfile.overallLabel === 'critical' ? 'critical' : riskProfile.overallLabel === 'high' ? 'danger' : riskProfile.overallLabel === 'medium' ? 'warning' : 'success'} />
+          {riskProfile.dataQuality === 'insufficient' && <Badge label="No Data" variant="insufficient" />}
+        </div>
       </td>
-      <td style={{ padding: '16px' }}>
-        {Math.round(riskProfile.financial.confidence * 100)}%
+      <td style={{ padding: '16px', color: riskProfile.dataQuality === 'insufficient' ? 'var(--color-warning)' : 'var(--color-text-secondary)', fontWeight: riskProfile.dataQuality === 'insufficient' ? 600 : 400 }}>
+        {riskProfile.dataQuality === 'insufficient' ? '--' : `${Math.round(riskProfile.overallConfidence * 100)}%`}
       </td>
     </tr>
   );
