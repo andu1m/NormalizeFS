@@ -148,6 +148,23 @@ async def get_supplier_pdf(supplier_id: str):
         raise HTTPException(status_code=500, detail="Failed to generate PDF report")
 
 
+@app.post("/api/suppliers/{supplier_id}/sync-sap")
+async def sync_supplier_to_sap(supplier_id: str):
+    """Manual trigger to push a single supplier's current risk report to SAP S/4HANA."""
+    target_report = next((r for r in _cached_reports if r.id == supplier_id), None)
+    if not target_report:
+        raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+        
+    from src.connectors.sap import SapConnector
+    sap = SapConnector()
+    
+    success = sap.push_risk_assessment(target_report)
+    if not success:
+        raise HTTPException(status_code=400, detail="SAP Sync is disabled in environment settings.")
+        
+    return {"status": "success", "message": f"Supplier {supplier_id} synced to SAP S/4HANA PoC log."}
+
+
 @app.get("/api/suppliers/{supplier_id}/alternatives")
 async def get_alternatives(supplier_id: str):
     """

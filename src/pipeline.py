@@ -20,6 +20,7 @@ from src.data.loader import load_suppliers
 from src.data.sanctions import check_sanctions
 from src.connectors.gnews import GNewsConnector
 from src.connectors.twelvedata import TwelveDataConnector, resolve_ticker
+from src.connectors.sap import SapConnector
 from src.data.supplier_categories import get_category, get_category_risk_keywords
 from src.intelligence.signal_classifier import classify
 from src.intelligence.llm_classifier import llm_classify
@@ -78,6 +79,7 @@ def _process_supplier(
     total: int,
     gnews: GNewsConnector,
     td: TwelveDataConnector,
+    sap: SapConnector,
     supplier_id_override: str | None = None,
 ) -> SupplierReport:
     """
@@ -196,7 +198,7 @@ def _process_supplier(
     save_profile(supplier_id, risk_profile)
 
     # --- 8. Assemble SupplierReport ---
-    return SupplierReport(
+    report = SupplierReport(
         id=supplier_id,
         name=supplier_name,
         parentName=parent_name,
@@ -209,6 +211,12 @@ def _process_supplier(
         signals=signals,
         changes=changes,
     )
+    
+    # --- 9. SAP Integration PoC Sync ---
+    # Trigger SAP Business Partner update with the new risk profile
+    sap.push_risk_assessment(report)
+
+    return report
 
 
 def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
@@ -219,6 +227,7 @@ def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
     """
     gnews = GNewsConnector()
     td = TwelveDataConnector()
+    sap = SapConnector()
 
     raw_suppliers = load_suppliers()
     reports: list[SupplierReport] = []
@@ -226,7 +235,7 @@ def run_pipeline(max_workers: int = 10) -> list[SupplierReport]:
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = {
-            executor.submit(_process_supplier, idx, sup, total, gnews, td): idx
+            executor.submit(_process_supplier, idx, sup, total, gnews, td, sap): idx
             for idx, sup in enumerate(raw_suppliers)
         }
         for future in concurrent.futures.as_completed(futures):
@@ -256,6 +265,7 @@ def run_single_supplier(
     """Run the pipeline for a single supplier (useful for on-demand refresh and ad-hoc analysis)."""
     gnews = GNewsConnector()
     td = TwelveDataConnector()
+    sap = SapConnector()
 
     sup = {
         "supplier_name": supplier_name,
@@ -266,4 +276,4 @@ def run_single_supplier(
         "street": street,
     }
 
-    return _process_supplier(0, sup, 1, gnews, td, supplier_id_override=supplier_id)
+    return _process_supplier(0, sup, 1, gnews, td, sap, supplier_id_override=supplier_id)
