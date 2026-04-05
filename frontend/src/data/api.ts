@@ -137,3 +137,18 @@ export async function fetchAlternatives(supplierId: string): Promise<import('../
   if (!res.ok) throw new Error(`Alternatives fetch failed: ${res.status}`);
   return res.json();
 }
+
+/**
+ * Delete a supplier by ID from the backend caches and watchlist.
+ * Invalidates the local cache.
+ */
+export async function deleteSupplier(supplierId: string): Promise<void> {
+  const res = await fetch(`${API_BASE}/api/suppliers/${supplierId}`, {
+    method: 'DELETE',
+  });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.detail ?? `Delete failed: ${res.status}`);
+  }
+  invalidateCache();
+}

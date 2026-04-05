@@ -313,3 +313,21 @@ def full_report_set(supplier_id: str, report: dict) -> None:
         _disk_report_set(supplier_id, report)
     except Exception as exc:
         logger.warning(f"[DB] disk report_set error for {supplier_id}: {exc}")
+
+
+def full_report_delete(supplier_id: str) -> None:
+    """
+    Remove a full serialised SupplierReport from the cache.
+    Deletes from Supabase when available, and also attempts local disk deletion.
+    """
+    client = _get_client()
+    if client is not None and not _SUPABASE_TABLE_MISSING:
+        try:
+            client.table("supplier_reports").delete().eq("supplier_id", supplier_id).execute()
+        except Exception as exc:
+            logger.warning(f"[DB] full_report_delete error for {supplier_id}: {exc}")
+    # Disk fallback
+    try:
+        (_DISK_CACHE_DIR / f"{supplier_id}.json").unlink(missing_ok=True)
+    except Exception as exc:
+        pass

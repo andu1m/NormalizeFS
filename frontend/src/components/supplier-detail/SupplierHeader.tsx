@@ -1,7 +1,8 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ChevronLeft, Scale, Download } from 'lucide-react';
+import { ChevronLeft, Scale, Download, Trash2 } from 'lucide-react';
 import { Supplier } from '../../types';
+import { deleteSupplier } from '../../data/api';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
 import './SupplierHeader.css';
@@ -24,6 +25,17 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
 
   const handleDownloadPdf = () => {
     window.open(`http://localhost:8000/api/suppliers/${supplier.id}/pdf`, '_blank');
+  };
+
+  const handleDelete = async () => {
+    if (window.confirm(`Are you sure you want to delete ${supplier.name}? This will remove it from the dashboard.`)) {
+      try {
+        await deleteSupplier(supplier.id);
+        navigate('/');
+      } catch (err) {
+        alert('Failed to delete supplier: ' + err);
+      }
+    }
   };
 
   return (
@@ -67,6 +79,15 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
             >
               <Download size={15} />
               Report
+            </button>
+            <button
+              className="sh-compare-btn"
+              onClick={handleDelete}
+              style={{ backgroundColor: 'var(--color-bg)', color: 'var(--color-critical)', borderColor: 'var(--color-border)' }}
+              title="Delete Supplier"
+            >
+              <Trash2 size={15} />
+              Delete
             </button>
           </div>
         </div>

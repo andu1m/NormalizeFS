@@ -195,6 +195,34 @@ async def get_supplier(supplier_id: str):
     raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
 
 
+@app.delete("/api/suppliers/{supplier_id}")
+async def delete_supplier(supplier_id: str):
+    """Delete a supplier by ID from memory, watchlist, and cache."""
+    global _cached_reports
+    target = next((r for r in _cached_reports if r.id == supplier_id), None)
+    if not target:
+        raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+
+    # Remove from memory
+    _cached_reports = [r for r in _cached_reports if r.id != supplier_id]
+
+    # Remove from watchlist
+    try:
+        from src.data.watchlist import remove_from_watchlist
+        remove_from_watchlist(supplier_id)
+    except Exception:
+        pass
+
+    # Remove from cache
+    try:
+        from src.db.supabase_client import full_report_delete
+        full_report_delete(supplier_id)
+    except Exception:
+        pass
+
+    return {"status": "success", "message": f"Supplier {supplier_id} deleted."}
+
+
 @app.get("/api/suppliers/{supplier_id}/pdf")
 async def get_supplier_pdf(supplier_id: str):
     """Generate and return a PDF report for a single supplier."""

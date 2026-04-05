@@ -26473,3 +26473,8158 @@
 
 ---
 
+## [2026-04-05 03:25:14 UTC] SAP HANA Sync: SYCIP GORRES VELAYO & CO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2990689')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2990689",
+  "NormalizeFsRiskScore_c": 20.58,
+  "NormalizeFsRiskConfidence_c": 17.35,
+  "FinancialRisk_c": 19.5,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:14.536855+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:14 UTC] SAP HANA Sync: MARKEM IMAJE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2922209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2922209",
+  "NormalizeFsRiskScore_c": 4.35,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:14.549389+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:14 UTC] SAP HANA Sync: MICROSOFT CHINA CO LTD GUANGZHOU
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4199682')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4199682",
+  "NormalizeFsRiskScore_c": 12.94,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:14.693718+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:14 UTC] SAP HANA Sync: SIX SECONDS ITALIA SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2917322')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2917322",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:14.770794+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:15 UTC] SAP HANA Sync: MANCERA SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3181778')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3181778",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:15.018158+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:15 UTC] SAP HANA Sync: EYS EQUIPO Y SOLUCIONES SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6533105')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6533105",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:15.586258+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:15 UTC] SAP HANA Sync: SECURIMED SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9891560')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9891560",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:15.451559+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:16 UTC] SAP HANA Sync: MICROSOFT CHINA CO LTD GUANGZHOU
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4199682')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4199682",
+  "NormalizeFsRiskScore_c": 12.94,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:16.475414+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: SYCIP GORRES VELAYO & CO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2990689')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2990689",
+  "NormalizeFsRiskScore_c": 20.58,
+  "NormalizeFsRiskConfidence_c": 17.35,
+  "FinancialRisk_c": 19.5,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.050101+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: MANCERA SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3181778')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3181778",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.137836+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: SECURIMED SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9891560')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9891560",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.139452+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: SIX SECONDS ITALIA SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2917322')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2917322",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.142795+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: EYS EQUIPO Y SOLUCIONES SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6533105')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6533105",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.390094+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: MARKEM IMAJE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2922209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2922209",
+  "NormalizeFsRiskScore_c": 4.35,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.389439+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: SECURIMED SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9891560')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9891560",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.804922+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:17 UTC] SAP HANA Sync: MANCERA SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3181778')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3181778",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:17.833485+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: EYS EQUIPO Y SOLUCIONES SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6533105')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6533105",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.054995+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: SIX SECONDS ITALIA SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2917322')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2917322",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.030914+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: MICROSOFT CHINA CO LTD GUANGZHOU
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4199682')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4199682",
+  "NormalizeFsRiskScore_c": 12.94,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.067678+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: MARKEM IMAJE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2922209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2922209",
+  "NormalizeFsRiskScore_c": 4.35,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.431886+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: EDENRED UK GROUP LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8557661')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8557661",
+  "NormalizeFsRiskScore_c": 4.23,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.728922+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:18 UTC] SAP HANA Sync: SYCIP GORRES VELAYO & CO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2990689')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2990689",
+  "NormalizeFsRiskScore_c": 20.58,
+  "NormalizeFsRiskConfidence_c": 17.35,
+  "FinancialRisk_c": 19.5,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.359180+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:19 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2626497')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2626497",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:19.031897+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:19 UTC] SAP HANA Sync: EQUIPNET MEXICO S DE RL DE CV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2717717')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2717717",
+  "NormalizeFsRiskScore_c": 11.37,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:18.991414+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:20 UTC] SAP HANA Sync: EDENRED UK GROUP LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8557661')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8557661",
+  "NormalizeFsRiskScore_c": 4.23,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:20.877938+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:21 UTC] SAP HANA Sync: BOEING MATERIAL HANDLING CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2576405')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2576405",
+  "NormalizeFsRiskScore_c": 19.97,
+  "NormalizeFsRiskConfidence_c": 28.0,
+  "FinancialRisk_c": 29.19,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:21.186845+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:21 UTC] SAP HANA Sync: EQUIPNET MEXICO S DE RL DE CV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2717717')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2717717",
+  "NormalizeFsRiskScore_c": 11.37,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:21.508362+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:21 UTC] SAP HANA Sync: FISHER SCIENTIFIC SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2733277')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2733277",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 10.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:21.539851+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:21 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2626497')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2626497",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:21.832774+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:22 UTC] SAP HANA Sync: MICROSOFT CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6339650')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6339650",
+  "NormalizeFsRiskScore_c": 26.67,
+  "NormalizeFsRiskConfidence_c": 50.43,
+  "FinancialRisk_c": 18.53,
+  "OperationalRisk_c": 10.62,
+  "ComplianceRisk_c": 32.68,
+  "CyberRisk_c": 34.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 13.81,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:22.236215+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:24 UTC] SAP HANA Sync: AGILENT TECHNOLOGIES LDA UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4034467')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4034467",
+  "NormalizeFsRiskScore_c": 4.82,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.21,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:23.999459+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:24 UTC] SAP HANA Sync: EDENRED FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6169619')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6169619",
+  "NormalizeFsRiskScore_c": 3.9,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:24.597794+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:24 UTC] SAP HANA Sync: FISHER SCIENTIFIC SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2733277')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2733277",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 10.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:24.823313+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:24 UTC] SAP HANA Sync: ECOVADIS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2418716')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2418716",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:24.801397+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:24 UTC] SAP HANA Sync: RS COMPONENTS CORPORATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2400462')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2400462",
+  "NormalizeFsRiskScore_c": 13.56,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:24.785490+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:25 UTC] SAP HANA Sync: BOEING MATERIAL HANDLING CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2576405')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2576405",
+  "NormalizeFsRiskScore_c": 19.97,
+  "NormalizeFsRiskConfidence_c": 28.0,
+  "FinancialRisk_c": 29.19,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:25.146489+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:25 UTC] SAP HANA Sync: MICROSOFT CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6339650')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6339650",
+  "NormalizeFsRiskScore_c": 26.67,
+  "NormalizeFsRiskConfidence_c": 50.43,
+  "FinancialRisk_c": 18.53,
+  "OperationalRisk_c": 10.62,
+  "ComplianceRisk_c": 32.68,
+  "CyberRisk_c": 34.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 13.81,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:25.145320+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:25 UTC] SAP HANA Sync: CONTINI SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4809456')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4809456",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:25.022292+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:25 UTC] SAP HANA Sync: RS COMPONENTS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3227171')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3227171",
+  "NormalizeFsRiskScore_c": 4.46,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:25.176058+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:25 UTC] SAP HANA Sync: LINKEDIN CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8862723')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8862723",
+  "NormalizeFsRiskScore_c": 27.41,
+  "NormalizeFsRiskConfidence_c": 48.34,
+  "FinancialRisk_c": 6.25,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 38.78,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 56.92,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:25.747902+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2626497')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2626497",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.082501+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: FISHER SCIENTIFIC SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2733277')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2733277",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 10.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.021034+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: EDENRED UK GROUP LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8557661')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8557661",
+  "NormalizeFsRiskScore_c": 4.23,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.097107+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: EQUIPNET MEXICO S DE RL DE CV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2717717')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2717717",
+  "NormalizeFsRiskScore_c": 11.37,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.510425+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: MICROSOFT CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6339650')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6339650",
+  "NormalizeFsRiskScore_c": 26.67,
+  "NormalizeFsRiskConfidence_c": 50.43,
+  "FinancialRisk_c": 18.53,
+  "OperationalRisk_c": 10.62,
+  "ComplianceRisk_c": 32.68,
+  "CyberRisk_c": 34.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 13.81,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.698593+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:26 UTC] SAP HANA Sync: BOEING MATERIAL HANDLING CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2576405')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2576405",
+  "NormalizeFsRiskScore_c": 19.97,
+  "NormalizeFsRiskConfidence_c": 28.0,
+  "FinancialRisk_c": 29.19,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:26.776362+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:27 UTC] SAP HANA Sync: AGILENT TECHNOLOGIES LDA UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4034467')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4034467",
+  "NormalizeFsRiskScore_c": 4.82,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.21,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:27.022309+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:28 UTC] SAP HANA Sync: RS COMPONENTS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3227171')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3227171",
+  "NormalizeFsRiskScore_c": 4.46,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:28.051778+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:28 UTC] SAP HANA Sync: TALENT GARDEN S P A
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7946738')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7946738",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:27.992380+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:28 UTC] SAP HANA Sync: LINKEDIN CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8862723')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8862723",
+  "NormalizeFsRiskScore_c": 27.41,
+  "NormalizeFsRiskConfidence_c": 48.34,
+  "FinancialRisk_c": 6.25,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 38.78,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 56.92,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:28.315425+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:28 UTC] SAP HANA Sync: EDENRED FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6169619')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6169619",
+  "NormalizeFsRiskScore_c": 3.9,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:28.266462+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:28 UTC] SAP HANA Sync: IMARK SISTEM SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1479068')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1479068",
+  "NormalizeFsRiskScore_c": 10.15,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:28.695152+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:29 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1010250')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1010250",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:28.944134+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:29 UTC] SAP HANA Sync: ECOVADIS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2418716')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2418716",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:29.462217+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:29 UTC] SAP HANA Sync: TALENT GARDEN S P A
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7946738')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7946738",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:29.553636+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:29 UTC] SAP HANA Sync: RS COMPONENTS CORPORATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2400462')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2400462",
+  "NormalizeFsRiskScore_c": 13.56,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:29.916444+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:30 UTC] SAP HANA Sync: GTIE AMIENS S A S
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7518202')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7518202",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:30.131640+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:30 UTC] SAP HANA Sync: GTIE AMIENS S A S
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7518202')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7518202",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:30.225509+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:31 UTC] SAP HANA Sync: UXELLO HAUTS DE FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7651649')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7651649",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:31.237185+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:33 UTC] SAP HANA Sync: CEGELEC PICARDIE INDUSTRIE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8452494')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8452494",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:33.122954+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:33 UTC] SAP HANA Sync: CEGELEC PICARDIE INDUSTRIE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8452494')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8452494",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:33.276068+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:33 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1010250')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1010250",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:33.352981+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:33 UTC] SAP HANA Sync: UXELLO HAUTS DE FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7651649')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7651649",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:33.459049+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:34 UTC] SAP HANA Sync: IMARK SISTEM SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1479068')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1479068",
+  "NormalizeFsRiskScore_c": 10.15,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:33.857876+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: RS COMPONENTS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3227171')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3227171",
+  "NormalizeFsRiskScore_c": 4.46,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.465205+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7339515')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7339515",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.469730+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: PINKERTON CONSULTING &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2417321')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2417321",
+  "NormalizeFsRiskScore_c": 7.57,
+  "NormalizeFsRiskConfidence_c": 21.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.503500+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: NV SECURITAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5499398')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5499398",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.611433+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS GUVENLIK HIZ AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8312264')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8312264",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.674214+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2225166')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2225166",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.675356+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5941350')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5941350",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.793768+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: ECOVADIS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2418716')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2418716",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.718393+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS SERVICES ROMANIA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1633440')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1633440",
+  "NormalizeFsRiskScore_c": 9.48,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.824844+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: RS COMPONENTS CORPORATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2400462')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2400462",
+  "NormalizeFsRiskScore_c": 13.56,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.824844+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: EDENRED FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6169619')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6169619",
+  "NormalizeFsRiskScore_c": 3.9,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.826768+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:35 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6274219')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6274219",
+  "NormalizeFsRiskScore_c": 5.17,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:35.890650+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:36 UTC] SAP HANA Sync: CONTINI SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4809456')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4809456",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:36.010276+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:36 UTC] SAP HANA Sync: AGILENT TECHNOLOGIES LDA UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4034467')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4034467",
+  "NormalizeFsRiskScore_c": 4.82,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.21,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:36.254905+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:36 UTC] SAP HANA Sync: SECURITAS POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4106878')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4106878",
+  "NormalizeFsRiskScore_c": 7.76,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:36.436477+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:37 UTC] SAP HANA Sync: LINKEDIN CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8862723')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8862723",
+  "NormalizeFsRiskScore_c": 27.41,
+  "NormalizeFsRiskConfidence_c": 48.34,
+  "FinancialRisk_c": 6.25,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 38.78,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 56.92,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:37.129965+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:37 UTC] SAP HANA Sync: PINKERTON CORPORATE RISK MANAGEMENT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8182466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8182466",
+  "NormalizeFsRiskScore_c": 5.75,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:37.269249+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7339515')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7339515",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.110882+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: PINKERTON CONSULTING &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2417321')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2417321",
+  "NormalizeFsRiskScore_c": 7.57,
+  "NormalizeFsRiskConfidence_c": 21.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.107565+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2225166')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2225166",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.114234+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS GUVENLIK HIZ AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8312264')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8312264",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.116729+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4106878')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4106878",
+  "NormalizeFsRiskScore_c": 7.76,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.117831+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5941350')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5941350",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.221841+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: PINKERTON CORPORATE RISK MANAGEMENT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8182466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8182466",
+  "NormalizeFsRiskScore_c": 5.75,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.609695+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: NV SECURITAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5499398')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5499398",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.442184+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS SERVICES ROMANIA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1633440')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1633440",
+  "NormalizeFsRiskScore_c": 9.48,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.594681+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:38 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6274219')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6274219",
+  "NormalizeFsRiskScore_c": 5.17,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:38.593897+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:42 UTC] SAP HANA Sync: FIDUCIAL SECURITE HUMAINE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6775357')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6775357",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:42.549817+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:42 UTC] SAP HANA Sync: EUROECO SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5132498')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5132498",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:42.546723+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:42 UTC] SAP HANA Sync: TELEFONICA GLOBAL SOLUTIONS USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4202218')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4202218",
+  "NormalizeFsRiskScore_c": 6.56,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:42.696936+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:42 UTC] SAP HANA Sync: CORROSION PROBE INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6498301')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6498301",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:42.697853+00:00"
+}
+```
+
+---
+
+
+```
+
+---
+
+## [2026-04-05 03:25:42 UTC] SAP HANA Sync: BERGAMI PACKAGING SOLUTIONS SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7783514')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7783514",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:42.771675+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:44 UTC] SAP HANA Sync: TALENT GARDEN S P A
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7946738')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7946738",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:44.340192+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: FIDUCIAL SECURITE HUMAINE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6775357')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6775357",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.031351+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: EUROECO SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5132498')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5132498",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.033695+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: CORROSION PROBE INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6498301')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6498301",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.129286+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: IMARK SISTEM SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1479068')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1479068",
+  "NormalizeFsRiskScore_c": 10.15,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.027998+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1010250')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1010250",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.026898+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: BERGAMI PACKAGING SOLUTIONS SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7783514')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7783514",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.196975+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: PROTECTAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7480407')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7480407",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:44.981971+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: COMPANHIA DISTRIBUIDORA DE GAS DO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5511072')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5511072",
+  "NormalizeFsRiskScore_c": 15.75,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.265524+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: TELEFONICA GLOBAL SOLUTIONS USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4202218')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4202218",
+  "NormalizeFsRiskScore_c": 6.56,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.317023+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:45 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4067486')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4067486",
+  "NormalizeFsRiskScore_c": 13.71,
+  "NormalizeFsRiskConfidence_c": 29.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 26.25,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:45.959144+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:46 UTC] SAP HANA Sync: CEGELEC PICARDIE INDUSTRIE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8452494')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8452494",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:46.605697+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:47 UTC] SAP HANA Sync: UXELLO HAUTS DE FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7651649')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7651649",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:47.190240+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:47 UTC] SAP HANA Sync: GTIE AMIENS S A S
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7518202')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7518202",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:47.292505+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:48 UTC] SAP HANA Sync: PROTECTAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7480407')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7480407",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:48.480784+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:48 UTC] SAP HANA Sync: PALANTIR TECHNOLOGIES INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1206606')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1206606",
+  "NormalizeFsRiskScore_c": 4.76,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:48.791368+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:48 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4067486')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4067486",
+  "NormalizeFsRiskScore_c": 13.71,
+  "NormalizeFsRiskConfidence_c": 29.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 26.25,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:48.888568+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:49 UTC] SAP HANA Sync: SPOTIFY USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7264273')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7264273",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:49.100022+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:50 UTC] SAP HANA Sync: PALANTIR TECHNOLOGIES INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1206606')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1206606",
+  "NormalizeFsRiskScore_c": 4.76,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:50.422877+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:50 UTC] SAP HANA Sync: ADECCO PERSONALDIENSTLEISTUNGEN
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5407019')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5407019",
+  "NormalizeFsRiskScore_c": 6.1,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:50.528872+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:50 UTC] SAP HANA Sync: ADECCO FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7759999')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7759999",
+  "NormalizeFsRiskScore_c": 25.24,
+  "NormalizeFsRiskConfidence_c": 48.85,
+  "FinancialRisk_c": 21.92,
+  "OperationalRisk_c": 23.13,
+  "ComplianceRisk_c": 36.5,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 10.62,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:50.598215+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: ADECCO USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1174727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1174727",
+  "NormalizeFsRiskScore_c": 13.4,
+  "NormalizeFsRiskConfidence_c": 38.13,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 20.96,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.044641+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: SERVICIOS INTEGRALES ADECCO SA DE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6883793')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6883793",
+  "NormalizeFsRiskScore_c": 12.21,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.176026+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: ADECCO SZEMELYZETI KOEZVETITO KFT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2473437')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2473437",
+  "NormalizeFsRiskScore_c": 9.62,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 26.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.282768+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: ADECCO HIZMET VE DANISMANLIK AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9333246')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9333246",
+  "NormalizeFsRiskScore_c": 10.77,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.266994+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: SPOTIFY USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7264273')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7264273",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.811929+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: HPV ENGINEERING S R O
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9795448')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9795448",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.730460+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:51 UTC] SAP HANA Sync: ADECCO PERSONNEL SERVICES NV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1332087')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1332087",
+  "NormalizeFsRiskScore_c": 6.14,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:51.654922+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: ADECCO PERSONNEL SERVICES NV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1332087')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1332087",
+  "NormalizeFsRiskScore_c": 6.14,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.300310+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: ADECCO PERSONALDIENSTLEISTUNGEN
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5407019')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5407019",
+  "NormalizeFsRiskScore_c": 6.1,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.341622+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: ADECCO ITALIA SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2450110')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2450110",
+  "NormalizeFsRiskScore_c": 9.42,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.034216+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6274219')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6274219",
+  "NormalizeFsRiskScore_c": 5.17,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.490852+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: ADECCO FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7759999')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7759999",
+  "NormalizeFsRiskScore_c": 25.24,
+  "NormalizeFsRiskConfidence_c": 48.85,
+  "FinancialRisk_c": 21.92,
+  "OperationalRisk_c": 23.13,
+  "ComplianceRisk_c": 36.5,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 10.62,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.480164+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4106878')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4106878",
+  "NormalizeFsRiskScore_c": 7.76,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.697766+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5941350')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5941350",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.709544+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS SERVICES ROMANIA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1633440')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1633440",
+  "NormalizeFsRiskScore_c": 9.48,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.714060+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS GUVENLIK HIZ AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8312264')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8312264",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.710197+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7339515')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7339515",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.734665+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: ADECCO ITALIA SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2450110')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2450110",
+  "NormalizeFsRiskScore_c": 9.42,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.584430+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: ADECCO SZEMELYZETI KOEZVETITO KFT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2473437')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2473437",
+  "NormalizeFsRiskScore_c": 9.62,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 26.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.936620+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:53 UTC] SAP HANA Sync: PINKERTON CONSULTING &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2417321')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2417321",
+  "NormalizeFsRiskScore_c": 7.57,
+  "NormalizeFsRiskConfidence_c": 21.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:53.842139+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: ADECCO HIZMET VE DANISMANLIK AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9333246')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9333246",
+  "NormalizeFsRiskScore_c": 10.77,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.184189+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2225166')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2225166",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.121454+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: ADECCO USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1174727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1174727",
+  "NormalizeFsRiskScore_c": 13.4,
+  "NormalizeFsRiskConfidence_c": 38.13,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 20.96,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.243987+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: NV SECURITAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5499398')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5499398",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.122558+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: PINKERTON CORPORATE RISK MANAGEMENT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8182466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8182466",
+  "NormalizeFsRiskScore_c": 5.75,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.413504+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:54 UTC] SAP HANA Sync: SERVICIOS INTEGRALES ADECCO SA DE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6883793')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6883793",
+  "NormalizeFsRiskScore_c": 12.21,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:54.536420+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: HPV ENGINEERING S R O
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9795448')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9795448",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:55.826403+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: MEDI KAUF BRAUN GMBH & CO KG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2233198')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2233198",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.965060+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: BETONCONSULT SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9358951')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9358951",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.981642+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: ADECCO UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4209587')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4209587",
+  "NormalizeFsRiskScore_c": 19.31,
+  "NormalizeFsRiskConfidence_c": 34.38,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 38.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.973363+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: PUBLICIS GROUPE MEDIA BUCHAREST SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1052383')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1052383",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.982518+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: ANEXIA SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7845034')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7845034",
+  "NormalizeFsRiskScore_c": 6.04,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.984047+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:56 UTC] SAP HANA Sync: DANEKER SPOL SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8691391')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8691391",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:56.991514+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:57 UTC] SAP HANA Sync: FUNKWERK SECURITY SOLUTIONS GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5090254')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5090254",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:57.130285+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:57 UTC] SAP HANA Sync: CARL ZEISS IQS DEUTSCHLAND GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7525814')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7525814",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:57.141679+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:57 UTC] SAP HANA Sync: TECHTIM ELECTRIC SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3393769')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3393769",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:57.173350+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:57 UTC] SAP HANA Sync: CYBER HUNTERS INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7391572')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7391572",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:57.388382+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:58 UTC] SAP HANA Sync: ANEXIA SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7845034')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7845034",
+  "NormalizeFsRiskScore_c": 6.04,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:58.915990+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: BETONCONSULT SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9358951')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9358951",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.030854+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: DANEKER SPOL SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8691391')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8691391",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.219033+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: CYBER HUNTERS INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7391572')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7391572",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.224607+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: CARL ZEISS IQS DEUTSCHLAND GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7525814')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7525814",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.301738+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: MEDI KAUF BRAUN GMBH & CO KG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2233198')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2233198",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.240854+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: PUBLICIS GROUPE MEDIA BUCHAREST SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1052383')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1052383",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.393636+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: ADECCO UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4209587')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4209587",
+  "NormalizeFsRiskScore_c": 19.31,
+  "NormalizeFsRiskConfidence_c": 34.38,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 38.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.317014+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:25:59 UTC] SAP HANA Sync: FUNKWERK SECURITY SOLUTIONS GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5090254')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5090254",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:25:59.223089+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:00 UTC] SAP HANA Sync: TECHTIM ELECTRIC SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3393769')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3393769",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:00.266616+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:01 UTC] SAP HANA Sync: COSTRATEGIX LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6565144')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6565144",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:01.417072+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:01 UTC] SAP HANA Sync: F M INSTRUMENTATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5390137')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5390137",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:01.707569+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:01 UTC] SAP HANA Sync: CLOUDINARY INC.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2983897')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2983897",
+  "NormalizeFsRiskScore_c": 5.23,
+  "NormalizeFsRiskConfidence_c": 5.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:01.644253+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:01 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES (CHINA) CO.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2323155')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2323155",
+  "NormalizeFsRiskScore_c": 14.53,
+  "NormalizeFsRiskConfidence_c": 8.45,
+  "FinancialRisk_c": 10.62,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:01.802142+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:02 UTC] SAP HANA Sync: CLOUDINARY INC.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2983897')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2983897",
+  "NormalizeFsRiskScore_c": 5.23,
+  "NormalizeFsRiskConfidence_c": 5.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:02.996466+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:03 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES (CHINA) CO.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2323155')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2323155",
+  "NormalizeFsRiskScore_c": 14.53,
+  "NormalizeFsRiskConfidence_c": 8.45,
+  "FinancialRisk_c": 10.62,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:03.374707+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:03 UTC] SAP HANA Sync: COSTRATEGIX LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6565144')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6565144",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:03.373975+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:03 UTC] SAP HANA Sync: F M INSTRUMENTATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5390137')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5390137",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:03.373300+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: CORROSION PROBE INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6498301')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6498301",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.248656+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: EUROECO SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5132498')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5132498",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.418148+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: COMPANHIA DISTRIBUIDORA DE GAS DO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5511072')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5511072",
+  "NormalizeFsRiskScore_c": 15.75,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.419393+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: BERGAMI PACKAGING SOLUTIONS SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7783514')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7783514",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.420756+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: TELEFONICA GLOBAL SOLUTIONS USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4202218')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4202218",
+  "NormalizeFsRiskScore_c": 6.56,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.421833+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: SONATA INFORMATION TECHNOLOGY
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4335371')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4335371",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.389344+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: BDO INDIA LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9340209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9340209",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.627638+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: SONATA INFORMATION TECHNOLOGY
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4335371')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4335371",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.497456+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:05 UTC] SAP HANA Sync: CRAZY EGG INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7205285')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7205285",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.756033+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:06 UTC] SAP HANA Sync: BDO INDIA LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9340209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9340209",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:05.992773+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:06 UTC] SAP HANA Sync: CRAZY EGG INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7205285')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7205285",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:06.250941+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:07 UTC] SAP HANA Sync: KEYENCE CORP OF AMERICA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8076466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8076466",
+  "NormalizeFsRiskScore_c": 9.09,
+  "NormalizeFsRiskConfidence_c": 11.0,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 19.5,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:07.450004+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: CLOUDFIDE SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1078046')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1078046",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:08.104437+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: LDE POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5755800')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5755800",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:08.293416+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: KEYENCE CORP OF AMERICA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8076466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8076466",
+  "NormalizeFsRiskScore_c": 9.09,
+  "NormalizeFsRiskConfidence_c": 11.0,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 19.5,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:07.997213+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7852283')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7852283",
+  "NormalizeFsRiskScore_c": 12.19,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 11.25,
+  "OperationalRisk_c": 26.25,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:08.532442+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: FIDUCIAL SECURITE HUMAINE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6775357')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6775357",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:08.441828+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:08 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1067926')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1067926",
+  "NormalizeFsRiskScore_c": 14.65,
+  "NormalizeFsRiskConfidence_c": 23.08,
+  "FinancialRisk_c": 13.25,
+  "OperationalRisk_c": 15.44,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:08.875985+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: HLV LIMITED
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8619091')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8619091",
+  "NormalizeFsRiskScore_c": 18.72,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 33.95,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.411339+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: INFOSYS BPM LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3361632')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3361632",
+  "NormalizeFsRiskScore_c": 12.56,
+  "NormalizeFsRiskConfidence_c": 21.55,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.304142+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4067486')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4067486",
+  "NormalizeFsRiskScore_c": 13.71,
+  "NormalizeFsRiskConfidence_c": 29.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 26.25,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.395578+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: DELL GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1088123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1088123",
+  "NormalizeFsRiskScore_c": 8.97,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 21.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.597354+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7619627')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7619627",
+  "NormalizeFsRiskScore_c": 14.04,
+  "NormalizeFsRiskConfidence_c": 25.81,
+  "FinancialRisk_c": 14.81,
+  "OperationalRisk_c": 31.05,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.599982+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:09 UTC] SAP HANA Sync: CLOUDFIDE SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1078046')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1078046",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:09.945954+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: LDE POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5755800')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5755800",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.137908+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: PROTECTAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7480407')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7480407",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.579538+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: XLC PERSONNEL SERVICES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3392182')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3392182",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.447492+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: XLC PERSONNEL SERVICES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3392182')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3392182",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.621919+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: HLV LIMITED
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8619091')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8619091",
+  "NormalizeFsRiskScore_c": 18.72,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 33.95,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.575837+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:10 UTC] SAP HANA Sync: DELL GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1088123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1088123",
+  "NormalizeFsRiskScore_c": 8.97,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 21.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:10.805310+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:11 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7619627')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7619627",
+  "NormalizeFsRiskScore_c": 14.04,
+  "NormalizeFsRiskConfidence_c": 25.81,
+  "FinancialRisk_c": 14.81,
+  "OperationalRisk_c": 31.05,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:11.775476+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:12 UTC] SAP HANA Sync: INFOSYS BPM LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3361632')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3361632",
+  "NormalizeFsRiskScore_c": 12.56,
+  "NormalizeFsRiskConfidence_c": 21.55,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:12.296732+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:12 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1067926')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1067926",
+  "NormalizeFsRiskScore_c": 14.65,
+  "NormalizeFsRiskConfidence_c": 23.08,
+  "FinancialRisk_c": 13.25,
+  "OperationalRisk_c": 15.44,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:12.664261+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:13 UTC] SAP HANA Sync: XYLEM WATER SOLUTIONS DEUTSCHLAND
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6584154')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6584154",
+  "NormalizeFsRiskScore_c": 3.63,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:13.492713+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:14 UTC] SAP HANA Sync: ACCENTURE SONG COMUNICACAO BRASIL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2037773')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2037773",
+  "NormalizeFsRiskScore_c": 10.35,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:14.401835+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:14 UTC] SAP HANA Sync: ACCENTURE GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8796988')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8796988",
+  "NormalizeFsRiskScore_c": 4.08,
+  "NormalizeFsRiskConfidence_c": 6.15,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:14.536450+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:14 UTC] SAP HANA Sync: RYAN LLC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3686906')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3686906",
+  "NormalizeFsRiskScore_c": 24.79,
+  "NormalizeFsRiskConfidence_c": 51.99,
+  "FinancialRisk_c": 22.47,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 40.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:14.535332+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:14 UTC] SAP HANA Sync: ACCENTURE SP. Z.O.O.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1674765')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1674765",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:14.537925+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:14 UTC] SAP HANA Sync: GEMA SPOLKA ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3113788')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3113788",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:14.830062+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:15 UTC] SAP HANA Sync: XYLEM WATER SOLUTIONS DEUTSCHLAND
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6584154')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6584154",
+  "NormalizeFsRiskScore_c": 3.63,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:15.196338+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:15 UTC] SAP HANA Sync: SPOTIFY USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7264273')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7264273",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:15.273266+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:15 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7852283')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7852283",
+  "NormalizeFsRiskScore_c": 12.19,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 11.25,
+  "OperationalRisk_c": 26.25,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:15.518426+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:15 UTC] SAP HANA Sync: ACCENTURE SONG COMUNICACAO BRASIL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2037773')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2037773",
+  "NormalizeFsRiskScore_c": 10.35,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:15.881002+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: PALANTIR TECHNOLOGIES INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1206606')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1206606",
+  "NormalizeFsRiskScore_c": 4.76,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:15.974241+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: ACCENTURE SP. Z.O.O.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1674765')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1674765",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.112909+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: ACCENTURE GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8796988')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8796988",
+  "NormalizeFsRiskScore_c": 4.08,
+  "NormalizeFsRiskConfidence_c": 6.15,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.212951+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: ACCENTURE SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5901843')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5901843",
+  "NormalizeFsRiskScore_c": 6.9,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.357146+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: RYAN LLC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3686906')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3686906",
+  "NormalizeFsRiskScore_c": 24.79,
+  "NormalizeFsRiskConfidence_c": 51.99,
+  "FinancialRisk_c": 22.47,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 40.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.360557+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: GEMA SPOLKA ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3113788')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3113788",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.362376+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:16 UTC] SAP HANA Sync: ACCENTURE AG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7543123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7543123",
+  "NormalizeFsRiskScore_c": 4.02,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:16.358326+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:17 UTC] SAP HANA Sync: ACCENTURE LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4810604')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4810604",
+  "NormalizeFsRiskScore_c": 19.1,
+  "NormalizeFsRiskConfidence_c": 48.49,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 24.34,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 19.5,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 16.69,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:17.010744+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:17 UTC] SAP HANA Sync: ACCENTURE SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5901843')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5901843",
+  "NormalizeFsRiskScore_c": 6.9,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:17.364052+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:17 UTC] SAP HANA Sync: ACCENTURE AG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7543123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7543123",
+  "NormalizeFsRiskScore_c": 4.02,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:17.533050+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:19 UTC] SAP HANA Sync: ACCENTURE LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4810604')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4810604",
+  "NormalizeFsRiskScore_c": 19.1,
+  "NormalizeFsRiskConfidence_c": 48.49,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 24.34,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 19.5,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 16.69,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:19.067615+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:19 UTC] SAP HANA Sync: HPV ENGINEERING S R O
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9795448')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9795448",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:19.910306+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:19 UTC] SAP HANA Sync: ADECCO SZEMELYZETI KOEZVETITO KFT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2473437')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2473437",
+  "NormalizeFsRiskScore_c": 9.62,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 26.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:19.953457+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO PERSONNEL SERVICES NV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1332087')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1332087",
+  "NormalizeFsRiskScore_c": 6.14,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.006924+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO HIZMET VE DANISMANLIK AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9333246')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9333246",
+  "NormalizeFsRiskScore_c": 10.77,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.008599+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7759999')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7759999",
+  "NormalizeFsRiskScore_c": 25.24,
+  "NormalizeFsRiskConfidence_c": 48.85,
+  "FinancialRisk_c": 21.92,
+  "OperationalRisk_c": 23.13,
+  "ComplianceRisk_c": 36.5,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 10.62,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.021187+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: SERVICIOS INTEGRALES ADECCO SA DE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6883793')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6883793",
+  "NormalizeFsRiskScore_c": 12.21,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.389932+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO ITALIA SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2450110')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2450110",
+  "NormalizeFsRiskScore_c": 9.42,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.481178+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO PERSONALDIENSTLEISTUNGEN
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5407019')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5407019",
+  "NormalizeFsRiskScore_c": 6.1,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.436377+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1174727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1174727",
+  "NormalizeFsRiskScore_c": 13.4,
+  "NormalizeFsRiskConfidence_c": 38.13,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 20.96,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.527385+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:20 UTC] SAP HANA Sync: ADECCO UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4209587')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4209587",
+  "NormalizeFsRiskScore_c": 19.31,
+  "NormalizeFsRiskConfidence_c": 34.38,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 38.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:20.922897+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:23 UTC] SAP HANA Sync: Amazon
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8423962')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8423962",
+  "NormalizeFsRiskScore_c": 34.32,
+  "NormalizeFsRiskConfidence_c": 68.4,
+  "FinancialRisk_c": 5.84,
+  "OperationalRisk_c": 42.13,
+  "ComplianceRisk_c": 51.25,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 31.5,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:23.903941+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:25 UTC] SAP HANA Sync: Amazon
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8423962')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8423962",
+  "NormalizeFsRiskScore_c": 34.32,
+  "NormalizeFsRiskConfidence_c": 68.4,
+  "FinancialRisk_c": 5.84,
+  "OperationalRisk_c": 42.13,
+  "ComplianceRisk_c": 51.25,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 31.5,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:25.939475+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:27 UTC] SAP HANA Sync: Bitdefender
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8500947')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8500947",
+  "NormalizeFsRiskScore_c": 40.0,
+  "NormalizeFsRiskConfidence_c": 32.49,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 13.13,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 70.86,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 24.13,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:27.806281+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:30 UTC] SAP HANA Sync: Bitdefender
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8500947')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8500947",
+  "NormalizeFsRiskScore_c": 40.0,
+  "NormalizeFsRiskConfidence_c": 32.49,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 13.13,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 70.86,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 24.13,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:30.953473+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: BETONCONSULT SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9358951')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9358951",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.123846+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: PUBLICIS GROUPE MEDIA BUCHAREST SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1052383')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1052383",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.125598+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: ANEXIA SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7845034')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7845034",
+  "NormalizeFsRiskScore_c": 6.04,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.131428+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: MEDI KAUF BRAUN GMBH & CO KG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2233198')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2233198",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.133387+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: DANEKER SPOL SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8691391')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8691391",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.136830+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: TECHTIM ELECTRIC SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3393769')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3393769",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.230783+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:31 UTC] SAP HANA Sync: FUNKWERK SECURITY SOLUTIONS GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5090254')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5090254",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:31.842799+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:32 UTC] SAP HANA Sync: CYBER HUNTERS INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7391572')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7391572",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:32.429207+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:32 UTC] SAP HANA Sync: CARL ZEISS IQS DEUTSCHLAND GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7525814')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7525814",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:32.462815+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:32 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu Limited
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7169675')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7169675",
+  "NormalizeFsRiskScore_c": 23.96,
+  "NormalizeFsRiskConfidence_c": 39.05,
+  "FinancialRisk_c": 20.63,
+  "OperationalRisk_c": 40.62,
+  "ComplianceRisk_c": 10.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:32.907339+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:33 UTC] SAP HANA Sync: CLOUDINARY INC.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2983897')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2983897",
+  "NormalizeFsRiskScore_c": 5.23,
+  "NormalizeFsRiskConfidence_c": 5.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:32.955326+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:35 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu Limited
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7169675')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7169675",
+  "NormalizeFsRiskScore_c": 23.96,
+  "NormalizeFsRiskConfidence_c": 39.05,
+  "FinancialRisk_c": 20.63,
+  "OperationalRisk_c": 40.62,
+  "ComplianceRisk_c": 10.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:35.882298+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:36 UTC] SAP HANA Sync: PwC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8911727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8911727",
+  "NormalizeFsRiskScore_c": 11.13,
+  "NormalizeFsRiskConfidence_c": 22.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 25.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:36.951323+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:38 UTC] SAP HANA Sync: COSTRATEGIX LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6565144')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6565144",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:38.699435+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:38 UTC] SAP HANA Sync: Accenture plc
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9193000')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9193000",
+  "NormalizeFsRiskScore_c": 11.18,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:38.975110+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:39 UTC] SAP HANA Sync: SONATA INFORMATION TECHNOLOGY
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4335371')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4335371",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:39.201320+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:39 UTC] SAP HANA Sync: PwC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8911727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8911727",
+  "NormalizeFsRiskScore_c": 11.13,
+  "NormalizeFsRiskConfidence_c": 22.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 25.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:39.603123+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:40 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu India LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7782255')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7782255",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:40.124900+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:40 UTC] SAP HANA Sync: F M INSTRUMENTATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5390137')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5390137",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:40.052438+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:40 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES (CHINA) CO.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2323155')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2323155",
+  "NormalizeFsRiskScore_c": 14.53,
+  "NormalizeFsRiskConfidence_c": 8.45,
+  "FinancialRisk_c": 10.62,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:40.297779+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:41 UTC] SAP HANA Sync: Accenture plc
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9193000')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9193000",
+  "NormalizeFsRiskScore_c": 11.18,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:41.568657+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:42 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu India LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7782255')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7782255",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:42.560457+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:42 UTC] SAP HANA Sync: Apple Inc.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9951686')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9951686",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:42.884308+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:44 UTC] SAP HANA Sync: BDO INDIA LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9340209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9340209",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:44.328097+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:45 UTC] SAP HANA Sync: Apple Inc.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9951686')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9951686",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:45.571675+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:46 UTC] SAP HANA Sync: KEYENCE CORP OF AMERICA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8076466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8076466",
+  "NormalizeFsRiskScore_c": 9.09,
+  "NormalizeFsRiskConfidence_c": 11.0,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 19.5,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:46.593314+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:46 UTC] SAP HANA Sync: CRAZY EGG INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7205285')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7205285",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:46.819345+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:48 UTC] SAP HANA Sync: CLOUDFIDE SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1078046')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1078046",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:48.600606+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:49 UTC] SAP HANA Sync: DELL GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1088123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1088123",
+  "NormalizeFsRiskScore_c": 8.97,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 21.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:49.364906+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:50 UTC] SAP HANA Sync: HLV LIMITED
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8619091')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8619091",
+  "NormalizeFsRiskScore_c": 18.72,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 33.95,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:49.834893+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:50 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1067926')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1067926",
+  "NormalizeFsRiskScore_c": 14.65,
+  "NormalizeFsRiskConfidence_c": 23.08,
+  "FinancialRisk_c": 13.25,
+  "OperationalRisk_c": 15.44,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:50.887799+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:50 UTC] SAP HANA Sync: LDE POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5755800')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5755800",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:50.992996+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:52 UTC] SAP HANA Sync: INFOSYS BPM LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3361632')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3361632",
+  "NormalizeFsRiskScore_c": 12.56,
+  "NormalizeFsRiskConfidence_c": 21.55,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:52.004186+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:52 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7619627')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7619627",
+  "NormalizeFsRiskScore_c": 14.04,
+  "NormalizeFsRiskConfidence_c": 25.81,
+  "FinancialRisk_c": 14.81,
+  "OperationalRisk_c": 31.05,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:52.312584+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:53 UTC] SAP HANA Sync: XLC PERSONNEL SERVICES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3392182')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3392182",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:53.245862+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:53 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7852283')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7852283",
+  "NormalizeFsRiskScore_c": 12.19,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 11.25,
+  "OperationalRisk_c": 26.25,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:53.657506+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:54 UTC] SAP HANA Sync: RYAN LLC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3686906')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3686906",
+  "NormalizeFsRiskScore_c": 32.91,
+  "NormalizeFsRiskConfidence_c": 51.99,
+  "FinancialRisk_c": 22.47,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 65.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:54.148761+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:57 UTC] SAP HANA Sync: XYLEM WATER SOLUTIONS DEUTSCHLAND
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6584154')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6584154",
+  "NormalizeFsRiskScore_c": 3.63,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:57.171980+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:57 UTC] SAP HANA Sync: ACCENTURE SP. Z.O.O.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1674765')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1674765",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:57.319988+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:57 UTC] SAP HANA Sync: ACCENTURE GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8796988')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8796988",
+  "NormalizeFsRiskScore_c": 4.08,
+  "NormalizeFsRiskConfidence_c": 6.15,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:57.463506+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:57 UTC] SAP HANA Sync: GEMA SPOLKA ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3113788')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3113788",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:57.638170+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:57 UTC] SAP HANA Sync: ACCENTURE SONG COMUNICACAO BRASIL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2037773')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2037773",
+  "NormalizeFsRiskScore_c": 10.35,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:57.739529+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:59 UTC] SAP HANA Sync: ACCENTURE SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5901843')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5901843",
+  "NormalizeFsRiskScore_c": 6.9,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:59.137404+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:26:59 UTC] SAP HANA Sync: ACCENTURE AG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7543123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7543123",
+  "NormalizeFsRiskScore_c": 4.02,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:26:59.296297+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:00 UTC] SAP HANA Sync: ACCENTURE LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4810604')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4810604",
+  "NormalizeFsRiskScore_c": 19.1,
+  "NormalizeFsRiskConfidence_c": 48.49,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 24.34,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 19.5,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 16.69,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:00.041972+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:06 UTC] SAP HANA Sync: Amazon
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8423962')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8423962",
+  "NormalizeFsRiskScore_c": 44.32,
+  "NormalizeFsRiskConfidence_c": 68.4,
+  "FinancialRisk_c": 5.84,
+  "OperationalRisk_c": 42.13,
+  "ComplianceRisk_c": 76.25,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 31.5,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:06.981020+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:11 UTC] SAP HANA Sync: Bitdefender
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8500947')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8500947",
+  "NormalizeFsRiskScore_c": 40.0,
+  "NormalizeFsRiskConfidence_c": 32.49,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 13.13,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 70.86,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 24.13,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:11.721424+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:16 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu Limited
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7169675')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7169675",
+  "NormalizeFsRiskScore_c": 23.96,
+  "NormalizeFsRiskConfidence_c": 39.05,
+  "FinancialRisk_c": 20.63,
+  "OperationalRisk_c": 40.62,
+  "ComplianceRisk_c": 10.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:16.852899+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:21 UTC] SAP HANA Sync: PwC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8911727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8911727",
+  "NormalizeFsRiskScore_c": 21.12,
+  "NormalizeFsRiskConfidence_c": 22.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 50.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:21.136606+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:23 UTC] SAP HANA Sync: Accenture plc
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9193000')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9193000",
+  "NormalizeFsRiskScore_c": 11.18,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:23.115288+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:24 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu India LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7782255')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7782255",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:24.975055+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:30 UTC] SAP HANA Sync: Apple Inc.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9951686')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9951686",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:30.306942+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:35 UTC] SAP HANA Sync: EYS EQUIPO Y SOLUCIONES SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6533105')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6533105",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:35.872848+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:36 UTC] SAP HANA Sync: MANCERA SC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3181778')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3181778",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:36.642441+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:36 UTC] SAP HANA Sync: MICROSOFT CHINA CO LTD GUANGZHOU
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4199682')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4199682",
+  "NormalizeFsRiskScore_c": 12.94,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:36.655972+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:36 UTC] SAP HANA Sync: SYCIP GORRES VELAYO & CO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2990689')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2990689",
+  "NormalizeFsRiskScore_c": 20.58,
+  "NormalizeFsRiskConfidence_c": 17.35,
+  "FinancialRisk_c": 19.5,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:36.660726+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:37 UTC] SAP HANA Sync: SECURIMED SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9891560')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9891560",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:36.947253+00:00"
+}
+```
+
+---
+
+---
+
+## [2026-04-05 03:27:41 UTC] SAP HANA Sync: EDENRED UK GROUP LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8557661')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8557661",
+  "NormalizeFsRiskScore_c": 4.23,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:41.589638+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:41 UTC] SAP HANA Sync: EQUIPNET MEXICO S DE RL DE CV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2717717')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2717717",
+  "NormalizeFsRiskScore_c": 11.37,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:41.807635+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:42 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2626497')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2626497",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:42.371881+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:45 UTC] SAP HANA Sync: FISHER SCIENTIFIC SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2733277')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2733277",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 10.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:45.465261+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:45 UTC] SAP HANA Sync: MICROSOFT CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6339650')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6339650",
+  "NormalizeFsRiskScore_c": 26.67,
+  "NormalizeFsRiskConfidence_c": 50.43,
+  "FinancialRisk_c": 18.53,
+  "OperationalRisk_c": 10.62,
+  "ComplianceRisk_c": 32.68,
+  "CyberRisk_c": 34.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 13.81,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:45.467456+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:45 UTC] SAP HANA Sync: BOEING MATERIAL HANDLING CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2576405')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2576405",
+  "NormalizeFsRiskScore_c": 19.97,
+  "NormalizeFsRiskConfidence_c": 28.0,
+  "FinancialRisk_c": 29.19,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:45.650495+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:47 UTC] SAP HANA Sync: AGILENT TECHNOLOGIES LDA UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4034467')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4034467",
+  "NormalizeFsRiskScore_c": 4.82,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.21,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:47.984847+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:47 UTC] SAP HANA Sync: LINKEDIN CORP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8862723')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8862723",
+  "NormalizeFsRiskScore_c": 27.41,
+  "NormalizeFsRiskConfidence_c": 48.34,
+  "FinancialRisk_c": 6.25,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 38.78,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 56.92,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:47.986423+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:49 UTC] SAP HANA Sync: RS COMPONENTS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3227171')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3227171",
+  "NormalizeFsRiskScore_c": 4.46,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:49.124787+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:49 UTC] SAP HANA Sync: RS COMPONENTS CORPORATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2400462')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2400462",
+  "NormalizeFsRiskScore_c": 13.56,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:49.264115+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:49 UTC] SAP HANA Sync: EDENRED FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6169619')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6169619",
+  "NormalizeFsRiskScore_c": 3.9,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:49.032387+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:49 UTC] SAP HANA Sync: CONTINI SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4809456')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4809456",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:49.263008+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:49 UTC] SAP HANA Sync: ECOVADIS SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2418716')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2418716",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:49.186093+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:50 UTC] SAP HANA Sync: CEGELEC PICARDIE INDUSTRIE SAS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8452494')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8452494",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:50.441323+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:51 UTC] SAP HANA Sync: UXELLO HAUTS DE FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7651649')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7651649",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:51.493627+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:52 UTC] SAP HANA Sync: GTIE AMIENS S A S
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7518202')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7518202",
+  "NormalizeFsRiskScore_c": 16.17,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 34.91,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:52.016706+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:54 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1010250')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1010250",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:54.031355+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:54 UTC] SAP HANA Sync: TALENT GARDEN S P A
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7946738')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7946738",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:54.166109+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:55 UTC] SAP HANA Sync: IMARK SISTEM SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1479068')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1479068",
+  "NormalizeFsRiskScore_c": 10.15,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:55.918074+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:58 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2225166')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2225166",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:58.943008+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: SECURITAS SICHERHEITSDIENSTE GMBH &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7339515')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7339515",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.238986+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: PINKERTON CONSULTING &
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2417321')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2417321",
+  "NormalizeFsRiskScore_c": 7.57,
+  "NormalizeFsRiskConfidence_c": 21.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.239584+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: SECURITAS FRANCE SARL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5941350')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5941350",
+  "NormalizeFsRiskScore_c": 5.07,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.538776+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: SECURITAS GUVENLIK HIZ AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8312264')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8312264",
+  "NormalizeFsRiskScore_c": 10.06,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.539383+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: SECURITAS POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4106878')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4106878",
+  "NormalizeFsRiskScore_c": 7.76,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.895034+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:27:59 UTC] SAP HANA Sync: PINKERTON CORPORATE RISK MANAGEMENT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8182466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8182466",
+  "NormalizeFsRiskScore_c": 5.75,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:27:59.862799+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:00 UTC] SAP HANA Sync: SECURITAS SERVICES ROMANIA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1633440')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1633440",
+  "NormalizeFsRiskScore_c": 9.48,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:00.077510+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:00 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6274219')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6274219",
+  "NormalizeFsRiskScore_c": 5.17,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:00.093273+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:00 UTC] SAP HANA Sync: NV SECURITAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5499398')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5499398",
+  "NormalizeFsRiskScore_c": 5.03,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:00.092394+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:06 UTC] SAP HANA Sync: EUROECO SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5132498')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5132498",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:06.578397+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:06 UTC] SAP HANA Sync: CORROSION PROBE INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6498301')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6498301",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:06.581392+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:06 UTC] SAP HANA Sync: BERGAMI PACKAGING SOLUTIONS SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7783514')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7783514",
+  "NormalizeFsRiskScore_c": 6.5,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:06.580715+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:06 UTC] SAP HANA Sync: TELEFONICA GLOBAL SOLUTIONS USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4202218')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4202218",
+  "NormalizeFsRiskScore_c": 6.56,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:06.579839+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:06 UTC] SAP HANA Sync: FIDUCIAL SECURITE HUMAINE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6775357')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6775357",
+  "NormalizeFsRiskScore_c": 3.45,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:06.578934+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:07 UTC] SAP HANA Sync: COMPANHIA DISTRIBUIDORA DE GAS DO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5511072')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5511072",
+  "NormalizeFsRiskScore_c": 15.75,
+  "NormalizeFsRiskConfidence_c": 11.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:07.131999+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:08 UTC] SAP HANA Sync: PROTECTAS SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7480407')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7480407",
+  "NormalizeFsRiskScore_c": 5.0,
+  "NormalizeFsRiskConfidence_c": 15.0,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:08.316609+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:10 UTC] SAP HANA Sync: SECURITAS SECURITY SERVICES USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4067486')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4067486",
+  "NormalizeFsRiskScore_c": 13.71,
+  "NormalizeFsRiskConfidence_c": 29.9,
+  "FinancialRisk_c": 12.75,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 26.25,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:10.703555+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:13 UTC] SAP HANA Sync: PALANTIR TECHNOLOGIES INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1206606')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1206606",
+  "NormalizeFsRiskScore_c": 4.76,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:13.330928+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:13 UTC] SAP HANA Sync: SPOTIFY USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7264273')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7264273",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:13.585670+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: HPV ENGINEERING S R O
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9795448')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9795448",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.301749+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO PERSONALDIENSTLEISTUNGEN
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5407019')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5407019",
+  "NormalizeFsRiskScore_c": 6.1,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.305129+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO HIZMET VE DANISMANLIK AS
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9333246')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9333246",
+  "NormalizeFsRiskScore_c": 10.77,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.304111+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO USA INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1174727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1174727",
+  "NormalizeFsRiskScore_c": 13.4,
+  "NormalizeFsRiskConfidence_c": 38.13,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 20.96,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.306628+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO PERSONNEL SERVICES NV
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1332087')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1332087",
+  "NormalizeFsRiskScore_c": 6.14,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.335280+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: SERVICIOS INTEGRALES ADECCO SA DE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6883793')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6883793",
+  "NormalizeFsRiskScore_c": 12.21,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 35.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.523296+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO SZEMELYZETI KOEZVETITO KFT
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2473437')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2473437",
+  "NormalizeFsRiskScore_c": 9.62,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 26.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.552424+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:16 UTC] SAP HANA Sync: ADECCO ITALIA SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2450110')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2450110",
+  "NormalizeFsRiskScore_c": 9.42,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:16.843163+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:18 UTC] SAP HANA Sync: ADECCO FRANCE
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7759999')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7759999",
+  "NormalizeFsRiskScore_c": 25.24,
+  "NormalizeFsRiskConfidence_c": 48.85,
+  "FinancialRisk_c": 21.92,
+  "OperationalRisk_c": 23.13,
+  "ComplianceRisk_c": 36.5,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 12.0,
+  "ReputationalRisk_c": 10.62,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:18.304030+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:21 UTC] SAP HANA Sync: ADECCO UK LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4209587')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4209587",
+  "NormalizeFsRiskScore_c": 19.31,
+  "NormalizeFsRiskConfidence_c": 34.38,
+  "FinancialRisk_c": 14.31,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 38.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 13.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:21.755140+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: FUNKWERK SECURITY SOLUTIONS GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5090254')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5090254",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.158954+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: BETONCONSULT SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9358951')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9358951",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.229732+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: CARL ZEISS IQS DEUTSCHLAND GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7525814')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7525814",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.232630+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: CYBER HUNTERS INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7391572')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7391572",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.420502+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: ANEXIA SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7845034')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7845034",
+  "NormalizeFsRiskScore_c": 6.04,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.478094+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: DANEKER SPOL SRO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8691391')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8691391",
+  "NormalizeFsRiskScore_c": 7.61,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 21.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.463552+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:23 UTC] SAP HANA Sync: PUBLICIS GROUPE MEDIA BUCHAREST SA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1052383')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1052383",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:23.586281+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:24 UTC] SAP HANA Sync: MEDI KAUF BRAUN GMBH & CO KG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2233198')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2233198",
+  "NormalizeFsRiskScore_c": 2.88,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:24.178989+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:24 UTC] SAP HANA Sync: TECHTIM ELECTRIC SRL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3393769')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3393769",
+  "NormalizeFsRiskScore_c": 9.1,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 28.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:24.179623+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:25 UTC] SAP HANA Sync: CLOUDINARY INC.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2983897')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2983897",
+  "NormalizeFsRiskScore_c": 5.23,
+  "NormalizeFsRiskConfidence_c": 5.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 8.12,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:25.728521+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:28 UTC] SAP HANA Sync: COSTRATEGIX LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6565144')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6565144",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:28.427915+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:29 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES (CHINA) CO.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2323155')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2323155",
+  "NormalizeFsRiskScore_c": 14.53,
+  "NormalizeFsRiskConfidence_c": 8.45,
+  "FinancialRisk_c": 10.62,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 45.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:29.195465+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:29 UTC] SAP HANA Sync: F M INSTRUMENTATION
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5390137')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5390137",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:29.378708+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:30 UTC] SAP HANA Sync: SONATA INFORMATION TECHNOLOGY
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4335371')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4335371",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:30.041266+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:32 UTC] SAP HANA Sync: BDO INDIA LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9340209')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9340209",
+  "NormalizeFsRiskScore_c": 10.92,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:32.263629+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:34 UTC] SAP HANA Sync: CRAZY EGG INC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7205285')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7205285",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:34.984788+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:34 UTC] SAP HANA Sync: KEYENCE CORP OF AMERICA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8076466')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8076466",
+  "NormalizeFsRiskScore_c": 9.09,
+  "NormalizeFsRiskConfidence_c": 11.0,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 19.5,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:34.981750+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:36 UTC] SAP HANA Sync: CLOUDFIDE SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1078046')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1078046",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:36.224325+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:36 UTC] SAP HANA Sync: HLV LIMITED
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8619091')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8619091",
+  "NormalizeFsRiskScore_c": 18.72,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 33.95,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:36.883519+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:37 UTC] SAP HANA Sync: DELL GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1088123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1088123",
+  "NormalizeFsRiskScore_c": 8.97,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 21.5,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:37.452312+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:39 UTC] SAP HANA Sync: XLC PERSONNEL SERVICES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3392182')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3392182",
+  "NormalizeFsRiskScore_c": 4.31,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:39.416637+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:40 UTC] SAP HANA Sync: INFOSYS BPM LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3361632')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3361632",
+  "NormalizeFsRiskScore_c": 12.56,
+  "NormalizeFsRiskConfidence_c": 21.55,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 40.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:39.942756+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:40 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7619627')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7619627",
+  "NormalizeFsRiskScore_c": 14.04,
+  "NormalizeFsRiskConfidence_c": 25.81,
+  "FinancialRisk_c": 14.81,
+  "OperationalRisk_c": 31.05,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:40.103829+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:40 UTC] SAP HANA Sync: LDE POLSKA SP ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5755800')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5755800",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:40.189471+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:40 UTC] SAP HANA Sync: INFOSYS TECHNOLOGIES
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7852283')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7852283",
+  "NormalizeFsRiskScore_c": 12.19,
+  "NormalizeFsRiskConfidence_c": 26.5,
+  "FinancialRisk_c": 11.25,
+  "OperationalRisk_c": 26.25,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:40.420868+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:41 UTC] SAP HANA Sync: XYLEM WATER SOLUTIONS DEUTSCHLAND
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('6584154')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "6584154",
+  "NormalizeFsRiskScore_c": 3.63,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:41.144882+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:42 UTC] SAP HANA Sync: INFOSYS LTD
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1067926')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1067926",
+  "NormalizeFsRiskScore_c": 14.65,
+  "NormalizeFsRiskConfidence_c": 23.08,
+  "FinancialRisk_c": 13.25,
+  "OperationalRisk_c": 15.44,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:42.067736+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:42 UTC] SAP HANA Sync: ACCENTURE GMBH
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8796988')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8796988",
+  "NormalizeFsRiskScore_c": 4.08,
+  "NormalizeFsRiskConfidence_c": 6.15,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 8.12,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 11.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:42.251774+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:42 UTC] SAP HANA Sync: RYAN LLC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3686906')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3686906",
+  "NormalizeFsRiskScore_c": 32.91,
+  "NormalizeFsRiskConfidence_c": 51.99,
+  "FinancialRisk_c": 22.47,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 65.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 8.12,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:42.545897+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:43 UTC] SAP HANA Sync: ACCENTURE SONG COMUNICACAO BRASIL
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('2037773')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "2037773",
+  "NormalizeFsRiskScore_c": 10.35,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 36.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:43.064591+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:43 UTC] SAP HANA Sync: ACCENTURE SP. Z.O.O.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('1674765')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "1674765",
+  "NormalizeFsRiskScore_c": 6.33,
+  "NormalizeFsRiskConfidence_c": 2.25,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:43.170096+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:43 UTC] SAP HANA Sync: GEMA SPOLKA ZOO
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('3113788')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "3113788",
+  "NormalizeFsRiskScore_c": 7.98,
+  "NormalizeFsRiskConfidence_c": 6.75,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 22.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:43.346146+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:44 UTC] SAP HANA Sync: ACCENTURE SPA
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('5901843')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "5901843",
+  "NormalizeFsRiskScore_c": 6.9,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 20.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:44.210937+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:44 UTC] SAP HANA Sync: ACCENTURE AG
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7543123')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7543123",
+  "NormalizeFsRiskScore_c": 4.02,
+  "NormalizeFsRiskConfidence_c": 19.25,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 10.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:44.271179+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:45 UTC] SAP HANA Sync: ACCENTURE LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('4810604')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "4810604",
+  "NormalizeFsRiskScore_c": 19.1,
+  "NormalizeFsRiskConfidence_c": 48.49,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 24.34,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 19.5,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 16.69,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:45.212062+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:52 UTC] SAP HANA Sync: Amazon
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8423962')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8423962",
+  "NormalizeFsRiskScore_c": 44.32,
+  "NormalizeFsRiskConfidence_c": 68.4,
+  "FinancialRisk_c": 5.84,
+  "OperationalRisk_c": 42.13,
+  "ComplianceRisk_c": 76.25,
+  "CyberRisk_c": 8.12,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 31.5,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:52.945908+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:28:58 UTC] SAP HANA Sync: Bitdefender
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8500947')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8500947",
+  "NormalizeFsRiskScore_c": 40.0,
+  "NormalizeFsRiskConfidence_c": 32.49,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 13.13,
+  "ComplianceRisk_c": 19.5,
+  "CyberRisk_c": 70.86,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 24.13,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:28:58.205550+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:29:02 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu Limited
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7169675')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7169675",
+  "NormalizeFsRiskScore_c": 23.96,
+  "NormalizeFsRiskConfidence_c": 39.05,
+  "FinancialRisk_c": 20.63,
+  "OperationalRisk_c": 40.62,
+  "ComplianceRisk_c": 10.62,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:29:02.141495+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:29:04 UTC] SAP HANA Sync: PwC
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('8911727')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "8911727",
+  "NormalizeFsRiskScore_c": 21.12,
+  "NormalizeFsRiskConfidence_c": 22.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 50.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:29:04.304621+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:29:06 UTC] SAP HANA Sync: Accenture plc
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9193000')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9193000",
+  "NormalizeFsRiskScore_c": 11.18,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 7.64,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 30.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:29:06.195298+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:29:07 UTC] SAP HANA Sync: Deloitte Touche Tohmatsu India LLP
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('7782255')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "7782255",
+  "NormalizeFsRiskScore_c": 12.35,
+  "NormalizeFsRiskConfidence_c": 4.5,
+  "FinancialRisk_c": 0.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 38.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:29:07.720803+00:00"
+}
+```
+
+---
+
+## [2026-04-05 03:29:11 UTC] SAP HANA Sync: Apple Inc.
+- **Target URL:** `PATCH https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_BusinessPartner('9951686')`
+- **Status:** ✅ Successfully serialized for PoC.
+
+```json
+{
+  "BusinessPartner": "9951686",
+  "NormalizeFsRiskScore_c": 5.44,
+  "NormalizeFsRiskConfidence_c": 25.75,
+  "FinancialRisk_c": 3.0,
+  "OperationalRisk_c": 0.0,
+  "ComplianceRisk_c": 0.0,
+  "CyberRisk_c": 0.0,
+  "GeopoliticalRisk_c": 15.0,
+  "ReputationalRisk_c": 0.0,
+  "LastRiskAssessmentDate_c": "2026-04-05T03:29:11.078898+00:00"
+}
+```
+
+---
+
