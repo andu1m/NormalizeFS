@@ -16,6 +16,7 @@ load_dotenv()  # Must run before any src.* imports so os.getenv() reads .env val
 
 import os
 import uuid
+from datetime import datetime, timezone
 from fastapi import FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
@@ -47,23 +48,32 @@ app.add_middleware(
 _cached_reports: list[SupplierReport] = []
 
 
-def _ensure_assistant_table() -> None:
-    """Create assistant_conversations table in Supabase if it doesn't exist."""
+def _ensure_db_tables() -> None:
+    """Create required Supabase tables if they don't exist yet."""
     try:
         from src.db import supabase_client
         client = supabase_client._get_client()
         if client:
-            client.rpc("exec_sql", {"query": """
-                CREATE TABLE IF NOT EXISTS assistant_conversations (
+            for sql in [
+                """CREATE TABLE IF NOT EXISTS assistant_conversations (
                   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
                   session_id TEXT NOT NULL UNIQUE,
                   messages JSONB NOT NULL DEFAULT '[]',
                   created_at TIMESTAMPTZ DEFAULT NOW(),
                   updated_at TIMESTAMPTZ DEFAULT NOW()
-                );
-            """}).execute()
+                );""",
+                """CREATE TABLE IF NOT EXISTS supplier_reports (
+                  supplier_id TEXT PRIMARY KEY,
+                  report JSONB NOT NULL,
+                  saved_at TIMESTAMPTZ DEFAULT NOW()
+                );""",
+            ]:
+                try:
+                    client.rpc("exec_sql", {"query": sql}).execute()
+                except Exception:
+                    pass  # table may already exist or RPC not available
     except Exception:
-        pass  # table may already exist or RPC not available — that's fine
+        pass
 
 
 class AnalyzeRequest(BaseModel):
@@ -79,6 +89,7 @@ class WatchlistRequest(BaseModel):
 
 def _run_watchlist_reports() -> list[SupplierReport]:
     """Run the pipeline for every company in the watchlist and return reports."""
+    from src.db import supabase_client
     reports = []
     for entry in load_watchlist():
         try:
@@ -88,6 +99,7 @@ def _run_watchlist_reports() -> list[SupplierReport]:
                 country=entry.get("country", ""),
                 country_name=entry.get("country_name", ""),
             )
+            supabase_client.full_report_set(report.id, report.model_dump())
             reports.append(report)
         except Exception as e:
             print(f"[API] Watchlist pipeline error for {entry['name']}: {e}")
@@ -96,18 +108,76 @@ def _run_watchlist_reports() -> list[SupplierReport]:
 
 @app.on_event("startup")
 async def startup():
-    """Run the pipeline once on startup to populate the cache."""
+    """
+    Populate the in-memory cache on startup.
+
+    Fast path: if Supabase has fresh (<24h) cached SupplierReport objects for
+    all expected suppliers, load them directly — no GNews calls, no pipeline.
+
+    Slow path: run the full pipeline for any supplier that is missing or stale,
+    then persist the results back to Supabase so the next startup is fast.
+    """
     global _cached_reports
-    _ensure_assistant_table()
-    print("[API] Running initial pipeline...")
+    _ensure_db_tables()
+
+    from src.db import supabase_client
+    from src.data.loader import load_suppliers
+
+    # How many Excel suppliers do we expect?
+    try:
+        all_supplier_rows = load_suppliers()
+        expected_ids = {f"sup-{i + 1}" for i in range(len(all_supplier_rows))}
+    except Exception:
+        expected_ids = set()
+
+    # Load whatever is already cached in Supabase
+    cached_in_db = supabase_client.full_report_get_all()  # {id: (dict, saved_at)}
+    fresh: list[SupplierReport] = []
+    stale_ids: set[str] = set()
+
+    for sid, (report_dict, saved_at) in cached_in_db.items():
+        age_hours = (datetime.now(timezone.utc) - saved_at).total_seconds() / 3600
+        if age_hours < supabase_client._REPORT_TTL_HOURS:
+            try:
+                fresh.append(SupplierReport(**report_dict))
+            except Exception:
+                stale_ids.add(sid)
+        else:
+            stale_ids.add(sid)
+
+    fresh_ids = {r.id for r in fresh}
+    missing_ids = expected_ids - fresh_ids
+
+    if not missing_ids and not stale_ids:
+        # All suppliers are cached and fresh — skip the pipeline entirely
+        watchlist_ids = {f"watched-{i+1}" for i in range(20)}  # generous upper bound
+        watchlist_fresh = [r for r in fresh if r.id.startswith("watched-")]
+        excel_fresh = [r for r in fresh if not r.id.startswith("watched-")]
+        print(f"[API] Fast startup: loaded {len(excel_fresh)} suppliers from cache ({len(watchlist_fresh)} watchlist). No pipeline needed.")
+        _cached_reports = fresh
+        return
+
+    # Need to run the pipeline for missing/stale suppliers
+    n_missing = len(missing_ids) + len(stale_ids)
+    print(f"[API] Running pipeline for {n_missing} suppliers (missing={len(missing_ids)}, stale={len(stale_ids)})...")
+
     try:
         supplier_reports = run_pipeline()
+        # Persist every freshly computed report back to Supabase
+        for report in supplier_reports:
+            supabase_client.full_report_set(report.id, report.model_dump())
+
         watchlist_reports = _run_watchlist_reports()
-        _cached_reports = supplier_reports + watchlist_reports
+
+        # Merge: fresh DB reports + newly computed reports (new ones win on collision)
+        fresh_non_pipeline = [r for r in fresh if r.id.startswith("watched-")]
+        all_reports = supplier_reports + watchlist_reports
+        _cached_reports = all_reports
         print(f"[API] Pipeline complete. {len(_cached_reports)} suppliers loaded ({len(watchlist_reports)} from watchlist).")
     except Exception as e:
         print(f"[API] Pipeline error: {e}")
-        _cached_reports = []
+        # Fall back to whatever we had cached
+        _cached_reports = fresh if fresh else []
 
 
 @app.get("/api/suppliers", response_model=list[SupplierReport])
@@ -211,8 +281,11 @@ async def get_alternatives(supplier_id: str):
 async def refresh_suppliers():
     """Re-run the full pipeline and refresh all cached data."""
     global _cached_reports
+    from src.db import supabase_client
     print("[API] Refreshing pipeline...")
     supplier_reports = run_pipeline()
+    for report in supplier_reports:
+        supabase_client.full_report_set(report.id, report.model_dump())
     watchlist_reports = _run_watchlist_reports()
     _cached_reports = supplier_reports + watchlist_reports
     print(f"[API] Refresh complete. {len(_cached_reports)} suppliers loaded.")

@@ -40,5 +40,12 @@
     "country": "IN",
     "country_name": "",
     "added_at": "2026-04-05T01:57:14Z"
+  },
+  {
+    "id": "watched-7",
+    "name": "Apple Inc.",
+    "country": "US",
+    "country_name": "",
+    "added_at": "2026-04-05T02:59:41Z"
   }
 ]

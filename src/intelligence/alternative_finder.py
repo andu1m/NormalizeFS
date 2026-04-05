@@ -119,7 +119,7 @@ def suggest_llm_alternatives(
                 .maybe_single()
                 .execute()
             )
-            if result.data and _is_cache_valid(result.data["generated_at"]):
+            if result is not None and result.data and _is_cache_valid(result.data["generated_at"]):
                 logger.info(f"[Alternatives] Cache hit for {supplier_id}")
                 return result.data["suggestions"]
         except Exception as exc:
