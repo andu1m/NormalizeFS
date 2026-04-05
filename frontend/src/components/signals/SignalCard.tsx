@@ -52,15 +52,26 @@ export const SignalCard: React.FC<SignalCardProps> = ({ signal, supplierName }) 
           ) : (
             <span>{signal.source}</span>
           )}
-          {['official_filing', 'news_wire'].includes(signal.sourceType) 
+          {['official_filing', 'news_wire'].includes(signal.sourceType)
             ? <span title="Verified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldCheck size={14} color="var(--color-success)" /></span>
             : <span title="Unverified Source" style={{ marginLeft: 4, display: 'flex' }}><ShieldAlert size={14} color="var(--color-warning)" /></span>
           }
+          {signal.sourceCredibility !== undefined && (
+            <span className="sig-credibility" title={`Source credibility: ${Math.round(signal.sourceCredibility * 100)}%`}>
+              {Math.round(signal.sourceCredibility * 100)}% cred
+            </span>
+          )}
         </div>
-        
+
         <div className="sig-badges">
           <Badge label={signal.category} variant="primary" />
           <Badge label={signal.severity} variant={signal.severity === 'critical' ? 'critical' : signal.severity === 'high' ? 'danger' : signal.severity === 'medium' ? 'warning' : 'success'} />
+          <span
+            className={`sig-epistemic sig-epistemic--${signal.epistemic}`}
+            title={`Epistemic status: ${signal.epistemic} (confidence: ${Math.round((signal.epistemicConfidence ?? 0.5) * 100)}%)`}
+          >
+            {signal.epistemic}
+          </span>
         </div>
       </div>
 

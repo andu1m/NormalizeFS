@@ -12,9 +12,31 @@ financial, reputational) rather than forcing a single-winner classification.
 """
 import uuid
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 from src.domain.models import Signal
 from src.data.supplier_categories import get_severity_boosts, CATEGORY_SEVERITY_BOOSTS
+
+
+def _recency_factor(published_at: str) -> float:
+    """
+    Return a recency multiplier in [0.5, 1.0].
+    Articles < 30 days old → 1.0
+    Articles 30–180 days  → linear decay to 0.7
+    Articles > 180 days   → 0.5
+    Recent events are more actionable for procurement decisions.
+    """
+    try:
+        dt = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
+        age_days = (datetime.now(timezone.utc) - dt).days
+    except (ValueError, TypeError):
+        return 0.8  # Unknown date — moderate penalty
+
+    if age_days <= 30:
+        return 1.0
+    elif age_days <= 180:
+        return 1.0 - (age_days - 30) / 150 * 0.3   # 1.0 → 0.7
+    else:
+        return max(0.5, 0.7 - (age_days - 180) / 365 * 0.2)
 
 
 # ----- Keyword maps for classification -----
@@ -346,15 +368,17 @@ def classify(
     )
     source_cred = article.get("sourceCredibility", 0.5)
 
+    recency = _recency_factor(article.get("publishedAt", ""))
+
     signals: list[Signal] = []
     for sig_category, strength in matched_categories:
-        # Secondary categories get a proportionally lower relevance score
-        # to reflect that the article is primarily about the primary category.
+        # Relevance = keyword strength × 0.5 + source credibility × 0.3 + recency × 0.2
+        # Secondary categories are discounted by 0.75 to avoid overshadowing primary.
+        base_relevance = strength * 0.5 + source_cred * 0.3 + recency * 0.2
         if sig_category == primary_category:
-            relevance = min(1.0, strength * 0.6 + source_cred * 0.4)
+            relevance = min(1.0, base_relevance)
         else:
-            # Discount secondary matches so they don't overshadow primary signals
-            relevance = min(1.0, (strength * 0.6 + source_cred * 0.4) * 0.75)
+            relevance = min(1.0, base_relevance * 0.75)
 
         why = _generate_why_it_matters(sig_category, severity, title, category)
 

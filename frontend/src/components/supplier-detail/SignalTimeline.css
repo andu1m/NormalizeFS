@@ -142,3 +142,71 @@
 .st-external-icon {
   opacity: 0.7;
 }
+
+.st-noise-section {
+  border-top: 1px dashed var(--color-border);
+  padding-top: 12px;
+}
+
+.st-noise-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--color-text-tertiary);
+  padding: 4px 0;
+}
+
+.st-noise-toggle:hover {
+  color: var(--color-text-secondary);
+}
+
+.st-noise-list {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.st-noise-item {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.st-noise-title {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.st-noise-title a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.st-noise-title a:hover {
+  text-decoration: underline;
+}
+
+.st-noise-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.75rem;
+}
+
+.st-noise-source {
+  color: var(--color-text-tertiary);
+  font-weight: 500;
+}
+
+.st-noise-reason {
+  color: var(--color-text-tertiary);
+  font-style: italic;
+}

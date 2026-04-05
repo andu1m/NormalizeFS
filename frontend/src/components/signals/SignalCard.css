@@ -126,3 +126,43 @@
 .sig-external-icon {
   opacity: 0.7;
 }
+
+.sig-credibility {
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+
+.sig-epistemic {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid;
+  cursor: default;
+}
+
+.sig-epistemic--fact {
+  color: #15803d;
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.sig-epistemic--opinion {
+  color: #92400e;
+  background: #fef3c7;
+  border-color: #fcd34d;
+}
+
+.sig-epistemic--inference {
+  color: #1d4ed8;
+  background: #dbeafe;
+  border-color: #93c5fd;
+}

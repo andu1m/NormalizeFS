@@ -47,5 +47,19 @@
     "country": "US",
     "country_name": "",
     "added_at": "2026-04-05T02:59:41Z"
+  },
+  {
+    "id": "watched-8",
+    "name": "Carrefour",
+    "country": "",
+    "country_name": "",
+    "added_at": "2026-04-05T03:05:18Z"
+  },
+  {
+    "id": "watched-9",
+    "name": "Lidl",
+    "country": "",
+    "country_name": "",
+    "added_at": "2026-04-05T03:46:59Z"
   }
 ]

@@ -1,3 +1,11 @@
+export interface FilteredArticle {
+  title: string;
+  source: string;
+  url?: string;
+  date?: string;
+  filterReason: string;
+}
+
 export interface Supplier {
   id: string;
   name: string;           // legal entity name
@@ -10,6 +18,7 @@ export interface Supplier {
   riskProfile: RiskProfile;
   signals: Signal[];
   changes: ChangeEvent[];
+  filteredArticles?: FilteredArticle[];
 }
 
 export interface RiskProfile {

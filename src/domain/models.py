@@ -72,6 +72,15 @@ class FinancialMetrics(BaseModel):
     total_liabilities: float = 0.0
 
 
+class FilteredArticle(BaseModel):
+    """An article that was classified as noise and filtered out — kept for transparency."""
+    title: str
+    source: str
+    url: str = ""
+    date: str = ""
+    filterReason: str  # Human-readable reason: "No keyword match", "Low confidence (0.32)", etc.
+
+
 class SupplierReport(BaseModel):
     id: str
     name: str
@@ -84,6 +93,7 @@ class SupplierReport(BaseModel):
     riskProfile: RiskProfile = Field(default_factory=RiskProfile)
     signals: list[Signal] = Field(default_factory=list)
     changes: list[ChangeEvent] = Field(default_factory=list)
+    filteredArticles: list[FilteredArticle] = Field(default_factory=list)
     financialMetrics: Optional[FinancialMetrics] = None
 
 

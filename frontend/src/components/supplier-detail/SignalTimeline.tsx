@@ -1,17 +1,19 @@
 import React, { useState } from 'react';
-import { Signal } from '../../types';
+import { Signal, FilteredArticle } from '../../types';
 import { Badge } from '../common/Badge';
 import { FilterChips } from '../common/FilterChips';
-import { Globe, FileText, Rss, MessageCircle, AlertCircle, ExternalLink } from 'lucide-react';
+import { Globe, FileText, Rss, MessageCircle, AlertCircle, ExternalLink, ChevronDown, ChevronRight } from 'lucide-react';
 import './SignalTimeline.css';
 
 interface SignalTimelineProps {
   signals: Signal[];
+  filteredArticles?: FilteredArticle[];
 }
 
-export const SignalTimeline: React.FC<SignalTimelineProps> = ({ signals }) => {
+export const SignalTimeline: React.FC<SignalTimelineProps> = ({ signals, filteredArticles = [] }) => {
   const [selectedSeverities, setSelectedSeverities] = useState<string[]>([]);
   const [selectedEpistemics, setSelectedEpistemics] = useState<string[]>([]);
+  const [noiseExpanded, setNoiseExpanded] = useState(false);
   
   const severities = ['critical', 'high', 'medium', 'low'];
   const epistemics = ['fact', 'opinion', 'inference'];
@@ -91,6 +93,34 @@ export const SignalTimeline: React.FC<SignalTimelineProps> = ({ signals }) => {
           ))
         )}
       </div>
+
+      {filteredArticles.length > 0 && (
+        <div className="st-noise-section">
+          <button className="st-noise-toggle" onClick={() => setNoiseExpanded(v => !v)}>
+            {noiseExpanded ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
+            <span>{filteredArticles.length} article{filteredArticles.length !== 1 ? 's' : ''} filtered as noise</span>
+          </button>
+          {noiseExpanded && (
+            <div className="st-noise-list">
+              {filteredArticles.map((a, i) => (
+                <div key={i} className="st-noise-item">
+                  <div className="st-noise-title">
+                    {a.url ? (
+                      <a href={a.url} target="_blank" rel="noopener noreferrer">{a.title}</a>
+                    ) : (
+                      <span>{a.title}</span>
+                    )}
+                  </div>
+                  <div className="st-noise-meta">
+                    <span className="st-noise-source">{a.source}</span>
+                    <span className="st-noise-reason">{a.filterReason}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 };

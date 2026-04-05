@@ -99,7 +99,7 @@ export const SupplierDetail: React.FC = () => {
         <h3 className="section-title">Signal Timeline</h3>
         <p className="section-subtitle">Aggregated events affecting this supplier.</p>
         <div className="sd-card">
-          <SignalTimeline signals={supplier.signals} />
+          <SignalTimeline signals={supplier.signals} filteredArticles={supplier.filteredArticles} />
         </div>
       </div>
     </div>

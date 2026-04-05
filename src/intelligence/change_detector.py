@@ -36,21 +36,47 @@ def detect_changes(
     now = datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ")
     changes: list[ChangeEvent] = []
 
+    # Buyer-facing impact templates per dimension
+    _WORSENING_IMPACT = {
+        "financial": "This may affect the supplier's ability to fulfill orders, maintain pricing, or absorb cost shocks — review contract payment terms and consider dual-sourcing.",
+        "operational": "Supply delivery reliability is at risk. Consider activating contingency suppliers or increasing safety stock.",
+        "reputational": "Associating with this supplier may carry brand risk. Review public-facing contracts and co-marketing agreements.",
+        "compliance": "Regulatory or legal exposure detected. Verify the supplier's certifications are current and review indemnification clauses in your contract.",
+        "geopolitical": "Instability in the supplier's operating region may disrupt logistics or trigger trade restrictions. Assess alternative sourcing routes.",
+        "cyber": "Cybersecurity incidents at this supplier could expose shared data or integrated systems. Request the latest security audit and review data-sharing agreements.",
+    }
+    _IMPROVING_IMPACT = {
+        "financial": "Financial pressure on this supplier appears to be easing. Continue standard monitoring.",
+        "operational": "Operational disruptions appear to be resolving. Confirm with your supplier contact before reducing safety stock.",
+        "reputational": "Reputational concerns are subsiding. No immediate action required.",
+        "compliance": "Compliance issues appear to be clearing. Verify certifications remain valid before the next contract renewal.",
+        "geopolitical": "Geopolitical pressure in the supplier's region is stabilising. Resume normal planning horizon.",
+        "cyber": "Cyber risk indicators have decreased. Continue standard data-sharing protocols.",
+    }
+
     if old_profile is None:
         # First run — everything is "new"
         for dim_name in ["financial", "operational", "reputational", "compliance", "geopolitical", "cyber"]:
             dim = getattr(new_profile, dim_name)
             if dim.score > 0.3:  # Only report non-trivial new findings
+                label = risk_label(dim.score)
+                impact = _WORSENING_IMPACT.get(dim_name, "")
+                top_factor = dim.topFactors[0] if dim.topFactors else ""
+                explanation = (
+                    f"Initial assessment flags {label.upper()} {dim_name} risk for this supplier. "
+                    f"{f'Evidence: {top_factor}. ' if top_factor else ''}"
+                    f"{impact}"
+                )
                 changes.append(ChangeEvent(
                     id=f"chg-{uuid.uuid4().hex[:12]}",
                     supplierId=supplier_id,
                     type="new",
                     dimension=dim_name.capitalize(),
                     before=None,
-                    after=f"{dim_name.capitalize()} score: {dim.score:.0%} ({risk_label(dim.score)})",
+                    after=f"{dim_name.capitalize()} risk: {label} ({dim.score:.0%})",
                     detectedAt=now,
-                    explanation=f"Initial assessment recorded a {risk_label(dim.score)} {dim_name} risk level.",
-                    severity=risk_label(dim.score),
+                    explanation=explanation,
+                    severity=label,
                 ))
         return changes
 
@@ -64,19 +90,28 @@ def detect_changes(
         if abs(delta) < 0.10:
             continue  # Not significant enough to report
 
+        old_label = risk_label(old_dim.score)
+        new_label = risk_label(new_dim.score)
+
         if delta > 0:
             # Worsening
             change_type = "changed"
+            top_factors = "; ".join(new_dim.topFactors[:2]) if new_dim.topFactors else "see signal feed for details"
+            impact = _WORSENING_IMPACT.get(dim_name, "")
             explanation = (
-                f"{dim_name.capitalize()} risk increased from {old_dim.score:.0%} to {new_dim.score:.0%}. "
-                f"Key factors: {'; '.join(new_dim.topFactors[:2])}"
+                f"{dim_name.capitalize()} risk escalated from {old_label} to {new_label} "
+                f"({old_dim.score:.0%} → {new_dim.score:.0%}). "
+                f"Driving factors: {top_factors}. "
+                f"{impact}"
             )
         else:
             # Improving — could be "resolved" if dropping below 0.3
             change_type = "resolved" if new_dim.score < 0.3 else "changed"
+            impact = _IMPROVING_IMPACT.get(dim_name, "")
             explanation = (
-                f"{dim_name.capitalize()} risk decreased from {old_dim.score:.0%} to {new_dim.score:.0%}. "
-                f"{'This risk appears to be resolved.' if change_type == 'resolved' else 'Situation improving but still elevated.'}"
+                f"{dim_name.capitalize()} risk moved from {old_label} to {new_label} "
+                f"({old_dim.score:.0%} → {new_dim.score:.0%}). "
+                f"{impact}"
             )
 
         changes.append(ChangeEvent(
@@ -84,11 +119,11 @@ def detect_changes(
             supplierId=supplier_id,
             type=change_type,
             dimension=dim_name.capitalize(),
-            before=f"{dim_name.capitalize()} score: {old_dim.score:.0%} ({risk_label(old_dim.score)})",
-            after=f"{dim_name.capitalize()} score: {new_dim.score:.0%} ({risk_label(new_dim.score)})",
+            before=f"{old_label} ({old_dim.score:.0%})",
+            after=f"{new_label} ({new_dim.score:.0%})",
             detectedAt=now,
             explanation=explanation,
-            severity=risk_label(new_dim.score),
+            severity=new_label,
         ))
 
     return changes

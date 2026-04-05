@@ -26,7 +26,7 @@ from src.intelligence.signal_classifier import classify
 from src.intelligence.llm_classifier import llm_classify
 from src.intelligence.risk_aggregator import aggregate
 from src.intelligence.change_detector import load_previous_profile, save_profile, detect_changes
-from src.domain.models import SupplierReport, Signal, FinancialMetrics
+from src.domain.models import SupplierReport, Signal, FinancialMetrics, FilteredArticle
 from src.db import supabase_client
 
 _EXCHANGE_RATES_TO_EUR = {
@@ -138,18 +138,38 @@ def _process_supplier(
             print(f"  [GNews] Error: {e}")
             all_articles = []
 
+    filtered_articles: list[FilteredArticle] = []
+
     for article in all_articles:
         # Keyword classifier returns a list — one Signal per matched category
         keyword_signals = classify(article, supplier_id, category)
 
-        # Fall back to LLM when the keyword classifier found nothing or all
-        # matches are low confidence (primary relevance < 0.5)
+        # Fall back to LLM only when the keyword classifier found nothing at all.
+        # If keyword signals exist (even with low confidence), use them — they
+        # represent real keyword hits and should not be silently dropped.
         best_relevance = max((s.relevanceScore for s in keyword_signals), default=0.0)
-        if not keyword_signals or best_relevance < 0.5:
+        if not keyword_signals:
             llm_sig = llm_classify(article, supplier_id, category)
             if llm_sig:
                 signals.append(llm_sig)
                 continue
+            # No keyword match and LLM also found nothing — genuine noise
+            filtered_articles.append(FilteredArticle(
+                title=article.get("title", "")[:200],
+                source=article.get("sourceName", "Unknown"),
+                url=article.get("url", ""),
+                date=article.get("publishedAt", ""),
+                filterReason="No risk keywords matched — article appears unrelated to supplier risk",
+            ))
+            continue
+        elif best_relevance < 0.5:
+            # Weak keyword match — try LLM to see if it can do better,
+            # but always fall through to keyword signals if LLM returns nothing.
+            llm_sig = llm_classify(article, supplier_id, category)
+            if llm_sig:
+                signals.append(llm_sig)
+                continue
+            # LLM also uncertain — keep keyword signals with their current score
 
         signals.extend(keyword_signals)
 
@@ -236,6 +256,7 @@ def _process_supplier(
         riskProfile=risk_profile,
         signals=signals,
         changes=changes,
+        filteredArticles=filtered_articles,
         financialMetrics=financial_metrics,
     )
     
