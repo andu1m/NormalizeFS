@@ -153,12 +153,12 @@ export const Analyze: React.FC = () => {
                 </div>
               </div>
               <div className="sd-dimensions-col">
-                <DimensionCard name="Financial" dimension={result.riskProfile.financial} />
-                <DimensionCard name="Operational" dimension={result.riskProfile.operational} />
-                <DimensionCard name="Reputational" dimension={result.riskProfile.reputational} />
-                <DimensionCard name="Compliance" dimension={result.riskProfile.compliance} />
-                <DimensionCard name="Geopolitical" dimension={result.riskProfile.geopolitical} />
-                <DimensionCard name="Cyber" dimension={result.riskProfile.cyber} />
+                <DimensionCard name="Financial" dimension={result.riskProfile.financial} supplierName={result.parentName || result.name} />
+                <DimensionCard name="Operational" dimension={result.riskProfile.operational} supplierName={result.parentName || result.name} />
+                <DimensionCard name="Reputational" dimension={result.riskProfile.reputational} supplierName={result.parentName || result.name} />
+                <DimensionCard name="Compliance" dimension={result.riskProfile.compliance} supplierName={result.parentName || result.name} />
+                <DimensionCard name="Geopolitical" dimension={result.riskProfile.geopolitical} supplierName={result.parentName || result.name} />
+                <DimensionCard name="Cyber" dimension={result.riskProfile.cyber} supplierName={result.parentName || result.name} />
               </div>
             </div>
           </div>

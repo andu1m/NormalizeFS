@@ -63,12 +63,12 @@ export const SupplierDetail: React.FC = () => {
             </div>
           </div>
           <div className="sd-dimensions-col">
-            <DimensionCard name="Financial" dimension={riskProfile.financial} />
-            <DimensionCard name="Operational" dimension={riskProfile.operational} />
-            <DimensionCard name="Reputational" dimension={riskProfile.reputational} />
-            <DimensionCard name="Compliance" dimension={riskProfile.compliance} />
-            <DimensionCard name="Geopolitical" dimension={riskProfile.geopolitical} />
-            <DimensionCard name="Cyber" dimension={riskProfile.cyber} />
+            <DimensionCard name="Financial" dimension={riskProfile.financial} supplierName={supplier.parentName || supplier.name} />
+            <DimensionCard name="Operational" dimension={riskProfile.operational} supplierName={supplier.parentName || supplier.name} />
+            <DimensionCard name="Reputational" dimension={riskProfile.reputational} supplierName={supplier.parentName || supplier.name} />
+            <DimensionCard name="Compliance" dimension={riskProfile.compliance} supplierName={supplier.parentName || supplier.name} />
+            <DimensionCard name="Geopolitical" dimension={riskProfile.geopolitical} supplierName={supplier.parentName || supplier.name} />
+            <DimensionCard name="Cyber" dimension={riskProfile.cyber} supplierName={supplier.parentName || supplier.name} />
           </div>
         </div>
       </div>
