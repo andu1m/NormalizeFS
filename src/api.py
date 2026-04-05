@@ -16,7 +16,7 @@ load_dotenv()  # Must run before any src.* imports so os.getenv() reads .env val
 
 import os
 import uuid
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
@@ -24,7 +24,7 @@ from src.pipeline import run_pipeline, run_single_supplier
 from src.domain.models import SupplierReport
 from src.data.watchlist import load_watchlist, save_to_watchlist
 from src.intelligence.alternative_finder import find_internal_alternatives, suggest_llm_alternatives
-
+from src.utils.pdf_generator import generate_supplier_pdf
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",
     description="Backend API for the P&G Procurement Dashboard",
@@ -100,6 +100,29 @@ async def get_supplier(supplier_id: str):
         if report.id == supplier_id:
             return report
     raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+
+
+@app.get("/api/suppliers/{supplier_id}/pdf")
+async def get_supplier_pdf(supplier_id: str):
+    """Generate and return a PDF report for a single supplier."""
+    target_report = None
+    for report in _cached_reports:
+        if report.id == supplier_id:
+            target_report = report
+            break
+            
+    if not target_report:
+        raise HTTPException(status_code=404, detail=f"Supplier '{supplier_id}' not found")
+
+    try:
+        pdf_bytes = generate_supplier_pdf(target_report)
+        headers = {
+            "Content-Disposition": f'attachment; filename="supplier_report_{supplier_id}.pdf"'
+        }
+        return Response(content=pdf_bytes, media_type="application/pdf", headers=headers)
+    except Exception as e:
+        print(f"[API] Error generating PDF for {supplier_id}: {e}")
+        raise HTTPException(status_code=500, detail="Failed to generate PDF report")
 
 
 @app.get("/api/suppliers/{supplier_id}/alternatives")

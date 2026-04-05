@@ -21,3 +21,7 @@ plotly>=5.20
 
 # Testing
 pytest>=9.0
+
+# PDF Generation
+reportlab>=4.0.0
+kaleido>=0.2.1

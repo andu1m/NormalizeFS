@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ChevronLeft, Scale } from 'lucide-react';
+import { ChevronLeft, Scale, Download } from 'lucide-react';
 import { Supplier } from '../../types';
 import { Badge } from '../common/Badge';
 import { ConfidenceBar } from '../common/ConfidenceBar';
@@ -21,6 +21,10 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
   if (riskProfile.overallLabel === 'critical') riskVariant = 'critical';
   else if (riskProfile.overallLabel === 'high') riskVariant = 'danger';
   else if (riskProfile.overallLabel === 'medium') riskVariant = 'warning';
+
+  const handleDownloadPdf = () => {
+    window.open(`http://localhost:8000/api/suppliers/${supplier.id}/pdf`, '_blank');
+  };
 
   return (
     <div className="supplier-header-container">
@@ -46,13 +50,25 @@ export const SupplierHeader: React.FC<SupplierHeaderProps> = ({ supplier }) => {
           <div className="sh-confidence">
             <ConfidenceBar score={aggregateConfidence} label="Data Confidence" />
           </div>
-          <button
-            className="sh-compare-btn"
-            onClick={() => navigate(`/compare?ids=${supplier.id}`)}
-          >
-            <Scale size={15} />
-            Compare with...
-          </button>
+          <div style={{ display: 'flex', gap: '8px' }}>
+            <button
+              className="sh-compare-btn"
+              onClick={() => navigate(`/compare?ids=${supplier.id}`)}
+              title="Compare side-by-side"
+            >
+              <Scale size={15} />
+              Compare
+            </button>
+            <button
+              className="sh-compare-btn"
+              onClick={handleDownloadPdf}
+              style={{ backgroundColor: '#1e40af', color: '#ffffff', borderColor: '#1e40af' }}
+              title="Download Corporate PDF Report"
+            >
+              <Download size={15} />
+              Report
+            </button>
+          </div>
         </div>
       </div>
     </div>
