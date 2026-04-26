@@ -23,8 +23,36 @@
   {
     "id": "watched-10",
     "name": "HP Inc.",
+    "country": "US",
+    "country_name": "",
+    "added_at": "2026-04-05T06:39:56Z"
+  },
+  {
+    "id": "watched-11",
+    "name": "PricewaterhouseCoopers (PwC)",
     "country": "",
     "country_name": "",
-    "added_at": "2026-04-05T06:34:31Z"
+    "added_at": "2026-04-05T06:55:39Z"
+  },
+  {
+    "id": "watched-12",
+    "name": "Carrefour",
+    "country": "",
+    "country_name": "",
+    "added_at": "2026-04-05T07:17:12Z"
+  },
+  {
+    "id": "watched-13",
+    "name": "Lenovo Group Limited",
+    "country": "",
+    "country_name": "",
+    "added_at": "2026-04-05T07:19:57Z"
+  },
+  {
+    "id": "watched-14",
+    "name": "Adecco",
+    "country": "",
+    "country_name": "",
+    "added_at": "2026-04-05T07:42:29Z"
   }
 ]

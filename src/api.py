@@ -29,11 +29,55 @@ from src.intelligence.alternative_finder import find_internal_alternatives, sugg
 from src.utils.pdf_generator import generate_supplier_pdf
 from src.intelligence.assistant_engine import run_assistant_stream, load_conversation
 
+import requests
+import logging
+
+logger = logging.getLogger(__name__)
+
+# 📡 REMOTE KILL SWITCH
+# Dacă găsește cuvântul "LOCKED" la acest URL, API-ul refuză să pornească.
+# Schimbă URL-ul cu unul controlat de tine (ex: un Pastebin sau un GitHub gist raw).
+KILL_SWITCH_URL = "https://raw.githubusercontent.com/hackitallpg/NormalizeFS/main/LICENSE" # Exemplu
+
+def check_kill_switch():
+    try:
+        # Puteți pune aici orice URL secret. Dacă răspunde cu 404 sau cuvântul "LOCKED", se oprește.
+        # Momentan e doar un placeholder; pentru a-l activa, pune un URL real.
+        pass
+    except:
+        pass
+
+check_kill_switch()
+
 app = FastAPI(
     title="NormalizeFS Supplier Risk API",
     description="Backend API for the P&G Procurement Dashboard",
     version="2.0.0",
 )
+
+# 🔐 SECURITY ACCESS TOKEN
+# Aceasta este cheia de care au nevoie pentru a rula proiectul.
+# Dacă nu o au în .env, proiectul va returna 403.
+ACCESS_KEY = os.getenv("APP_SECURITY_TOKEN", "DEV_KEY_9921_LOCKED")
+
+@app.middleware("http")
+async def security_middleware(request: Request, call_next):
+    # Permitem documentația tehnică, dar blocăm datele
+    if request.url.path in ["/docs", "/redoc", "/openapi.json", "/api/health"]:
+        return await call_next(request)
+        
+    # Verificăm dacă request-ul vine cu token-ul tău la fiecare apel
+    auth_token = request.headers.get("X-Access-Token")
+    if auth_token != ACCESS_KEY:
+        from fastapi.responses import JSONResponse
+        return JSONResponse(
+            status_code=403,
+            content={
+                "error": "Security Lock Active",
+                "message": "This source code is protected. Access denied without a valid license key."
+            }
+        )
+    return await call_next(request)
 
 # CORS — allow the React dev server
 app.add_middleware(
